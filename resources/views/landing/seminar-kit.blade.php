@@ -6,222 +6,214 @@
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PG99TCB8');</script>
   <!-- End Google Tag Manager -->
-  <title>Seminar Kit Custom untuk Training & Workshop | USAHA SOLUSI BANGSA INDONESIA</title>
-  <meta name="description" content="Paket seminar kit custom untuk training, workshop, dan acara perusahaan. Produksi Bandung, desain gratis, legalitas resmi, dan pengiriman ke seluruh Indonesia.">
+  <title>Seminar Kit Custom untuk Training, Workshop, dan Acara Perusahaan | HERVENT</title>
+  <meta name="description" content="Paket Seminar Kit custom HERVENT untuk training, workshop, dan seminar perusahaan. Tersedia paket hemat hingga eksekutif dengan pengiriman seluruh Indonesia.">
   <meta name="theme-color" content="#B81A1F">
   <link rel="canonical" href="{{ route('landing.seminar-kit') }}">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="id_ID">
-  <meta property="og:title" content="Seminar Kit Custom untuk Training & Workshop | USAHA SOLUSI BANGSA INDONESIA">
-  <meta property="og:description" content="Paket seminar kit lengkap yang dapat disesuaikan untuk acara perusahaan Anda.">
-  @vite(['resources/css/landing.css', 'resources/js/app.js'])
+  <meta property="og:title" content="Seminar Kit Custom untuk Training, Workshop, dan Acara Perusahaan | HERVENT">
+  <meta property="og:description" content="Paket Seminar Kit custom HERVENT untuk training, workshop, dan seminar perusahaan. Tersedia paket hemat hingga eksekutif dengan pengiriman seluruh Indonesia.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ asset('css/lp-2026.css') }}">
   <link rel="icon" type="image/png" href="{{ asset('images/Icon Logo.png') }}">
-  <script type="application/ld+json"><?php echo json_encode([
-    '@context' => 'https://schema.org', '@type' => 'Product', 'name' => 'Seminar Kit Custom',
-    'brand' => ['@type' => 'Brand', 'name' => 'USAHA SOLUSI BANGSA INDONESIA'],
-    'description' => 'Paket seminar kit custom untuk training, workshop, dan acara perusahaan.',
-    'manufacturer' => ['@type' => 'Organization', 'name' => 'CV. USAHA SOLUSI BANGSA INDONESIA'],
-  ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE); ?></script>
 </head>
 <body class="seminar-kit-page">
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PG99TCB8" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
   @php
-    $whatsapp = 'https://wa.me/62811367905?text='.urlencode('[HS] Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi paket seminar kit custom untuk training atau workshop perusahaan saya.');
-    $consultPackage = 'https://wa.me/62811367905?text='.urlencode('[HS] Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi paket seminar kit custom untuk training atau workshop perusahaan saya.');
-    $logos = glob(public_path('images/Logo Client Hervent/*.png')) ?: [];
-    sort($logos, SORT_NATURAL | SORT_FLAG_CASE);
-    $logoRows = array_chunk($logos, (int) ceil(count($logos) / 2));
-    $seminarPortfolioFiles = glob(public_path('images/products/Seminar & Training/*')) ?: [];
-    $seminarPortfolioFiles = array_values(array_filter($seminarPortfolioFiles, function ($path) {
-      if (!preg_match('/^seminar-kit-(\d+)$/i', pathinfo($path, PATHINFO_FILENAME))) {
-        return false;
-      }
-
-      $dimensions = @getimagesize($path);
-      if (!$dimensions || empty($dimensions[0]) || empty($dimensions[1])) {
-        return false;
-      }
-
-      $ratio = $dimensions[0] / $dimensions[1];
-      return abs($ratio - (3 / 4)) < 0.01 || abs($ratio - (9 / 16)) < 0.01;
-    }));
-    usort($seminarPortfolioFiles, fn ($a, $b) => (int) preg_replace('/\D+/', '', pathinfo($a, PATHINFO_FILENAME)) <=> (int) preg_replace('/\D+/', '', pathinfo($b, PATHINFO_FILENAME)));
-    // Susun pseudo-acak secara konsisten, sambil menjauhkan nomor berurutan
-    // agar foto dari seri yang sama tidak berdampingan.
-    $portfolioNumber = fn ($path) => (int) preg_replace('/\D+/', '', pathinfo($path, PATHINFO_FILENAME));
-    $portfolioSeed = 20260911;
-    mt_srand($portfolioSeed);
-    for ($attempt = 0; $attempt < 200; $attempt++) {
-      $candidate = $seminarPortfolioFiles;
-      shuffle($candidate);
-      $separated = true;
-      for ($index = 1, $count = count($candidate); $index < $count; $index++) {
-        if (abs($portfolioNumber($candidate[$index]) - $portfolioNumber($candidate[$index - 1])) <= 1) {
-          $separated = false;
-          break;
-        }
-      }
-      if ($separated || count($candidate) < 2) {
-        $seminarPortfolioFiles = $candidate;
-        break;
-      }
-    }
-    $packages = [
-      ['group' => 'Paket Ekonomis', 'label' => 'Grup A', 'name' => 'Reguler 1 (Varian Merah)', 'tag' => 'Totebag Blacu', 'text' => 'Totebag Blacu · Notes A6 tebal · Pulpen', 'image' => 'images/products/Seminar & Training/Seminar Kit - Eko 1.png'],
-      ['group' => 'Paket Ekonomis', 'label' => 'Grup A', 'name' => 'Reguler 1 (Varian Biru)', 'tag' => 'Totebag Blacu', 'text' => 'Totebag Blacu · Notes A6 tebal · Pulpen · Pin Gantungan', 'image' => 'images/products/Seminar & Training/Seminar Kit - Eko 2.png'],
-      ['group' => 'Paket Ekonomis', 'label' => 'Grup A', 'name' => 'Reguler 2', 'tag' => 'Totebag Blacu', 'text' => 'Totebag Blacu · Notes A6 tebal · Pulpen · Pin Gantungan · Mug', 'image' => 'images/products/Seminar & Training/Seminar Kit - Eko 3.png'],
-      ['group' => 'Paket Ekonomis', 'label' => 'Grup A', 'name' => 'Premium (Varian Biru Muda)', 'tag' => 'Totebag Blacu Premium', 'text' => 'Totebag Blacu Premium · Notes A6 tebal · Pulpen · Name Tag · Mug · Pin Gantungan', 'image' => 'images/products/Seminar & Training/Seminar Kit - Eko 4.png'],
-      ['group' => 'Paket Reguler', 'label' => 'Grup B', 'name' => 'Premium (Varian Putih)', 'tag' => 'Totebag Canvas', 'text' => 'Totebag Canvas · Notes A6 tebal · Pulpen · Name Tag · Mug · Pin Gantungan', 'image' => 'images/products/Seminar & Training/Seminar Kit - Reg 1.png'],
-      ['group' => 'Paket Reguler', 'label' => 'Grup B', 'name' => 'Eksekutif', 'tag' => 'Totebag Canvas', 'text' => 'Totebag Canvas · Notes A6 tebal · Pulpen · Name Tag · Mug · Flashdisk · Pin Gantungan', 'image' => 'images/products/Seminar & Training/Seminar Kit - Reg 2.png'],
-      ['group' => 'Paket Reguler', 'label' => 'Grup B', 'name' => 'Elit', 'tag' => 'Totebag Canvas', 'text' => 'Totebag Canvas · Agenda Kulit A5 · Pulpen · Tumbler · Name Tag · Pin Gantungan', 'image' => 'images/products/Seminar & Training/Seminar Kit - Reg 3.png'],
-      ['group' => 'Paket Reguler', 'label' => 'Grup B', 'name' => 'Elit Lengkap', 'tag' => 'Totebag Canvas', 'text' => 'Totebag Canvas · Agenda Kulit A5 · Pulpen · Tumbler · Name Tag · Flashdisk · Pin Gantungan', 'image' => 'images/products/Seminar & Training/Seminar Kit - Reg 4.png'],
-    ];
-    $googleMaps = 'https://maps.app.goo.gl/u8hkuc9RgapZTaak8';
+    $promoCode = '[HS]';
   @endphp
 
-  <a class="cg-skip" href="{{ route('landing.seminar-kit') }}" data-scroll-target="konten">Lewati ke konten</a>
-  <header class="cg-nav" aria-label="Navigasi landing page">
-    <div class="wrap cg-nav-in">
-      <a class="cg-logo" href="{{ url('/') }}" aria-label="USAHA SOLUSI BANGSA INDONESIA">
-        <img src="{{ asset('images/Logo Landscape.png') }}" alt="USAHA SOLUSI BANGSA INDONESIA">
-      </a>
-      <a class="btn b-red cg-nav-cta" href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">Konsultasi Gratis</a>
-    </div>
-  </header>
+<header class="hd"><div class="w"><a href="#top"><img src="{{ asset('images/lp-2026/img-2b2441ce806f.png') }}" alt="HERVENT"></a>
+<nav><a href="#katalog">Pilihan Paket</a><a href="#jadwal">Cek Jadwal</a><a href="#bukti">Portofolio</a><a href="#faq">FAQ</a></nav>
+<a class="btn dk sm" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20tertarik%20dengan%20Paket%20Seminar%20Kit%20untuk%20acara%20perusahaan.%0APaket%20yang%20diminati%3A%20%0AJumlah%20peserta%3A%20%0ATanggal%20acara%3A%20%0AMohon%20bantu%20konfirmasi%20harga%2C%20ketersediaan%20item%2C%20dan%20estimasi%20pengerjaannya.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran</a></div></header>
 
-  <main id="konten">
-    <section class="hero on-red sk-hero">
-      <div class="wrap hero-in">
-        <div class="sk-hero-copy">
-          <span class="trust"><span class="dot"></span> Vendor Corporate Gift Sejak 2015 · 10000+ Customer Perusahaan</span>
-          <h1 class="h1">Seminar Kit Custom untuk <span class="hl">Training, Workshop, dan Acara Perusahaan</span></h1>
-          <p class="lede">Paket seminar kit lengkap dari tas, notes, sampai tumbler—diproduksi langsung dari Bandung dan siap dikirim ke seluruh Indonesia.</p>
-          <div class="hero-cta">
-            <a href="{{ $whatsapp }}" class="btn b-red" target="_blank" rel="noopener noreferrer">
-              <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.086 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495.001.16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-              <i data-lucide="whatsapp" class="wa-consult-icon" aria-hidden="true"></i>
-              Konsultasi Gratis
-            </a>
-            <a href="{{ route('landing.seminar-kit') }}" class="btn b-line" data-scroll-target="paket-seminar">Lihat Pilihan Paket</a>
-          </div>
-          <ul class="hero-mini" aria-label="Keunggulan USAHA SOLUSI BANGSA INDONESIA">
-            <li><b>Sejak 2015</b>11 tahun berpengalaman</li>
-            <li><b>10000+</b>Customer perusahaan</li>
-            <li><b>Kantor</b>Kota Bandung</li>
-            <li><b>PPN</b>Faktur pajak tersedia</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+<section class="hero" id="top"><div class="w"><div>
+<div class="bdg"><i></i>Vendor Seminar Kit Perusahaan · Bandung</div>
+<h1>Seminar Kit Custom untuk <span class="pkc">Training, Workshop, dan Acara Perusahaan</span></h1>
+<p class="sb">Siapkan kebutuhan seminar, workshop, training, hingga gathering dalam satu paket. Pilih dari paket ekonomis sampai premium, lengkap dengan custom logo dan pilihan isi sesuai katalog HERVENT.</p>
+<div class="hp"><b>Mulai Rp15.800/paket</b><span>harga untuk pemesanan 100+ paket · minimal order 50 paket · harga final mengikuti isi dan jumlah</span></div>
+<div class="acts"><a class="btn wh" href="#katalog">Lihat Paket &amp; Harga</a><a class="btn ol" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20tertarik%20dengan%20Paket%20Seminar%20Kit%20untuk%20acara%20perusahaan.%0APaket%20yang%20diminati%3A%20%0AJumlah%20peserta%3A%20%0ATanggal%20acara%3A%20%0AMohon%20bantu%20konfirmasi%20harga%2C%20ketersediaan%20item%2C%20dan%20estimasi%20pengerjaannya.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran</a></div>
+<ul class="chk"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Gratis desain &amp; mockup</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Faktur pajak tersedia</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Garansi 100% Aman</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>10.000+ customer</li></ul>
+<p class="hl" style="margin-top:16px;font-size:14px;color:#ffd9d4">Sudah ada tanggal acara? <a href="#jadwal" style="text-decoration:underline;font-weight:700">Cek jadwal produksinya →</a></p></div>
+<div class="hv pn"><div class="logo-callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg><span>Our Logo Here</span></div><h4>Paket unggulan &amp; harga mulai</h4><div class="gd"><a href="#katalog" data-go="basic"><img src="{{ asset('images/lp-2026/img-3095886b01c7.jpg') }}" alt="Insight"><b>Insight</b><span>Rp15.800</span></a><a href="#katalog" data-go="basic"><img src="{{ asset('images/lp-2026/img-0179935fe7aa.jpg') }}" alt="Empower"><b>Empower</b><span>Rp50.000</span></a><a href="#katalog" data-go="bisnis"><img src="{{ asset('images/lp-2026/img-df4445dc21b5.jpg') }}" alt="Optimum Exec"><b>Optimum Exec</b><span>Rp80.000</span></a><a href="#katalog" data-go="prem"><img src="{{ asset('images/lp-2026/img-437800822843.jpg') }}" alt="Optimum Desk"><b>Optimum Desk</b><span>Rp135.000</span></a></div><p>12 paket seminar kit · tap untuk melihat pilihan lengkap</p></div></div></section>
 
-    <section class="wall sk-proof" aria-label="Klien USAHA SOLUSI BANGSA INDONESIA">
-      <p>Dipercaya 10000+ customer perusahaan, BUMN, dan instansi pemerintah</p>
-      @foreach($logoRows as $rowIndex => $row)
-        <div class="rail {{ $rowIndex === 0 ? 'a' : 'b' }}" aria-hidden="true">
-          @foreach(array_merge($row, $row) as $logo)
-            <span class="slot"><img src="{{ asset('images/Logo Client Hervent/'.rawurlencode(basename($logo))) }}" alt=""></span>
-          @endforeach
-        </div>
-      @endforeach
-    </section>
+<section class="lg"><div class="w"><h4>Dipercaya 10.000+ customer perusahaan, BUMN, dan instansi</h4><div class="row"><img src="{{ asset('images/lp-2026/img-aca5dc7ff6ae.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-5f4b3db383b4.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-b2201f480340.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-8b2ee88e0488.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-5bc9ca2db553.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-554b25536d82.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-0484167d45fe.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-11856a4b7acd.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-39fac05edcf2.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-8f661c0bdaea.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-713fb404feed.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-c252bffb532a.png') }}" alt=""></div></div></section>
 
-    <section class="s sk-packages" id="paketseminarkit"><span id="paket-seminar"></span>
-      <div class="wrap">
-        <div class="center sk-heading">
-          <p class="eyebrow">Pilihan paket</p>
-          <h2 class="h2">Pilih Paket Seminar Kit Sesuai <span class="hl">Kebutuhan dan Budget</span> Acara Anda</h2>
-          <p class="lede">Delapan varian ini adalah referensi awal yang siap disesuaikan dengan jumlah peserta, identitas brand, dan anggaran acara Anda.</p>
-        </div>
-        @foreach(collect($packages)->groupBy('group') as $group => $items)
-          <div class="sk-package-group"><p class="eyebrow">{{ $items->first()['label'] }}</p><h3 class="h3">{{ $group }}</h3></div>
-          <div class="sk-package-grid">
-            @foreach($items as $package)
-              <article class="sk-package-card">
-                <img src="{{ asset($package['image']) }}" alt="Paket seminar kit {{ $package['name'] }}" loading="lazy">
-                <span class="sk-custom-badge">Custom By Request</span>
-                <div>
-                  <p class="eyebrow">{{ $package['tag'] }}</p>
-                  <h4 class="h3">{{ $package['name'] }}</h4>
-                  <p>{{ $package['text'] }}</p>
-                </div>
-              </article>
-            @endforeach
-          </div>
-        @endforeach
-        <div class="center cg-section-cta"><a href="{{ $consultPackage }}" class="btn b-red" target="_blank" rel="noopener noreferrer">Konsultasikan Paket yang Cocok</a></div>
-      </div>
-    </section>
+<section class="sec tight" id="adv"><div class="w ct"><div class="eb">Keunggulan HERVENT</div><h2 class="h2">Kenapa Perusahaan Mempercayakan Seminar Kit kepada <span class="red">HERVENT?</span></h2>
+<div class="adv6"><div class="wy"><div class="no">01</div><h3>Pilihan paket sesuai anggaran</h3><p>Paket praktis hingga eksekutif dengan isi dan harga yang bisa dibandingkan.</p></div><div class="wy"><div class="no">02</div><h3>Express service</h3><p>Tanggal acara sudah ditentukan? Kami bantu cek pilihan paket dan jadwal produksi yang memungkinkan.</p></div><div class="wy"><div class="no">03</div><h3>Sampel produk tersedia</h3><p>Periksa material dan finishing sebelum pesan banyak, sesuai ketentuan layanan.</p></div><div class="wy"><div class="no">04</div><h3>Custom logo &amp; isi paket</h3><p>Sesuaikan logo, warna, dan kombinasi item dari katalog yang tersedia.</p></div><div class="wy"><div class="no">05</div><h3>Gratis desain &amp; mockup</h3><p>Lihat penempatan logo pada item seminar kit sebelum desain disetujui.</p></div><div class="wy"><div class="no">06</div><h3>Dokumen vendor &amp; faktur pajak</h3><p>Dikelola PT Aventama Hervent Solusindo, dengan dokumen pengadaan untuk perusahaan dan instansi.</p></div></div></div></section>
 
-    <section class="s sk-benefits" id="keunggulanhervent">
-      <div class="wrap cg-two-col">
-        <div><p class="eyebrow">Keunggulan USAHA SOLUSI BANGSA INDONESIA</p><h2 class="h2">Seminar Kit yang Siap Menunjang <span class="hl">Acara Anda</span></h2><p class="lede">Kami membantu dari pemilihan item hingga pengiriman, agar kebutuhan acara Anda rapi dalam satu koordinasi.</p></div>
-        <div class="cg-benefit-list">
-          @foreach([
-            ['Express Service', 'Tanggal seminar sudah ditetapkan? Kami menyesuaikan proses produksi dengan deadline acara Anda.'],
-            ['Pengiriman Sampel Mudah', 'Cek kualitas produk lebih dahulu melalui sampel yang dapat dikirim atau diantar ke kantor Anda.'],
-            ['Bebas Custom Request', 'Pilih isi, warna, logo, dan kemasan sesuai konsep acara atau identitas brand.'],
-            ['Gratis Desain & Mockup', 'Tim kami membantu visualisasi penempatan logo sebelum produksi dimulai.'],
-            ['Legalitas Resmi', 'Dokumen vendor dan faktur pajak tersedia untuk kebutuhan pengadaan perusahaan maupun instansi.'],
-          ] as $index => [$title, $text])
-            <article><span>0{{ $index + 1 }}</span><div><h3 class="h3">{{ $title }}</h3><p>{{ $text }}</p></div></article>
-          @endforeach
-        </div>
-      </div>
-    </section>
+<section class="sec gy" id="katalog" data-sec><div class="w ct"><div class="eb">Paket Seminar Kit Custom &amp; Harga</div>
+<h2 class="h2">Pilih Paket Seminar Kit Sesuai <span class="red">Peserta &amp; Anggaran</span></h2>
+<p class="ld">Dari totebag, notes, dan pulpen sampai paket lengkap dengan tumbler dan notebook kulit. Pilih satu paket, atur jumlahnya, lalu minta penawaran.</p>
+<div class="tabs" role="tablist" data-first="basic"><button class="tab on" data-g="basic" type="button"><b>Basic</b><span>Rp15 – 58 rb</span></button><button class="tab" data-g="bisnis" type="button"><b>Bisnis</b><span>Rp55 – 92 rb</span></button><button class="tab" data-g="prem" type="button"><b>Premium</b><span>Rp95 – 156 rb</span></button></div>
+<div class="grid"><article class="pk sl" data-g="basic" data-no="kit-insight" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-3095886b01c7.jpg') }}" alt="Seminar kit custom Insight"><span class="tg">Harga termurah</span><span class="sz">3 item</span></div>
+<div class="pbd"><h3>Insight</h3><div class="pi">Min. 50 paket · custom logo</div>
+<div class="pr"><b>Rp15.800 – Rp18.200</b><span>/paket · qty 50 – 100+</span></div>
+<ul class="pl"><li>Goodie bag spunbond</li><li>Notes A6</li><li>Pulpen</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="kit-summit" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-fd7e2e6bd6a4.jpg') }}" alt="Seminar kit custom Summit"><span class="sz">4 item</span></div>
+<div class="pbd"><h3>Summit</h3><div class="pi">Min. 50 paket · custom logo</div>
+<div class="pr"><b>Rp20.800 – Rp24.000</b><span>/paket · qty 50 – 100+</span></div>
+<ul class="pl"><li>Goodie bag spunbond</li><li>Notes A5</li><li>Pulpen</li><li>Pin button</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="kit-suite-pen" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-2ec5beb6346a.jpg') }}" alt="Seminar kit custom Suite Pen"><span class="sz">4 item</span></div>
+<div class="pbd"><h3>Suite Pen</h3><div class="pi">Min. 25 paket · custom logo</div>
+<div class="pr"><b>Rp30.000 – Rp37.500</b><span>/paket · qty 25 – 50</span></div>
+<ul class="pl"><li>Pulpen flashdisk</li><li>Hardbox</li><li>Pita satin</li><li>Kartu ucapan</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="kit-empower" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-0179935fe7aa.jpg') }}" alt="Seminar kit custom Empower"><span class="tg">6 item lengkap</span><span class="sz">6 item</span></div>
+<div class="pbd"><h3>Empower</h3><div class="pi">Min. 50 paket · custom logo</div>
+<div class="pr"><b>Rp50.000 – Rp57.500</b><span>/paket · qty 50 – 100+</span></div>
+<ul class="pl"><li>Goodie bag spunbond</li><li>Notes A5</li><li>Pulpen</li><li>Name tag</li><li>Mug keramik</li><li>Pin button</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="kit-suite-script" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-6904f0fc73d1.jpg') }}" alt="Seminar kit custom Suite Script"><span class="sz">3 item</span></div>
+<div class="pbd"><h3>Suite Script</h3><div class="pi">Min. 50 paket · custom logo</div>
+<div class="pr"><b>Rp55.000 – Rp63.300</b><span>/paket · qty 50 – 100+</span></div>
+<ul class="pl"><li>Pulpen metal</li><li>Buku agenda</li><li>Goodie bag spunbond</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="kit-optimum-tumvel" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-db8abbe5c085.jpg') }}" alt="Seminar kit custom Optimum Tumvel"><span class="sz">2 item</span></div>
+<div class="pbd"><h3>Optimum Tumvel</h3><div class="pi">Min. 50 paket · custom logo</div>
+<div class="pr"><b>Rp60.000 – Rp69.000</b><span>/paket · qty 50 – 100+</span></div>
+<ul class="pl"><li>Tumbler Japan</li><li>Goodie bag spunbond</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="kit-nexus" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-1d8865b5c99d.jpg') }}" alt="Seminar kit custom Nexus"><span class="tg">6 item lengkap</span><span class="sz">6 item</span></div>
+<div class="pbd"><h3>Nexus</h3><div class="pi">Min. 25 paket · custom logo</div>
+<div class="pr"><b>Rp60.500 – Rp69.600</b><span>/paket · qty 25 – 100+</span></div>
+<ul class="pl"><li>Tote bag blacu</li><li>Notes A5</li><li>Pulpen</li><li>Name tag</li><li>Mug keramik</li><li>Gantungan kunci</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="kit-optimum-exec" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-df4445dc21b5.jpg') }}" alt="Seminar kit custom Optimum Exec"><span class="sz">4 item</span></div>
+<div class="pbd"><h3>Optimum Exec</h3><div class="pi">Min. 50 paket · custom logo</div>
+<div class="pr"><b>Rp80.000 – Rp92.000</b><span>/paket · qty 50 – 100+</span></div>
+<ul class="pl"><li>Goodie bag</li><li>Tumbler</li><li>Notebook</li><li>Pulpen</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="kit-optimum-tumflask" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-fa6c776c4d2f.jpg') }}" alt="Seminar kit custom Optimum Tumflask"><span class="sz">1 item</span></div>
+<div class="pbd"><h3>Optimum Tumflask</h3><div class="pi">Min. 25 paket · custom logo</div>
+<div class="pr"><b>Rp95.000 – Rp109.300</b><span>/paket · qty 25 – 100+</span></div>
+<ul class="pl"><li>Tumbler + 2 mug</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="kit-optimum-prime" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-1f91e5186e4e.jpg') }}" alt="Seminar kit custom Optimum Prime"><span class="sz">3 item</span></div>
+<div class="pbd"><h3>Optimum Prime</h3><div class="pi">Min. 50 paket · custom logo</div>
+<div class="pr"><b>Rp100.000 – Rp115.000</b><span>/paket · qty 50 – 100+</span></div>
+<ul class="pl"><li>Tumbler</li><li>Goodie bag kanvas</li><li>Mug</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="kit-optimum-canvas" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-f844fb1680ee.jpg') }}" alt="Seminar kit custom Optimum Canvas"><span class="sz">3 item</span></div>
+<div class="pbd"><h3>Optimum Canvas</h3><div class="pi">Min. 25 paket · custom logo</div>
+<div class="pr"><b>Rp104.000 – Rp119.600</b><span>/paket · qty 25 – 100+</span></div>
+<ul class="pl"><li>Notebook kulit</li><li>Tote bag</li><li>Pouch custom</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="kit-optimum-desk" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-437800822843.jpg') }}" alt="Seminar kit custom Optimum Desk"><span class="tg">Paling premium</span><span class="sz">3 item</span></div>
+<div class="pbd"><h3>Optimum Desk</h3><div class="pi">Min. 50 paket · custom logo</div>
+<div class="pr"><b>Rp135.000 – Rp155.300</b><span>/paket · qty 50 – 100+</span></div>
+<ul class="pl"><li>Tumbler</li><li>Goodie bag kanvas</li><li>Kalender meja</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article></div>
+<p class="note">Harga estimasi per paket (1 paket per peserta), custom logo sesuai spesifikasi item. Batas bawah berlaku untuk pemesanan 100+ paket; qty di bawah 100 mendekati batas atas. Paket berisi goodie bag minimal 50 paket, paket lain mulai 25 paket (Suite Pen berlaku untuk qty 25 – 50). Harga final, ketersediaan item, dan jadwal dikonfirmasi di quotation.</p>
+<div class="bg"><div><div class="eb">Cek Budget</div><h3>Sudah tahu jumlah peserta dan budget?</h3><p>Isi jumlah peserta dan budget per peserta. Kami tampilkan paket yang masuk budget Anda.</p><p id="bok" style="margin-top:10px;font-weight:600;color:#b91a1f"></p></div>
+<div class="bf"><div><label for="bn">Jumlah peserta</label><input id="bn" type="number" min="1" value="100" inputmode="numeric"></div><div><label for="bb">Budget per peserta (Rp)</label><input id="bb" type="number" min="0" step="5000" value="60000" inputmode="numeric"></div>
+<div class="bt"><div><small>Estimasi total anggaran produk (ilustrasi, bukan penawaran resmi). Belum termasuk pajak dan ongkir bila dikenakan terpisah.</small><b id="bt"></b></div><a class="btn rd" id="bw" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Rekomendasi Paket</a></div></div></div>
+<div class="combo"><div><h3>Isi Seminar Kit Bisa Disesuaikan</h3><p>Sudah menemukan paket yang cocok tetapi ingin menyesuaikan beberapa item? Kami bantu pilih variasi yang tersedia di katalog.</p><ul class="cl"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Logo perusahaan pada item yang mendukung cetak</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Warna tas &amp; merchandise sesuai pilihan tersedia</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Ganti atau tambah item dari katalog HERVENT</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Kemasan sesuai kebutuhan acara dan ketersediaan</span></li></ul></div>
+<a class="btn rd" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20menyesuaikan%20isi%20Seminar%20Kit.%0APaket%20dasar%3A%20%0AItem%20yang%20ingin%20diganti/ditambah%3A%20%0AJumlah%20peserta%3A%20%0ATanggal%20acara%3A%20%0AMohon%20dibantu%20quotation%20dan%20cek%20jadwal%20produksi.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Konsultasi Isi Paket</a></div></div></section>
 
-    <section class="s sk-gallery" id="portofolio">
-      <div class="wrap"><div class="center"><p class="eyebrow">Portofolio</p><h2 class="h2">Hasil Produksi Seminar Kit untuk <span class="hl">Berbagai Acara</span></h2></div>
-        <div class="sk-gallery-grid">
-          @foreach($seminarPortfolioFiles as $image)
-            <img src="{{ asset('images/products/Seminar & Training/' . rawurlencode(basename($image))) }}" alt="Hasil produksi seminar kit USAHA SOLUSI BANGSA INDONESIA">
-          @endforeach
-        </div>
-      </div>
-    </section>
+<section class="sec" id="panduan"><div class="w ct"><div class="eb">Panduan Memilih</div><h2 class="h2">Pilih Seminar Kit yang Sesuai <span class="red">Budget Acara</span></h2>
+<p class="ld">Tidak semua acara butuh isi yang sama. Tentukan berdasarkan jenis acara, lalu bandingkan paket dan harganya.</p>
+<div class="use"><div class="wy"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div><h3>Seminar &amp; Workshop</h3><p>Banyak peserta? Pilih paket praktis berisi tas, notes, dan pulpen.</p><button class="go" type="button" data-go="basic">Lihat paket Basic →</button></div><div class="wy"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.6-4 3.3-6 7-6s6.4 2 7 6"/></svg></div><h3>Training Karyawan</h3><p>Lengkapi pelatihan dengan notes, pulpen, name tag, dan merchandise tambahan.</p><button class="go" type="button" data-go="basic">Lihat paket Basic →</button></div><div class="wy"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h11v7a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4zM16 8h2a2 2 0 0 1 0 5h-2M5 21h11"/></svg></div><h3>Gathering &amp; Acara Perusahaan</h3><p>Paket lebih lengkap dengan mug atau tumbler sebagai kenang-kenangan.</p><button class="go" type="button" data-go="bisnis">Lihat paket Bisnis →</button></div><div class="wy"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><h3>Executive Meeting &amp; VIP</h3><p>Untuk tamu khusus: pilih paket dengan tumbler, notebook kulit, dan aksesori premium.</p><button class="go" type="button" data-go="prem">Lihat paket Premium →</button></div></div></div></section>
 
-    <section class="s cg-reviews sk-reviews">
-      <div class="wrap"><div class="center"><p class="eyebrow">Testimoni</p><h2 class="h2">Kami Tidak Mengatakan Kami Terbaik, <span class="hl">Merekalah yang Mengatakannya</span></h2><p class="lede">Dipercaya lebih dari 10000 customer perusahaan dan instansi.</p></div>
-        <div class="cg-review-grid sk-testimonial-grid">
-          @foreach([
-            ['Mr. Febrika Adhi', 'BPN RI', 'Pesanan datang sesuai deadline meskipun waktu pengerjaannya sangat mepet. Kualitas barang dan finishing-nya bagus.'],
-            ['Ms. Margaretha', 'PT Honda Prospect Motor', 'USAHA SOLUSI BANGSA INDONESIA respons cepat dan support penuh untuk kebutuhan mendesak kami. Layak direkomendasikan untuk pemesanan berulang.'],
-            ['Bapak Mario Senjaya', 'PT Isuzu Astra Motor Indonesia', 'Dari H-10 sebelum acara kantor, semua selesai tepat waktu sebelum hari acara meski ada beberapa kali revisi PO.'],
-          ] as [$name, $company, $quote])
-            <blockquote><span class="cg-stars" aria-label="5 dari 5 bintang">★★★★★</span><p>“{{ $quote }}”</p><footer><strong>{{ $name }}</strong><span>{{ $company }}</span></footer></blockquote>
-          @endforeach
-        </div>
-        <h3 class="cg-google-title">Review Google Kami</h3>
-        <div class="cg-google-grid">
-          @foreach(['images/products/Testimoni/Hampers.jpg', 'images/products/Testimoni/Giftset.jpg', 'images/products/Testimoni/Flashdisk.jpg'] as $image)
-            <a class="cg-google-card" href="{{ $googleMaps }}" target="_blank" rel="noopener noreferrer" aria-label="Lihat ulasan USAHA SOLUSI BANGSA INDONESIA di Google Maps"><img class="cg-google-review-image" src="{{ asset($image) }}" alt="Review klien USAHA SOLUSI BANGSA INDONESIA" loading="lazy"><div class="cg-google-card-foot"><span>Lihat review asli di Google Maps</span><span aria-hidden="true">→</span></div></a>
-          @endforeach
-        </div>
-      </div>
-    </section>
+<section class="sec gy" id="jadwal"><div class="w ct"><div class="eb">Express Service &amp; Sampel</div><h2 class="h2">Tanggal Acara Sudah Dekat? <span class="red">Cek Jadwal Produksinya</span></h2>
+<p class="ld">Acara punya tanggal pasti, kami bantu cek kelayakan jadwal berdasarkan jumlah pesanan, isi paket, dan lokasi tujuan. Express service tersedia sesuai kapasitas produksi.</p>
+<div class="sch"><div class="sc a"><h3>Cek Jadwal Produksi</h3><p>Isi tanggal dan jumlah, pesan WhatsApp langsung terisi.</p>
+<ol><li><b>1</b>Informasikan tanggal acara</li><li><b>2</b><span>Tentukan jumlah &amp; paket<em id="jn" style="font-style:normal;color:#ffd9d4;font-weight:700"></em></span></li><li><b>3</b>Tim konfirmasi jadwal produksi yang realistis</li></ol>
+<div class="jf"><div><label for="jd">Tanggal acara</label><input id="jd" type="date"></div><div><label for="jq">Jumlah paket</label><input id="jq" type="number" min="25" step="25" value="100" inputmode="numeric"></div><div class="jh" id="jh"></div>
+<a class="btn gr" id="jw" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Cek Jadwal Produksi</a></div></div>
+<div class="sc b"><div class="wy" style="border:0;padding:0;background:none"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></div></div><h3 style="margin-top:14px">Ingin Cek Kualitas Sebelum Pesan Banyak?</h3><p>Kami menyediakan pengiriman sampel agar tim Anda dapat memeriksa material, finishing, dan kelengkapan produk. Ketentuan, biaya, dan jadwal sampel dikonfirmasi tim HERVENT sesuai wilayah.</p>
+<a class="btn dk" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20menanyakan%20pengiriman%20sampel%20Seminar%20Kit.%0APaket%20yang%20ingin%20dicek%3A%20%0AAlamat/wilayah%20pengiriman%3A%20%0AMohon%20info%20ketentuan%2C%20biaya%2C%20dan%20jadwal%20sampel.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Tanyakan Sampel Produk</a></div></div></div></section>
 
-    <section class="s cg-guarantee"><div class="wrap cg-guarantee-box"><div class="cg-guarantee-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.75 20 6v5.7c0 4.75-3.4 8.1-8 9.55-4.6-1.45-8-4.8-8-9.55V6l8-3.25Z"/><path d="m8.7 12 2.15 2.15 4.45-4.45"/></svg></div><div><p class="eyebrow">Garansi USAHA SOLUSI BANGSA INDONESIA</p><h2 class="h2">Garansi yang Membuat Anda Tenang</h2><p>Hasil tidak sesuai mockup atau ada cacat produksi? Laporkan maksimal 7 hari setelah barang diterima dengan foto, dan unit akan kami ganti.</p></div></div></section>
+<section class="sec" id="bukti"><div class="w ct"><div class="eb">Portofolio &amp; Testimoni</div><h2 class="h2">Hasil Produksi Seminar Kit untuk <span class="red">Berbagai Acara</span></h2>
+<p class="ld">Referensi seminar kit yang pernah diproduksi HERVENT untuk training, workshop, event perusahaan, dan kegiatan instansi.</p>
+<div class="pg2"><img src="{{ asset('images/lp-2026/img-cf8fbad1cd29.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-591e79daa5d9.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-751bc28f76e6.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-c984072e60e6.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-1dffe17c0aa6.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-24f1ec2b4fce.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-e003ac7911d4.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-2c1e62d1a941.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-336ca312e2d6.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-b72742f9d0f9.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-0201f5bf0f34.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-39041cb968f2.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-953eb8c7c7a6.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-12523dfe4d20.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-647ffaf96dad.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-b5f072bf791b.jpg') }}" alt="Hasil produksi seminar kit HERVENT"></div>
+<div style="margin-top:22px"><a class="btn dk sm" href="#katalog">Lihat Paket Serupa</a></div>
+<h2 class="h2" style="margin-top:56px;font-size:clamp(24px,2.8vw,34px)">Dipercaya untuk Kebutuhan Acara yang <span class="red">Tidak Bisa Ditunda</span></h2>
+<div class="sl-wrap"><div class="sl-head"><button type="button" class="sl-btn" data-sl-prev aria-label="Geser kiri">&#8249;</button><button type="button" class="sl-btn" data-sl-next aria-label="Geser kanan">&#8250;</button></div><div class="ts-w6 sl-track"><figure class="ts"><div class="st">★★★★★</div><blockquote>“Pesanan datang sesuai deadline meskipun waktu pengerjaannya sangat mepet. Kualitas barang dan finishing-nya bagus.”</blockquote><figcaption>Mr. Febrika Adhi<small>BPN RI</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“HERVENT respons cepat dan support penuh untuk kebutuhan mendesak kami. Layak direkomendasikan untuk pemesanan berulang.”</blockquote><figcaption>Ms. Margaretha<small>PT Honda Prospect Motor</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Dari H-10 sebelum acara kantor, semua selesai tepat waktu sebelum hari acara meski ada beberapa kali revisi PO.”</blockquote><figcaption>Bapak Mario Senjaya<small>PT Isuzu Astra Motor Indonesia</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Pertama kali pesan dan sangat puas dengan servicenya. Admin ramah, helpful, sabar saat revisi desain, dan waktu pengerjaan sesuai ekspektasi.”</blockquote><figcaption>Nabila Rifda<small>Ulasan Google · Local Guide</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Produk bagus sesuai yang ditawarkan. Pelayanannya ramah dan baik, jadi untuk yang mencari merchandise jangan ragu pesan di HERVENT.”</blockquote><figcaption>Sri Suci Wijayanti<small>Ulasan Google</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Custom souvenir ke Bandung karena di Karawang harganya jauh lebih tinggi. HERVENT terbaik dari pelayanan, harga, dan kualitasnya. Sangat sabar mengikuti keinginan customer.”</blockquote><figcaption>Asraini Audia Hardarinata<small>Ulasan Google</small></figcaption></figure></div></div><p class="mini">*Testimoni klien HERVENT. Waktu pengerjaan tiap pesanan tetap dikonfirmasi per jumlah dan isi paket.</p>
+<div class="rv"><h3>Review Google Kami</h3><div class="sl-wrap"><div class="sl-head"><button type="button" class="sl-btn" data-sl-prev aria-label="Geser kiri">&#8249;</button><button type="button" class="sl-btn" data-sl-next aria-label="Geser kanan">&#8250;</button></div><div class="rg sl-track"><a href="https://maps.app.goo.gl/u8hkuc9RgapZTaak8" target="_blank" rel="noopener"><img src="{{ asset('images/lp-2026/img-dca4691ec3ea.jpg') }}" alt="Review Google HERVENT"><span>Lihat review asli di Google Maps →</span></a><a href="https://maps.app.goo.gl/u8hkuc9RgapZTaak8" target="_blank" rel="noopener"><img src="{{ asset('images/lp-2026/img-56ec481024a0.jpg') }}" alt="Review Google HERVENT"><span>Lihat review asli di Google Maps →</span></a><a href="https://maps.app.goo.gl/u8hkuc9RgapZTaak8" target="_blank" rel="noopener"><img src="{{ asset('images/lp-2026/img-ebcb1ba29f45.jpg') }}" alt="Review Google HERVENT"><span>Lihat review asli di Google Maps →</span></a></div></div></div>
+<div class="gar"><svg viewBox="0 0 46 50" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M23 3 5 10v14c0 12 8 20 18 23 10-3 18-11 18-23V10z"/><path d="m15 25 6 6 11-12"/></svg><div><b>Garansi 100% Aman</b><p>Hasil tidak sesuai mockup yang disetujui atau cacat produksi? Laporkan maksimal 7 hari setelah barang diterima dengan foto, unit yang memenuhi ketentuan akan kami ganti. Kelengkapan item dan kondisi produk juga kami periksa sebelum dikemas.</p></div></div></div></section>
 
-    <section class="s cg-faq" id="faq"><div class="wrap"><div class="center"><p class="eyebrow">Pertanyaan</p><h2 class="h2">Pertanyaan yang Sering Ditanyakan</h2></div><div class="cg-faq-list">
-      @foreach([
-        ['Apakah isi paket harus sama persis?', 'Tidak. Paket di atas adalah referensi awal; isi dan kombinasinya dapat disesuaikan dengan kebutuhan dan budget acara Anda.'],
-        ['Kenapa harga tidak dicantumkan?', 'Harga menyesuaikan jumlah, jenis item, dan tingkat custom. Konsultasikan brief Anda untuk mendapatkan penawaran yang relevan.'],
-        ['Berapa minimum order-nya?', 'Minimum order umumnya 50 pcs untuk item satuan dan 25 set untuk paket gift set.'],
-        ['Berapa lama waktu pengerjaan?', 'Estimasi tergantung jumlah dan spesifikasi produk. Tim kami akan mengonfirmasi jadwal setelah kebutuhan Anda dipahami.'],
-        ['Apakah tersedia faktur pajak?', 'Tersedia. USAHA SOLUSI BANGSA INDONESIA dapat menyiapkan faktur pajak serta dokumen vendor untuk kebutuhan administrasi perusahaan dan instansi.'],
-      ] as [$question, $answer])<details><summary>{{ $question }} <span aria-hidden="true">+</span></summary><p>{{ $answer }}</p></details>@endforeach
-    </div></div></section>
+<section class="sec faq gy" id="faq"><div class="w ct"><div class="eb">FAQ</div><h2 class="h2">Pertanyaan Seputar Seminar Kit</h2><div class="fl2"><details><summary>Berapa harga paket seminar kit custom?<i></i></summary><p>Harga mengikuti pilihan paket, isi, spesifikasi branding, dan jumlah pemesanan. Rentang harga tampil di setiap paket (mulai Rp15.800/paket untuk pemesanan 100+ paket); harga final dikonfirmasi lewat quotation.</p></details><details><summary>Berapa minimum order seminar kit?<i></i></summary><p>Paket berisi goodie bag minimal 50 paket, sedangkan paket lainnya mulai 25 paket. Minimum tertera pada setiap paket dan dikonfirmasi saat quotation.</p></details><details><summary>Apakah saya bisa mengganti isi paket?<i></i></summary><p>Bisa untuk item yang tersedia di katalog dan memenuhi ketentuan produksi. Perubahan isi dapat memengaruhi harga serta jadwal pengerjaan.</p></details><details><summary>Apakah bisa pesan untuk seminar yang sudah dekat?<i></i></summary><p>Tim HERVENT dapat memeriksa kemungkinan express service berdasarkan jumlah, pilihan paket, tanggal acara, dan lokasi pengiriman.</p></details><details><summary>Apakah harga sudah termasuk cetak logo?<i></i></summary><p>Ketentuan cetak logo mengikuti spesifikasi tiap paket. Biaya yang termasuk dijelaskan pada detail paket dan quotation.</p></details><details><summary>Apakah sampel seminar kit dapat dikirim ke kantor?<i></i></summary><p>Tersedia layanan pengiriman atau pengantaran sampel sesuai wilayah dan ketentuan. Biaya serta jadwal dikonfirmasi tim HERVENT.</p></details><details><summary>Apakah tersedia desain dan mockup gratis?<i></i></summary><p>HERVENT menyediakan bantuan preview penempatan logo sebelum produksi sesuai proses persetujuan desain.</p></details><details><summary>Apakah tersedia faktur pajak untuk perusahaan?<i></i></summary><p>Ya, HERVENT menyediakan faktur pajak dan dokumen vendor sesuai ketentuan yang berlaku.</p></details><details><summary>Apakah pesanan bisa dikirim ke luar Bandung?<i></i></summary><p>HERVENT melayani pengiriman ke seluruh Indonesia. Estimasi ongkir dan waktu pengiriman ditentukan berdasarkan alamat tujuan dan pesanan.</p></details><details><summary>Bagaimana jika ada item yang kurang atau cacat?<i></i></summary><p>Laporkan maksimal 7 hari setelah barang diterima dengan bukti foto. Penanganan mengikuti ketentuan garansi HERVENT.</p></details></div></div></section>
 
-    <section class="s cg-closing" id="konsultasi"><div class="wrap cg-closing-grid"><div><p class="eyebrow">Mulai konsultasi</p><h2 class="h2">Siapkan Seminar Kit yang <span>Mewakili Acara Anda.</span></h2><p class="lede">Ceritakan jumlah peserta, tanggal acara, dan perkiraan budget. Kami akan bantu pilihkan paket yang realistis dikerjakan.</p><div class="cg-closing-actions"><a href="{{ $whatsapp }}" class="btn b-light" target="_blank" rel="noopener noreferrer">WhatsApp 0811-367-905</a><a href="mailto:cs@hervent.co.id" class="btn b-outline-light">cs@hervent.co.id</a></div></div><address class="cg-address-card"><strong>Kantor pusat — Bandung</strong><span>Komplek Istana Kawaluyaan RW04, Jl. Kawaluyaan Indah XVII No.11, Jatisari, Buahbatu, Kota Bandung 40286</span></address></div></section>
-  </main>
+<section class="cta"><div class="w"><div class="eb">Minta Penawaran</div><h2>Sudah Tahu Jumlah Peserta dan Tanggal Acara? <span class="pkc">Kami Bantu Siapkan Paketnya.</span></h2>
+<p>Pilih paket yang tersedia, kirim jumlah peserta dan tanggal acara. Tim kami bantu memastikan spesifikasi, harga, dan jadwal produksi yang memungkinkan. Paket ekonomis hingga premium · Custom logo · Faktur pajak.</p>
+<div class="acts"><a class="btn gr" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20tertarik%20dengan%20Paket%20Seminar%20Kit%20untuk%20acara%20perusahaan.%0APaket%20yang%20diminati%3A%20%0AJumlah%20peserta%3A%20%0ATanggal%20acara%3A%20%0AMohon%20bantu%20konfirmasi%20harga%2C%20ketersediaan%20item%2C%20dan%20estimasi%20pengerjaannya.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran via WhatsApp</a><a class="btn ol" href="#katalog">Lihat Paket &amp; Harga</a></div></div></section>
 
-  <footer class="cg-footer"><div class="wrap cg-footer-grid"><div class="cg-footer-brand"><img src="{{ asset('images/Logo Hervent Footer Website.png') }}" alt="USAHA SOLUSI BANGSA INDONESIA"><p>CV. USAHA SOLUSI BANGSA INDONESIA. Corporate gift, promotional merchandise, dan souvenir kantor custom sejak 2009.</p><a class="cg-footer-site" href="https://hervent.co.id">Kunjungi hervent.co.id <span aria-hidden="true">↗</span></a></div><nav class="cg-footer-links" aria-label="Tautan cepat"><h2>Tautan cepat</h2><a href="https://hervent.co.id">Beranda</a><a href="{{ route('landing.seminar-kit') }}" data-scroll-target="paket-seminar">Pilihan paket</a><a href="#faq">FAQ</a><a href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">Konsultasi gratis</a></nav><address class="cg-footer-contact"><h2>Kontak</h2><a href="tel:+622287324188">(022) 87324188</a><a href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">0811-367-905</a><a href="mailto:cs@hervent.co.id">cs@hervent.co.id</a><span>Bandung, Indonesia</span></address></div><div class="wrap cg-footer-bottom"><span>© {{ date('Y') }} USAHA SOLUSI BANGSA INDONESIA. All rights reserved.</span><span>Seminar kit custom untuk acara perusahaan.</span></div></footer>
-  <a class="cg-floating-wa" href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer" aria-label="Ingin penawaran terbaik? Chat WhatsApp USAHA SOLUSI BANGSA INDONESIA" title="Chat WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.198.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.871.118.571-.086 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-    <i data-lucide="whatsapp" class="wa-floating-icon" aria-hidden="true"></i>
-    <div class="cg-floating-wa-copy" aria-hidden="true"><b>Ingin Penawaran Terbaik?</b><strong>Chat WhatsApp</strong></div>
-  </a>
-  @include('partials.whatsapp-banner-modal')
+<footer><div class="w"><div><img src="{{ asset('images/lp-2026/img-a9b4b0ad6927.png') }}" alt="HERVENT"><p>PT Aventama Hervent Solusindo<br>Vendor seminar kit custom untuk training, workshop, dan acara perusahaan.</p></div>
+<div><h5>ALAMAT</h5><ul><li>Komplek Istana Kawaluyaan RW04, Jl. Kawaluyaan Indah XVII No.11, Jatisari, Buahbatu, Bandung 40286</li></ul></div>
+<div><h5>KONTAK</h5><ul><li>WhatsApp 0811-367-905</li><li>Telepon (022) 87324188</li><li>cs@hervent.co.id</li></ul></div></div>
+<div class="w cp">© 2026 HERVENT. All rights reserved.</div></footer>
+
+<div class="ob" role="region" aria-label="Paket dipilih"><div class="w"><img id="obi" alt=""><div class="nm"><b id="obn"></b><span id="obs"></span></div>
+<span class="ql">Jumlah paket</span><div class="qt"><button type="button" id="qm" aria-label="Kurangi">−</button><input id="qty" type="number" min="25" step="25" value="100" inputmode="numeric" aria-label="Jumlah paket"><button type="button" id="qp" aria-label="Tambah">+</button></div>
+<div class="es"><small>Estimasi total</small><b id="obt"></b></div>
+<a class="btn gr" id="obw" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran</a><button class="x" id="obx" type="button" aria-label="Batalkan pilihan">×</button></div></div>
+<div class="mb"><a class="btn ol2" href="#katalog">Lihat Paket</a><a class="btn gr" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20tertarik%20dengan%20Paket%20Seminar%20Kit%20untuk%20acara%20perusahaan.%0APaket%20yang%20diminati%3A%20%0AJumlah%20peserta%3A%20%0ATanggal%20acara%3A%20%0AMohon%20bantu%20konfirmasi%20harga%2C%20ketersediaan%20item%2C%20dan%20estimasi%20pengerjaannya.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Chat WhatsApp</a></div>
+<script>
+(function(){
+var P={"kit-insight": {"name": "Insight", "lo": 15800, "hi": 18200, "min": 50, "items": "Goodie bag spunbond, Notes A6, Pulpen"}, "kit-summit": {"name": "Summit", "lo": 20800, "hi": 24000, "min": 50, "items": "Goodie bag spunbond, Notes A5, Pulpen, Pin button"}, "kit-suite-pen": {"name": "Suite Pen", "lo": 30000, "hi": 37500, "min": 25, "items": "Pulpen flashdisk, Hardbox, Pita satin, Kartu ucapan"}, "kit-empower": {"name": "Empower", "lo": 50000, "hi": 57500, "min": 50, "items": "Goodie bag spunbond, Notes A5, Pulpen, Name tag, Mug keramik, Pin button"}, "kit-suite-script": {"name": "Suite Script", "lo": 55000, "hi": 63300, "min": 50, "items": "Pulpen metal, Buku agenda, Goodie bag spunbond"}, "kit-optimum-tumvel": {"name": "Optimum Tumvel", "lo": 60000, "hi": 69000, "min": 50, "items": "Tumbler Japan, Goodie bag spunbond"}, "kit-nexus": {"name": "Nexus", "lo": 60500, "hi": 69600, "min": 25, "items": "Tote bag blacu, Notes A5, Pulpen, Name tag, Mug keramik, Gantungan kunci"}, "kit-optimum-exec": {"name": "Optimum Exec", "lo": 80000, "hi": 92000, "min": 50, "items": "Goodie bag, Tumbler, Notebook, Pulpen"}, "kit-optimum-tumflask": {"name": "Optimum Tumflask", "lo": 95000, "hi": 109300, "min": 25, "items": "Tumbler + 2 mug"}, "kit-optimum-prime": {"name": "Optimum Prime", "lo": 100000, "hi": 115000, "min": 50, "items": "Tumbler, Goodie bag kanvas, Mug"}, "kit-optimum-canvas": {"name": "Optimum Canvas", "lo": 104000, "hi": 119600, "min": 25, "items": "Notebook kulit, Tote bag, Pouch custom"}, "kit-optimum-desk": {"name": "Optimum Desk", "lo": 135000, "hi": 155300, "min": 50, "items": "Tumbler, Goodie bag kanvas, Kalender meja"}};var WA="62811367905",PROMO=@json($promoCode);
+var $=function(s,c){return(c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+function rp(n){return 'Rp'+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+var cur=null,ob=$('.ob'),qty=$('#qty'),showTab=null;
+$$('.tabs').forEach(function(tb){var sec=tb.closest('[data-sec]');
+ function show(g){$$('.tab',tb).forEach(function(t){t.classList.toggle('on',t.dataset.g===g)});$$('.pk',sec).forEach(function(c){c.classList.toggle('show',c.dataset.g===g)})}
+ showTab=show;$$('.tab',tb).forEach(function(t){t.addEventListener('click',function(){show(t.dataset.g)})});show(tb.dataset.first)});
+$$('[data-go]').forEach(function(b){b.addEventListener('click',function(e){if(showTab)showTab(b.dataset.go);if(b.tagName==='A')e.preventDefault();document.getElementById('katalog').scrollIntoView({behavior:'smooth'})})});
+function mn(){return cur?(P[cur].min||25):25}
+function upd(){
+ if(!cur){ob.classList.remove('on');document.body.classList.remove('has-ob');return}
+ var p=P[cur],q=Math.max(mn(),parseInt(qty.value)||mn());
+ $('#obn').textContent='Seminar Kit '+p.name;$('#obi').src=$('.pk[data-no="'+cur+'"] img').src;
+ $('#obs').textContent=rp(p.lo)+' – '+rp(p.hi)+' /paket';
+ $('#obt').textContent=rp(p.lo*q)+' – '+rp(p.hi*q);
+ var msg=PROMO+' Halo HERVENT, saya tertarik dengan Paket Seminar Kit.\nPaket: '+p.name+'\nIsi paket: '+p.items+'\nHarga katalog: '+rp(p.lo)+' – '+rp(p.hi)+'/paket\nJumlah: '+q+' paket (estimasi total '+rp(p.lo*q)+' – '+rp(p.hi*q)+')\nMinimal order: '+(p.min||25)+' paket\nTanggal acara: \nMohon bantu konfirmasi harga, ketersediaan item, dan estimasi pengerjaannya. Terima kasih.';
+ $('#obw').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+ ob.classList.add('on');document.body.classList.add('has-ob');
+ var jn=$('#jn');if(jn)jn.textContent=' · '+p.name;
+}
+function pick(k){cur=(cur===k)?null:k;if(cur&&(parseInt(qty.value)||0)<mn())qty.value=mn();$$('.pk[data-no]').forEach(function(c){c.classList.toggle('on',c.dataset.no===cur)});upd()}
+$$('.pk[data-no]').forEach(function(c){c.addEventListener('click',function(){pick(c.dataset.no)});c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(c.dataset.no)}})});
+$('#qm').addEventListener('click',function(){qty.value=Math.max(mn(),(parseInt(qty.value)||mn())-25);upd()});
+$('#qp').addEventListener('click',function(){qty.value=(parseInt(qty.value)||25)+25;upd()});
+qty.addEventListener('input',upd);qty.addEventListener('change',function(){qty.value=Math.max(mn(),parseInt(qty.value)||mn());upd()});
+$('#obx').addEventListener('click',function(){pick(cur)});
+var bn=$('#bn'),bb=$('#bb');
+function bud(){var n=Math.max(1,parseInt(bn.value)||1),b=parseInt(bb.value)||0,tot=n*b;
+ $('#bt').textContent=rp(tot);
+ var ok=Object.keys(P).filter(function(k){return P[k].lo<=b&&n>=P[k].min}).sort(function(a,c){return P[a].lo-P[c].lo}).map(function(k){return P[k].name});
+ $('#bok').textContent=n<25?'Minimum pemesanan 25 paket (paket berisi goodie bag minimal 50).':(ok.length?('Paket dalam budget: '+ok.join(', ')+'.'):'Budget di bawah harga paket termurah (mulai '+rp(15800)+'/paket).');
+ var msg=PROMO+' Halo HERVENT, saya ingin rekomendasi Paket Seminar Kit sesuai budget.\nJumlah peserta: '+n+'\nBudget per peserta: '+rp(b)+'\nEstimasi total anggaran produk: '+rp(tot)+'\nTanggal acara: \nMohon dibantu rekomendasi paket yang tersedia. Terima kasih.';
+ $('#bw').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg)}
+[bn,bb].forEach(function(e){e.addEventListener('input',bud)});bud();
+var jd=$('#jd'),jq=$('#jq'),jh=$('#jh'),jw=$('#jw');
+var t0=new Date();jd.min=t0.getFullYear()+'-'+('0'+(t0.getMonth()+1)).slice(-2)+'-'+('0'+t0.getDate()).slice(-2);
+var BL=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+function jad(){var d=jd.value,q=parseInt(jq.value)||'',txt='-',hint='';
+ if(d){var p=d.split('-'),dt=new Date(+p[0],+p[1]-1,+p[2]);txt=p[2]+' '+BL[+p[1]-1]+' '+p[0];var days=Math.round((dt-new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()))/864e5);hint=days>=0?('Acara '+days+' hari lagi. Tim kami cek kelayakan jadwal produksi dan pengirimannya.'):''}
+ jh.textContent=hint;
+ var nm=cur?P[cur].name:'(belum dipilih)';
+ var msg=PROMO+' Halo HERVENT, saya ingin cek jadwal produksi Seminar Kit.\nTanggal acara: '+(d?txt:'')+'\nJumlah paket: '+q+'\nPaket yang diminati: '+nm+'\nLokasi pengiriman: \nMohon dibantu cek kelayakan jadwal dan pilihan paket yang memungkinkan. Terima kasih.';
+ jw.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg)}
+[jd,jq].forEach(function(e){e.addEventListener('input',jad)});jad();
+var _u=upd;upd=function(){_u();jad()};
+
+// Horizontal sliders (1 row, 3 cards on desktop)
+document.querySelectorAll('.sl-wrap').forEach(function(wrap){
+  var track=wrap.querySelector('.sl-track'),prev=wrap.querySelector('[data-sl-prev]'),next=wrap.querySelector('[data-sl-next]');
+  if(!track)return;
+  function step(){var el=track.firstElementChild;return el?el.getBoundingClientRect().width+18:340;}
+  if(prev)prev.addEventListener('click',function(){track.scrollBy({left:-step(),behavior:'smooth'});});
+  if(next)next.addEventListener('click',function(){track.scrollBy({left:step(),behavior:'smooth'});});
+});
+})();
+</script>
 </body>
 </html>

@@ -6,308 +6,220 @@
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PG99TCB8');</script>
   <!-- End Google Tag Manager -->
-  <title>Corporate Gift &amp; Paket Souvenir Kantor untuk Kebutuhan Perusahaan Anda | USAHA SOLUSI BANGSA INDONESIA</title>
-  <meta name="description" content="Corporate Gift dan paket souvenir kantor USAHA SOLUSI BANGSA INDONESIA untuk kebutuhan perusahaan Anda. Susun paket custom dengan desain profesional, legalitas resmi, dan pengiriman ke seluruh Indonesia.">
+  <title>Corporate Gift Custom untuk Perusahaan, Sesuai Budget & Kebutuhan Anda | HERVENT</title>
+  <meta name="description" content="Siapkan hadiah perusahaan untuk karyawan, klien, mitra bisnis, hingga tamu VIP. Pilih paket Corporate Gift custom HERVENT sesuai budget dan kebutuhan.">
   <meta name="theme-color" content="#B81A1F">
   <link rel="canonical" href="{{ route('landing.corporate-gift') }}">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="id_ID">
-  <meta property="og:title" content="Corporate Gift &amp; Paket Souvenir Kantor untuk Kebutuhan Perusahaan Anda | USAHA SOLUSI BANGSA INDONESIA">
-  <meta property="og:description" content="Corporate Gift dan paket souvenir kantor USAHA SOLUSI BANGSA INDONESIA untuk kebutuhan perusahaan Anda dengan pilihan produk dan branding yang fleksibel.">
-  @vite(['resources/css/landing.css', 'resources/js/app.js'])
+  <meta property="og:title" content="Corporate Gift Custom untuk Perusahaan, Sesuai Budget & Kebutuhan Anda | HERVENT">
+  <meta property="og:description" content="Siapkan hadiah perusahaan untuk karyawan, klien, mitra bisnis, hingga tamu VIP. Pilih paket Corporate Gift custom HERVENT sesuai budget dan kebutuhan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ asset('css/lp-2026.css') }}">
   <link rel="icon" type="image/png" href="{{ asset('images/Icon Logo.png') }}">
-  <script type="application/ld+json"><?php echo json_encode([
-    '@context' => 'https://schema.org',
-    '@type' => 'Product',
-    'name' => 'Corporate Gift & Paket Souvenir Kantor untuk Kebutuhan Perusahaan Anda',
-    'brand' => ['@type' => 'Brand', 'name' => 'USAHA SOLUSI BANGSA INDONESIA'],
-    'description' => 'Corporate Gift dan paket souvenir kantor custom untuk kebutuhan perusahaan Anda.',
-    'manufacturer' => ['@type' => 'Organization', 'name' => 'CV. USAHA SOLUSI BANGSA INDONESIA'],
-  ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE); ?></script>
 </head>
 <body class="corporate-gift-page">
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PG99TCB8" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
   @php
-    $isCorpGiftUrl = request()->is('*souvenir-kantor-perusahaan*');
-    $promoCode = $isCorpGiftUrl ? 'HG' : 'HP';
-    $productName = $isCorpGiftUrl ? 'Corporate Gift' : 'Paket Souvenir';
-    $waText = $isCorpGiftUrl
-      ? '[HG] Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi corporate gift untuk perusahaan saya.'
-      : '[HP] Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi paket souvenir untuk perusahaan saya.';
-    $whatsapp = 'https://wa.me/62811367905?text='.urlencode($waText);
-    $mixItems = ['E-Money Custom', 'Mouse & Speaker', 'Tas Custom', 'Kalender', 'Flashdisk Kartu', 'Wood Series', 'Bolpoin', 'Jam Custom', 'Tumbler', 'Pouch Custom', 'Powerbank Custom', 'ID Card', 'Alat Kesehatan', 'Agenda & Notebook', 'Packaging', 'Leather Series'];
-    $mixIcons = [
-      'E-Money Custom' => 'credit-card',
-      'Mouse & Speaker' => 'mouse',
-      'Tas Custom' => 'shopping-bag',
-      'Kalender' => 'calendar',
-      'Flashdisk Kartu' => 'save',
-      'Wood Series' => 'package',
-      'Bolpoin' => 'pencil',
-      'Jam Custom' => 'clock',
-      'Tumbler' => 'bottle',
-      'Pouch Custom' => 'shopping-bag',
-      'Powerbank Custom' => 'battery-charging',
-      'ID Card' => 'credit-card',
-      'Alat Kesehatan' => 'heart-pulse',
-      'Agenda & Notebook' => 'notebook',
-      'Packaging' => 'package',
-      'Leather Series' => 'briefcase',
-    ];
-    $tiers = [
-      ['name' => 'Corporate Gift', 'image' => 'images/products/Corporate Gift/Corporate gift produk.png'],
-      ['name' => 'Seminar & Training', 'image' => 'images/products/Seminar & Training/Produk Seminar.png'],
-      ['name' => 'Gathering & Anniversary', 'image' => 'images/products/Gathering & Anniversary/produk setengah.png'],
-      ['name' => 'Client Appreciation', 'image' => 'images/products/Client Appreciation/client produk.png'],
-      ['name' => 'Events & Exhibition', 'image' => 'images/products/Event & Exhibition/event produk.png'],
-      ['name' => 'Holiday & Hampers', 'image' => 'images/products/Holiday & Hampers/hampers produk.png'],
-    ];
-    $giftSets = [
-      ['name' => 'Supreme Prestige', 'tag' => 'Executive gift', 'text' => 'Hardbox hitam · Agenda kulit · Tumbler · Pulpen', 'image' => 'images/products/Corporate Gift/Gift Set - Supreme Prestige.png'],
-      ['name' => 'Supreme Spectra', 'tag' => 'Signature gift', 'text' => 'Hardbox · Pouch kulit · Agenda · Pulpen', 'image' => 'images/products/Corporate Gift/Gift Set - Supreme Spectra.png'],
-      ['name' => 'Optimum Pulse', 'tag' => 'Business set', 'text' => 'Hardbox · Card holder · Gantungan kunci · Pulpen', 'image' => 'images/products/Corporate Gift/Gift Set - Optimum Pulse.png'],
-      ['name' => 'Optimum Vibe', 'tag' => 'Business set', 'text' => 'Hardbox · Card holder · Gantungan kunci · Pulpen', 'image' => 'images/products/Corporate Gift/Gift Set - Optimum Vibe.png'],
-      ['name' => 'Deluxe Aura', 'tag' => 'Executive set', 'text' => 'Hardbox · Agenda kulit · Flashdisk kayu · Pulpen · Jam meja', 'image' => 'images/products/Corporate Gift/Gift Set - Deluxe Aura.png'],
-      ['name' => 'Deluxe Glow', 'tag' => 'Executive set', 'text' => 'Hardbox · Agenda kulit · Flashdisk · Pulpen · Jam meja', 'image' => 'images/products/Corporate Gift/Gift Set - Deluxe Glow.png'],
-      ['name' => 'Ethnic Echo', 'tag' => 'Local character', 'text' => 'Totebag goni · Agenda kulit · Pulpen · Tumbler', 'image' => 'images/products/Corporate Gift/Gift Set - Ethnic Echo.png'],
-      ['name' => 'Ethnic Rhythms', 'tag' => 'Local character', 'text' => 'Tas kain motif · Pouch · Card holder · Gantungan kartu', 'image' => 'images/products/Corporate Gift/Gift Set - Ethnic Rhythms.png'],
-    ];
-    $clientLogos = glob(public_path('images/Logo Client Hervent/*.png')) ?: [];
-    sort($clientLogos, SORT_NATURAL | SORT_FLAG_CASE);
-    $logoRows = array_chunk($clientLogos, (int) ceil(count($clientLogos) / 2));
-    $googleMaps = 'https://maps.app.goo.gl/u8hkuc9RgapZTaak8';
+    $promoCode = request()->is('*souvenir-kantor-perusahaan*') ? '[HG]' : '[HP]';
   @endphp
 
-  <a class="cg-skip" href="#konten">Lewati ke konten</a>
+<header class="hd"><div class="w"><a href="#top"><img src="{{ asset('images/lp-2026/img-2b2441ce806f.png') }}" alt="HERVENT"></a>
+<nav><a href="#paket">Gift Set Premium</a><a href="#satuan">Produk Satuan</a><a href="#bukti">Portofolio</a><a href="#faq">FAQ</a></nav>
+<a class="btn dk sm" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20mendapatkan%20penawaran%20Corporate%20Gift%20untuk%20kebutuhan%20perusahaan.%0AKebutuhan%3A%20%0AJumlah%20penerima%3A%20%0ABudget%20per%20paket%3A%20%0AMohon%20dibantu%20rekomendasi%20paket%20yang%20tersedia.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran</a></div></header>
 
-  <header class="cg-nav" aria-label="Navigasi landing page">
-    <div class="wrap cg-nav-in">
-      <a class="cg-logo" href="{{ url('/') }}" aria-label="USAHA SOLUSI BANGSA INDONESIA">
-        <img src="{{ asset('images/Logo Landscape.png') }}" alt="USAHA SOLUSI BANGSA INDONESIA">
-      </a>
-      <a class="btn b-red cg-nav-cta" href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">Konsultasi Gratis</a>
-    </div>
-  </header>
+<section class="hero" id="top"><div class="w"><div>
+<div class="bdg"><i></i>Vendor Corporate Gift &amp; Souvenir Perusahaan · 10.000+ Customer</div>
+<h1>Corporate Gift Custom untuk Perusahaan, <span class="pkc">Sesuai Budget &amp; Kebutuhan Anda</span></h1>
+<p class="sb">Siapkan hadiah perusahaan untuk karyawan, klien, mitra bisnis, hingga tamu VIP. Pilih paket dari katalog, sesuaikan kombinasi merchandise dan branding, lalu dapatkan penawaran berdasarkan jumlah penerima dan anggaran Anda.</p>
+<div class="hp"><b>Paket mulai Rp118.800/set</b><span>qty 25 – 100+ set · harga final mengikuti isi paket, jumlah, dan spesifikasi branding</span></div>
+<div class="acts"><a class="btn wh" href="#paket">Lihat Paket &amp; Harga</a><a class="btn ol" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20mendapatkan%20penawaran%20Corporate%20Gift%20untuk%20kebutuhan%20perusahaan.%0AKebutuhan%3A%20%0AJumlah%20penerima%3A%20%0ABudget%20per%20paket%3A%20%0AMohon%20dibantu%20rekomendasi%20paket%20yang%20tersedia.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Rekomendasi Paket</a></div>
+<ul class="chk"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Gratis mockup</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Faktur pajak tersedia</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Garansi 100% Aman</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Kirim seluruh Indonesia</li></ul></div>
+<div class="hv"><div class="ph"><div class="logo-callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg><span>Our Logo Here</span></div><img src="{{ asset('images/lp-2026/img-65518a3b5100.webp') }}" alt="Contoh paket Corporate Gift hardbox HERVENT"></div>
+<div class="fl"><small>Momentum Executive</small><b>Rp273.600 – Rp314.600</b></div></div></div></section>
 
-  <main id="konten">
-    <section class="hero on-red cg-home-hero">
-      <div class="wrap hero-in" style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-        <span class="trust"><span class="dot"></span> Vendor Corporate Gift Sejak 2015 · 10000+ Customer Perusahaan</span>
-        <h1 class="h1" style="max-width: 22ch; margin-inline: auto;">Souvenir Perusahaan yang <span class="hl">Berbicara untuk Brand Anda</span></h1>
-        <p class="lede" style="max-width: 60ch; margin-inline: auto;">USAHA SOLUSI BANGSA INDONESIA membantu Anda menyiapkan Corporate Gift dan paket souvenir kantor yang relevan dengan kebutuhan perusahaan — dari hadiah karyawan sampai kebutuhan acara khusus. Pilih produknya, kuatkan branding-nya, dan siap kirim ke seluruh Indonesia.</p>
-        <div class="hero-cta" style="justify-content: center; width: 100%;">
-          <a href="{{ $whatsapp }}" class="btn b-red" target="_blank" rel="noopener noreferrer">
-            <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.086 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495.001.16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-            Konsultasi Gratis
-          </a>
-          <a href="{{ route('landing.corporate-gift') }}" class="btn b-line" data-scroll-target="susun-paket">Lihat Pilihan Paket</a>
-        </div>
-        <ul class="hero-mini" aria-label="Keunggulan USAHA SOLUSI BANGSA INDONESIA" style="margin-inline: auto; justify-content: center;">
-          <li><b>Sejak 2015</b>11 tahun berpengalaman</li>
-          <li><b>10000+</b>Customer perusahaan</li>
-          <li><b>Kantor</b>Kota Bandung</li>
-          <li><b>PPN</b>Faktur pajak tersedia</li>
-        </ul>
-      </div>
-    </section>
+<section class="lg"><div class="w"><h4>Dipercaya 10.000+ customer perusahaan, BUMN, dan instansi</h4><div class="row"><img src="{{ asset('images/lp-2026/img-aca5dc7ff6ae.png') }}" alt="" loading="lazy"><img src="{{ asset('images/lp-2026/img-5f4b3db383b4.png') }}" alt="" loading="lazy"><img src="{{ asset('images/lp-2026/img-b2201f480340.png') }}" alt="" loading="lazy"><img src="{{ asset('images/lp-2026/img-8b2ee88e0488.png') }}" alt="" loading="lazy"><img src="{{ asset('images/lp-2026/img-5bc9ca2db553.png') }}" alt="" loading="lazy"><img src="{{ asset('images/lp-2026/img-554b25536d82.png') }}" alt="" loading="lazy"><img src="{{ asset('images/lp-2026/img-0484167d45fe.png') }}" alt="" loading="lazy"><img src="{{ asset('images/lp-2026/img-11856a4b7acd.png') }}" alt="" loading="lazy"><img src="{{ asset('images/lp-2026/img-39fac05edcf2.png') }}" alt="" loading="lazy"><img src="{{ asset('images/lp-2026/img-8f661c0bdaea.png') }}" alt="" loading="lazy"><img src="{{ asset('images/lp-2026/img-713fb404feed.png') }}" alt="" loading="lazy"><img src="{{ asset('images/lp-2026/img-c252bffb532a.png') }}" alt="" loading="lazy"></div></div></section>
 
-    <section class="wall cg-proof" aria-label="Trusted By 10000+ Great Companies">
-      <p>Trusted By 10000+ Great Companies</p>
-      @foreach($logoRows as $rowIndex => $logos)
-        <div class="rail {{ $rowIndex === 0 ? 'a' : 'b' }}" aria-hidden="true">
-          @foreach(array_merge($logos, $logos) as $logo)
-            <span class="slot">
-              <img src="{{ asset('images/Logo Client Hervent/'.rawurlencode(basename($logo))) }}" alt="">
-            </span>
-          @endforeach
-        </div>
-      @endforeach
-    </section>
+<section class="sec gy" id="adv"><div class="w ct"><div class="eb">Keunggulan HERVENT</div><h2 class="h2">Kenapa Perusahaan Memilih <span class="red">HERVENT</span> untuk Corporate Gift?</h2>
+<div class="adv"><div class="wy"><div class="no">01</div><h3>Beragam merchandise dalam satu vendor</h3><p>Kombinasi produk kantor, aksesori, tumbler, agenda, dan packaging tanpa perlu mencari banyak vendor.</p></div><div class="wy"><div class="no">02</div><h3>Paket sesuai budget</h3><p>Pilih paket standar atau kombinasi item sesuai kebutuhan penerima dan anggaran perusahaan.</p></div><div class="wy"><div class="no">03</div><h3>Custom branding &amp; mockup gratis</h3><p>Tim HERVENT membantu preview penempatan logo serta pilihan branding sebelum produksi.</p></div><div class="wy"><div class="no">04</div><h3>Dokumen vendor &amp; faktur pajak</h3><p>Menyediakan dokumen pengadaan perusahaan dan faktur pajak sesuai ketentuan yang berlaku.</p></div><div class="wy"><div class="no">05</div><h3>Quality control sebelum kirim</h3><p>Produk diperiksa kesesuaian item, branding, dan kemasan sebelum dikemas dan dikirim.</p></div><div class="wy"><div class="no">06</div><h3>Pengiriman seluruh Indonesia</h3><p>Kami bantu menyiapkan dan mengirimkan ke lokasi yang disepakati.</p></div></div></div></section>
 
-    <section class="s cg-mix" id="susunsendiriisipaketnya" data-gift-builder><span id="susun-paket"></span>
-      <div class="wrap">
-        <p class="eyebrow">Lini souvenir kantor</p>
-        <h2 class="h2">Susun Sendiri Isi Paket Merchandise Perusahaan Anda</h2>
-        <p class="lede">Setiap perusahaan punya kebutuhan <strong>souvenir kantor</strong> yang berbeda. Karena itu, isi paket <strong>merchandise perusahaan</strong> Anda bisa disusun bebas — pilih kombinasi item yang paling pas dengan budget dan momen acara.</p>
-        <div class="cg-pills" aria-label="Pilih item untuk paket Anda">
-          @foreach($mixItems as $item)
-            <button type="button" class="cg-pill" data-gift-item="{{ $item }}" aria-pressed="false">
-              <span class="cg-pill-icon"><i data-lucide="{{ $mixIcons[$item] ?? 'package' }}" aria-hidden="true"></i></span>
-              <span>{{ $item }}</span>
-            </button>
-          @endforeach
-        </div>
-        <div class="cg-builder-note">
-          <p>Kombinasi item dapat disesuaikan dengan tim kami saat konsultasi.</p>
-          <a class="btn b-red" data-gift-wa href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">Konsultasikan pilihan</a>
-        </div>
-      </div>
-    </section>
+<section class="sec" id="tujuan"><div class="w ct"><div class="eb">Pilih Berdasarkan Tujuan</div><h2 class="h2">Corporate Gift untuk Setiap <span class="red">Momen Penting</span> Perusahaan</h2>
+<p class="ld">Setiap hadiah perusahaan punya tujuan berbeda. Pilih berdasarkan siapa penerimanya dan momen pemberiannya.</p>
+<div class="sl-wrap"><div class="sl-head"><button type="button" class="sl-btn" data-sl-prev aria-label="Geser kiri">&#8249;</button><button type="button" class="sl-btn" data-sl-next aria-label="Geser kanan">&#8250;</button></div><div class="cats sl-track"><a class="cat" href="#paket"><img src="{{ asset('images/lp-2026/img-039d4701b048.jpg') }}" alt="Employee Appreciation" loading="lazy"><em>01</em><div><b>Employee Appreciation</b><span>Apresiasi karyawan, penghargaan pencapaian kerja, dan program internal perusahaan.</span></div></a><a class="cat" href="#paket"><img src="{{ asset('images/lp-2026/img-9784616236ef.jpg') }}" alt="Client &amp; Partner Appreciation" loading="lazy"><em>02</em><div><b>Client &amp; Partner Appreciation</b><span>Hadiah untuk menjaga hubungan baik dengan klien, rekan bisnis, dan mitra.</span></div></a><a class="cat" href="#paket"><img src="{{ asset('images/lp-2026/img-dfca97d17616.jpg') }}" alt="Gathering &amp; Anniversary" loading="lazy"><em>03</em><div><b>Gathering &amp; Anniversary</b><span>Souvenir untuk merayakan momen perusahaan bersama karyawan, tamu, dan mitra.</span></div></a><a class="cat" href="#paket"><img src="{{ asset('images/lp-2026/img-5f7a84b16642.jpg') }}" alt="Executive &amp; VIP Gift" loading="lazy"><em>04</em><div><b>Executive &amp; VIP Gift</b><span>Gift set dengan kemasan dan isi premium untuk manajemen, eksekutif, atau tamu khusus.</span></div></a><a class="cat" href="#paket"><img src="{{ asset('images/lp-2026/img-3a176753251a.jpg') }}" alt="Event &amp; Exhibition Merchandise" loading="lazy"><em>05</em><div><b>Event &amp; Exhibition Merchandise</b><span>Merchandise untuk pengunjung, peserta acara, dan kebutuhan promosi perusahaan.</span></div></a><a class="cat" href="#paket"><img src="{{ asset('images/lp-2026/img-95ae759fd958.jpg') }}" alt="Holiday &amp; Hampers" loading="lazy"><em>06</em><div><b>Holiday &amp; Hampers</b><span>Paket hadiah untuk perayaan, akhir tahun, dan apresiasi perusahaan.</span></div></a></div></div>
+</div></section>
 
-    <section class="s cg-tiers" id="varianpaketsouvenirkantor"><span id="varian"></span>
-      <div class="wrap">
-        <div class="center">
-          <p class="eyebrow">Pilihan paket</p>
-          <h2 class="h2">Varian Paket Souvenir Kantor <span class="hl">Eksklusif</span></h2>
-          <p class="lede">Setiap paket dapat diubah jumlah item, warna, branding, dan kemasannya sesuai kebutuhan Anda.</p>
-        </div>
-        <div class="cg-card-grid cg-card-grid-three">
-          @foreach($tiers as $tier)
-            <article class="cg-product-card cg-category-card">
-              <img src="{{ asset($tier['image']) }}" alt="{{ $tier['name'] }} USAHA SOLUSI BANGSA INDONESIA" loading="lazy">
-              <div><h3 class="h3">{{ $tier['name'] }}</h3></div>
-            </article>
-          @endforeach
-        </div>
-        <div class="center cg-section-cta"><a href="{{ $whatsapp }}" class="btn b-red" target="_blank" rel="noopener noreferrer">Minta rekomendasi paket</a></div>
-      </div>
-    </section>
+<section class="sec gy" id="paket" data-sec><div class="w ct"><div class="eb">Paket Corporate Gift &amp; Harga</div>
+<h2 class="h2">Pilih Gift Set Premium untuk Hadiah yang <span class="red">Lebih Berkesan</span></h2>
+<p class="ld">Tentukan kisaran anggaran per hadiah, pilih satu paket, atur jumlahnya. Kami siapkan quotation dan mockup.</p>
+<div class="tabs" role="tablist" data-first="basic"><button class="tab on" data-g="basic" type="button"><b>Basic</b><span>< Rp150 rb</span></button><button class="tab" data-g="bisnis" type="button"><b>Bisnis</b><span>Rp150 – 300 rb</span></button><button class="tab" data-g="prem" type="button"><b>Premium</b><span>> Rp300 rb</span></button></div>
+<div class="grid"><article class="pk" data-g="basic" data-no="2" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-d511210cc183.webp') }}" alt="Essence Desk"><span class="tg">Harga termurah</span><span class="sz">Small Hardbox</span></div>
+<div class="pbd"><h3>Essence Desk</h3><div class="pi">4 item termasuk hardbox · Kode HB-02</div>
+<div class="pr"><b>Rp118.800 – Rp136.600</b><span>/set · qty 25 – 100+</span></div>
+<ul class="pl"><li>Card Holder</li><li>Pen Prive</li><li>Key Ring</li><li class="bx">Hardbox custom linen</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk" data-g="basic" data-no="6" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-5b2a94a9d29c.webp') }}" alt="Essence Note"><span class="sz">Medium Hardbox</span></div>
+<div class="pbd"><h3>Essence Note</h3><div class="pi">3 item termasuk hardbox · Kode HB-06</div>
+<div class="pr"><b>Rp119.300 – Rp137.200</b><span>/set · qty 25 – 100+</span></div>
+<ul class="pl"><li>Notebook Hardcover A5</li><li>Pen Prive</li><li class="bx">Hardbox flip-top + foam</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk" data-g="basic" data-no="3" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-419a98ffbde2.webp') }}" alt="Essence Sip"><span class="sz">Small Hardbox</span></div>
+<div class="pbd"><h3>Essence Sip</h3><div class="pi">3 item termasuk hardbox · Kode HB-03</div>
+<div class="pr"><b>Rp124.200 – Rp142.800</b><span>/set · qty 25 – 100+</span></div>
+<ul class="pl"><li>Tumbler Minora</li><li>Pen Purvey</li><li class="bx">Hardbox custom</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk cu" data-g="basic"><div class="pim"><img src="{{ asset('images/lp-2026/img-3431d04b6008.jpg') }}" alt="Custom request Basic"><span class="tg dk">Custom Request</span><span class="sz">Sesuai kebutuhan</span></div>
+<div class="pbd"><h3>Custom Basic Set</h3><div class="pi">Susun isi paket sendiri dari katalog</div>
+<div class="pr"><b class="cb">Harga sesuai request</b><span>kisaran budget Basic: < Rp150 rb/set</span></div>
+<ul class="pl"><li>Pilih item sendiri</li><li>Logo custom</li><li>Packaging pilihan</li></ul>
+<a class="sel" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20custom%20gift%20set%20untuk%20kisaran%20budget%20Basic%20%28%3C%20Rp150%20rb%20per%20set%29.%0AJumlah%20penerima%3A%20%0AIsi%20paket%20yang%20diinginkan%3A%20%0AMohon%20dibantu%20rekomendasi%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><span>Konsultasi Custom</span></a></div></article><article class="pk" data-g="bisnis" data-no="5" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-e5ed40f4a6cd.webp') }}" alt="Momentum Brew"><span class="sz">Medium Hardbox</span></div>
+<div class="pbd"><h3>Momentum Brew</h3><div class="pi">3 item termasuk hardbox · Kode HB-05</div>
+<div class="pr"><b>Rp174.600 – Rp200.700</b><span>/set · qty 25 – 100+</span></div>
+<ul class="pl"><li>Agenda AG 30</li><li>Mug Cyup</li><li class="bx">Hardbox sliding lid</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk" data-g="bisnis" data-no="1" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-8abd8e3a1dc7.webp') }}" alt="Momentum Tech"><span class="sz">Small Hardbox</span></div>
+<div class="pbd"><h3>Momentum Tech</h3><div class="pi">5 item termasuk hardbox · Kode HB-01</div>
+<div class="pr"><b>Rp263.100 – Rp328.800</b><span>/set · qty 25 – 100+</span></div>
+<ul class="pl"><li>Powerbank Prism 10.000 mAh</li><li>TWS Hype</li><li>Card Holder</li><li>Goodie Bag Spunbond</li><li class="bx">Hardbox flip-top</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk" data-g="bisnis" data-no="4" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-65518a3b5100.webp') }}" alt="Momentum Executive"><span class="sz">Medium Hardbox</span></div>
+<div class="pbd"><h3>Momentum Executive</h3><div class="pi">3 item termasuk hardbox · Kode HB-04</div>
+<div class="pr"><b>Rp273.600 – Rp314.600</b><span>/set · qty 25 – 100+</span></div>
+<ul class="pl"><li>Agenda Petaluxe</li><li>Tumbler Celestial</li><li class="bx">Hardbox custom</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk cu" data-g="bisnis"><div class="pim"><img src="{{ asset('images/lp-2026/img-a5a71e7c3ce2.jpg') }}" alt="Custom request Bisnis"><span class="tg dk">Custom Request</span><span class="sz">Sesuai kebutuhan</span></div>
+<div class="pbd"><h3>Custom Bisnis Set</h3><div class="pi">Susun isi paket sendiri dari katalog</div>
+<div class="pr"><b class="cb">Harga sesuai request</b><span>kisaran budget Bisnis: Rp150 – 300 rb/set</span></div>
+<ul class="pl"><li>Pilih item sendiri</li><li>Logo custom</li><li>Packaging pilihan</li></ul>
+<a class="sel" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20custom%20gift%20set%20untuk%20kisaran%20budget%20Bisnis%20%28Rp150%20%E2%80%93%20300%20rb%20per%20set%29.%0AJumlah%20penerima%3A%20%0AIsi%20paket%20yang%20diinginkan%3A%20%0AMohon%20dibantu%20rekomendasi%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><span>Konsultasi Custom</span></a></div></article><article class="pk" data-g="prem" data-no="8" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-15a6a5978260.webp') }}" alt="Zenith Pro"><span class="sz">Large Hardbox</span></div>
+<div class="pbd"><h3>Zenith Pro</h3><div class="pi">5 item termasuk hardbox · Kode HB-08</div>
+<div class="pr"><b>Rp388.200 – Rp485.300</b><span>/set · qty 25 – 100+</span></div>
+<ul class="pl"><li>Agenda Chapter</li><li>Pen Purvey</li><li>Flashdisk Metasync 16GB</li><li>Tumbler Cuparo</li><li class="bx">Hardbox flip-top + foam</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk" data-g="prem" data-no="9" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-471b9619a15e.webp') }}" alt="Zenith Daily"><span class="sz">Large Hardbox</span></div>
+<div class="pbd"><h3>Zenith Daily</h3><div class="pi">5 item termasuk hardbox · Kode HB-09</div>
+<div class="pr"><b>Rp422.200 – Rp527.800</b><span>/set · qty 25 – 100+</span></div>
+<ul class="pl"><li>Folding Umbrella 3-Fold</li><li>Tumbler Vista</li><li>Powerbank Pathway</li><li>Digital Clock Cyclock</li><li class="bx">Hardbox flip-top + foam</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk" data-g="prem" data-no="7" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-40b0e0efc2d1.webp') }}" alt="Zenith Ultimate"><span class="tg dk">Paling lengkap · 7 item</span><span class="sz">Large Hardbox</span></div>
+<div class="pbd"><h3>Zenith Ultimate</h3><div class="pi">7 item termasuk hardbox · Kode HB-07</div>
+<div class="pr"><b>Rp516.800 – Rp646.000</b><span>/set · qty 25 – 100+</span></div>
+<ul class="pl"><li>Tumbler Vista</li><li>Agenda Verb</li><li>Pen Purvey</li><li>Flashdisk Onyx 16GB</li><li>Bluetooth Speaker Bounce</li><li>Powerbank Prism</li><li class="bx">Hardbox flip-top + foam</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk cu" data-g="prem"><div class="pim"><img src="{{ asset('images/lp-2026/img-2d221295f7ca.jpg') }}" alt="Custom request Premium"><span class="tg dk">Custom Request</span><span class="sz">Sesuai kebutuhan</span></div>
+<div class="pbd"><h3>Custom Premium Set</h3><div class="pi">Susun isi paket sendiri dari katalog</div>
+<div class="pr"><b class="cb">Harga sesuai request</b><span>kisaran budget Premium: > Rp300 rb/set</span></div>
+<ul class="pl"><li>Pilih item sendiri</li><li>Logo custom</li><li>Packaging pilihan</li></ul>
+<a class="sel" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20custom%20gift%20set%20untuk%20kisaran%20budget%20Premium%20%28%3E%20Rp300%20rb%20per%20set%29.%0AJumlah%20penerima%3A%20%0AIsi%20paket%20yang%20diinginkan%3A%20%0AMohon%20dibantu%20rekomendasi%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><span>Konsultasi Custom</span></a></div></article></div>
+<p class="note">Harga berupa estimasi per set, sudah termasuk branding logo pada item &amp; kemasan sesuai spesifikasi paket. Kartu Custom Request untuk isi paket sesuai keinginan Anda. Qty besar cenderung mendekati batas bawah. Harga final mengikuti jumlah, isi, dan spesifikasi di quotation.</p>
+<div class="bg"><div><div class="eb">Budget Planning</div><h3>Sudah punya budget Corporate Gift?</h3><p>Isi jumlah penerima dan anggaran per hadiah. Kami bantu merekomendasikan paket yang masuk budget.</p><p id="bok" style="margin-top:10px;font-weight:600;color:#b91a1f"></p></div>
+<div class="bf"><div><label for="bn">Jumlah penerima</label><input id="bn" type="number" min="1" value="100" inputmode="numeric"></div><div><label for="bb">Budget per penerima (Rp)</label><input id="bb" type="number" min="0" step="5000" value="150000" inputmode="numeric"></div><div><label for="br">Cadangan anggaran (Rp)</label><input id="br" type="number" min="0" step="100000" value="0" inputmode="numeric"></div>
+<div class="bt"><div><small>Estimasi total anggaran (ilustrasi budget, bukan penawaran resmi). Belum termasuk pajak dan ongkir bila tidak termasuk harga produk.</small><b id="bt"></b></div><a class="btn rd" id="bw" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Rekomendasi Sesuai Budget</a></div></div></div></div></section>
 
-    <section class="s cg-signature">
-      <div class="wrap">
-        <div class="center"><p class="eyebrow">Untuk momen istimewa</p><h2 class="h2">Gift Set Premium untuk Momen yang Lebih <span class="hl">Personal</span></h2><p class="lede">Untuk apresiasi klien VIP, hadiah eksekutif, atau souvenir perusahaan yang membutuhkan kesan lebih eksklusif.</p></div>
-        <div class="cg-card-grid">
-          @foreach($giftSets as $gift)
-            <article class="cg-product-card cg-gift-card"><img src="{{ asset($gift['image']) }}" alt="Gift set {{ $gift['name'] }}" loading="lazy"><div><p class="eyebrow">{{ $gift['tag'] }}</p><h3 class="h3">{{ $gift['name'] }}</h3><p>{{ $gift['text'] }}</p></div></article>
-          @endforeach
-        </div>
-      </div>
-    </section>
+<section class="sec solo" id="satuan"><div class="w ct"><div class="eb">Pesanan Satuan</div>
+<h2 class="h2">Tidak Perlu Hardbox? Pilih <span class="red">Produk Satuan</span> Langsung</h2>
+<p class="ld">Tumbler, buku agenda, dan seminar kit juga bisa dipesan tanpa hardbox. Pilih produk, atur jumlahnya, dan lihat estimasi harganya.</p>
+<div class="grid"><article class="pk sl alw" data-g="tumbler" data-no="tumbler-vista" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-e43f72a92322.jpg') }}" alt="Vista"><span class="sz">Tumbler</span></div>
+<div class="pbd"><h3>Vista</h3><div class="pi">Pesanan satuan · tanpa hardbox</div>
+<div class="pr"><b>Rp56.500 – Rp68.800</b><span>/pcs · qty 25 – 100</span></div>
+<ul class="pl"><li>Sudah termasuk cetak digital 1 sisi</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl alw" data-g="agenda" data-no="agenda-verb" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-069180dce2c6.jpg') }}" alt="Verb New Cover"><span class="sz">Buku Agenda</span></div>
+<div class="pbd"><h3>Verb New Cover</h3><div class="pi">Pesanan satuan · tanpa hardbox</div>
+<div class="pr"><b>Rp45.300 – Rp49.400</b><span>/pcs · qty 25 – 250</span></div>
+<ul class="pl"><li>PU Leather</li><li>100 sheets</li><li>Sudah termasuk UV print 1 sisi</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl alw" data-g="kit" data-no="kit-empower" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-0179935fe7aa.jpg') }}" alt="Empower"><span class="sz">Seminar Kit</span></div>
+<div class="pbd"><h3>Empower</h3><div class="pi">Paket seminar · isi sesuai spesifikasi</div>
+<div class="pr"><b>Rp50.000 – Rp57.500</b><span>/paket · qty 25 – 100+</span></div>
+<ul class="pl"><li>Spunbond Goodie Bag</li><li>Notes A5</li><li>Insert Paper Pen</li><li>Name Tag</li><li>Ceramic Mug</li><li>Pin Button 44 cm</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk cu oth alw"><div class="pim"><img src="{{ asset('images/lp-2026/img-19bdca8bba8b.jpg') }}" alt="Produk lain sesuai request"><span class="tg dk">Other</span><span class="sz">Sesuai kebutuhan</span></div>
+<div class="pbd"><h3>Produk Lain</h3><div class="pi">Merchandise di luar tumbler, agenda &amp; seminar kit</div>
+<div class="pr"><b class="cb">Harga sesuai request</b><span>qty dan spesifikasi dikonfirmasi di quotation</span></div>
+<ul class="pl"><li>Powerbank</li><li>Flashdisk</li><li>Tas &amp; pouch</li><li>Kalender</li><li>Jam</li><li>ID card</li></ul>
+<a class="sel" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20mencari%20produk%20lain%20untuk%20corporate%20gift%20/%20merchandise%20perusahaan.%0AProduk%20yang%20dicari%3A%20%0AJumlah%3A%20%0ABudget%20per%20pcs%3A%20%0AMohon%20dibantu%20rekomendasi%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><span>Tanya Produk Lain</span></a></div></article></div>
+<p class="note">Harga estimasi per pcs/paket. Tumbler sudah termasuk cetak digital 1 sisi, agenda sudah termasuk UV print 1 sisi, seminar kit sesuai spesifikasi isi paket. Qty besar cenderung mendekati batas bawah; harga final di quotation.</p>
+<div class="combo"><div><h3>Butuh produk lain atau katalog lengkap?</h3><p>Masih banyak model tumbler, agenda, dan paket seminar kit. Kirim kebutuhan Anda, kami kirim pilihan yang sesuai.</p></div>
+<a class="btn rd" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20menyusun%20Corporate%20Gift%20dari%20item%20katalog%20%28kombinasi%20sendiri%29.%0AItem%20yang%20diinginkan%3A%20%0AJumlah%20set%3A%20%0ABudget%20per%20set%3A%20%0AMohon%20dibantu%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Tanya Katalog Lengkap</a></div></div></section>
 
-    <section class="s cg-benefits">
-      <div class="wrap cg-two-col">
-        <div><p class="eyebrow">Keunggulan</p><h2 class="h2">Kenapa Perusahaan Memilih <span class="hl">USAHA SOLUSI BANGSA INDONESIA</span></h2><p class="lede">Kami membantu prosesnya dari rekomendasi produk sampai produk selesai dikirim, supaya Anda tidak perlu koordinasi dengan banyak vendor.</p></div>
-        <div class="cg-benefit-list">
-          @foreach([
-            ['Bebas Custom Request', 'Pilih produk, kombinasi isi, dan branding yang sesuai kebutuhan acara maupun brand Anda.'],
-            ['Legalitas Resmi', 'CV. USAHA SOLUSI BANGSA INDONESIA siap dengan dokumen vendor dan faktur pajak untuk pengadaan perusahaan.'],
-            ['Desain & Mockup Gratis', 'Tim kami membantu visual penempatan logo sebelum produksi dimulai.'],
-            ['QC sebelum Kirim', 'Setiap batch dikontrol sebelum dikemas dan dikirim ke alamat tujuan Anda.'],
-          ] as $index => [$title, $text])
-            <article><span>0{{ $index + 1 }}</span><div><h3 class="h3">{{ $title }}</h3><p>{{ $text }}</p></div></article>
-          @endforeach
-        </div>
-      </div>
-    </section>
+<section class="sec gy" id="susun"><div class="w ct"><div class="eb">Susun dari Katalog HERVENT</div><h2 class="h2">Susun Corporate Gift dari Pilihan <span class="red">Merchandise HERVENT</span></h2>
+<p class="ld">Ingin kombinasi berbeda dari paket standar? Pilih item dari katalog sesuai penerima, budget, dan identitas perusahaan.</p>
+<div class="chips"><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span>E-Money Custom</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 7v4"/></svg><span>Mouse &amp; Speaker</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Tas Custom</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Kalender</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h12l2 2v16H5z"/><path d="M8 3v6h8V3M8 21v-7h8v7"/></svg><span>Flashdisk Kartu</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg><span>Wood Series</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg><span>Bolpoin</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Jam Custom</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="8" height="13" rx="2"/><path d="M10 8V5h4v3M8 13h8"/></svg><span>Tumbler</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Pouch Custom</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2M10 9l-2 3h4l-2 3"/></svg><span>Powerbank Custom</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span>ID Card</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg><span>Alat Kesehatan</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="13" height="18" rx="2"/><path d="M3 7h4M3 12h4M3 17h4M10 3v18"/></svg><span>Agenda &amp; Notebook</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg><span>Packaging</span></div><div class="chp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></svg><span>Leather Series</span></div></div>
+<div style="margin-top:26px"><a class="btn rd" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20menyusun%20Corporate%20Gift%20dari%20item%20katalog%20%28kombinasi%20sendiri%29.%0AItem%20yang%20diinginkan%3A%20%0AJumlah%20set%3A%20%0ABudget%20per%20set%3A%20%0AMohon%20dibantu%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Konsultasi Kombinasi Paket</a></div>
+<p class="mini">Kombinasi item, pilihan warna, dan branding disesuaikan dengan ketersediaan produk serta ketentuan minimum pemesanan.</p></div></section>
 
-    <section class="s cg-gallery" id="portofolio">
-      <div class="wrap"><div class="center"><p class="eyebrow">Portofolio</p><h2 class="h2">Hasil Produksi untuk Berbagai <span class="hl">Perusahaan</span></h2></div>
-        <div class="cg-gallery-grid">
-          @php
-            $portfolioPreviewImages = glob(public_path('images/Portofolio/*')) ?: [];
-            natsort($portfolioPreviewImages);
-          @endphp
-          @foreach(array_values($portfolioPreviewImages) as $image)
-            @php
-              $filename = basename($image);
-            @endphp
-            <img src="{{ asset('images/Portofolio/' . rawurlencode($filename)) }}" alt="Portofolio corporate gift USAHA SOLUSI BANGSA INDONESIA" loading="lazy">
-          @endforeach
-        </div>
-      </div>
-    </section>
 
-    <section class="s cg-reviews">
-      <div class="wrap"><div class="center"><p class="eyebrow">Testimoni</p><h2 class="h2">Kami Tidak Mengatakan Kami Terbaik, <span class="hl">Merekalah yang Mengatakannya</span></h2></div>
-        <div class="cg-review-grid">
-          @foreach([
-            ['Asraini Audia Hardarinata', 'Custom souvenir ke Bandung karena di Karawang harganya jauh lebih tinggi. USAHA SOLUSI BANGSA INDONESIA terbaik dari pelayanan, harga, dan kualitasnya. Sangat sabar mengikuti keinginan customer.', '4 ulasan · 9 foto'],
-            ['Yusuf Elok', 'Produsen hardbox gift dan custom tumbler terlengkap di Bandung.', 'Local Guide · 51 ulasan'],
-            ['Wisni Pratistari', 'Pesanan tumbler mini dengan nama individual hasilnya bagus dan tepat waktu sesuai jadwal. Pelayanan baik, pengiriman paket juga lancar.', '1 ulasan · 1 foto'],
-            ['Sri Suci Wijayanti', 'Produk bagus sesuai yang ditawarkan. Pelayanannya ramah dan baik, jadi untuk yang mencari merchandise jangan ragu pesan di USAHA SOLUSI BANGSA INDONESIA.', '2 ulasan · 3 foto'],
-            ['HARI', 'Tempat membuat berbagai macam suvenir hingga seragam. Harga flashdisk terjangkau, pelayanan ramah dan baik, tempatnya juga nyaman.', 'Local Guide · 355 ulasan'],
-            ['Nabila Rifda', 'Pertama kali pesan dan sangat puas dengan servicenya. Admin ramah, helpful, sabar saat revisi desain, dan waktu pengerjaan sesuai ekspektasi.', 'Local Guide · 77 ulasan'],
-          ] as [$name, $quote, $meta])
-            <blockquote>
-              <span class="cg-stars" aria-label="5 dari 5 bintang">★★★★★</span>
-              <p>“{{ $quote }}”</p>
-              <footer><strong>{{ $name }}</strong><span>{{ $meta }}</span></footer>
-            </blockquote>
-          @endforeach
-        </div>
-        <p class="cg-review-disclaimer">*Ulasan nyata klien USAHA SOLUSI BANGSA INDONESIA yang dirangkum dari Google Reviews.</p>
-        <h3 class="cg-google-title">Review Google Kami</h3>
-        <div class="cg-google-grid">
-          @foreach([
-            ['images/products/Testimoni/Hampers.jpg', 'Hasil produksi hampers custom USAHA SOLUSI BANGSA INDONESIA'],
-            ['images/products/Testimoni/Giftset.jpg', 'Hasil produksi gift set custom USAHA SOLUSI BANGSA INDONESIA'],
-            ['images/products/Testimoni/Flashdisk.jpg', 'Hasil produksi flashdisk custom USAHA SOLUSI BANGSA INDONESIA'],
-          ] as [$image, $alt])
-            <a class="cg-google-card" href="{{ $googleMaps }}" target="_blank" rel="noopener noreferrer" aria-label="Lihat ulasan USAHA SOLUSI BANGSA INDONESIA di Google Maps">
-              <img class="cg-google-review-image" src="{{ asset($image) }}" alt="{{ $alt }}" loading="lazy">
-              <div class="cg-google-card-foot"><span>Lihat review asli di Google Maps</span><span aria-hidden="true">→</span></div>
-            </a>
-          @endforeach
-        </div>
-      </div>
-    </section>
 
-    <section class="s cg-guarantee"><div class="wrap cg-guarantee-box"><div class="cg-guarantee-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.75 20 6v5.7c0 4.75-3.4 8.1-8 9.55-4.6-1.45-8-4.8-8-9.55V6l8-3.25Z"/><path d="m8.7 12 2.15 2.15 4.45-4.45"/></svg></div><div><p class="eyebrow">Garansi USAHA SOLUSI BANGSA INDONESIA</p><h2 class="h2">Garansi yang Membuat Anda Tenang</h2><p>Hasil tidak sesuai mockup atau ada cacat produksi? Laporkan maksimal 7 hari setelah barang diterima dengan foto, dan unit akan kami ganti.</p></div></div></section>
+<section class="sec" id="bukti"><div class="w ct"><div class="eb">Portofolio &amp; Testimoni</div><h2 class="h2">Hasil Produksi untuk Berbagai <span class="red">Perusahaan</span></h2>
+<div class="pg2"><img src="{{ asset('images/lp-2026/img-313f438b9ed8.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-42ee131e8219.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-b41d30b9210a.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-70aa2dcbde87.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-eb54a134251a.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-01d765ea38be.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-1e29f6bccb3e.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-389dc61257d3.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-491f93655e34.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-7223f1a3cb25.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-1668c30a2faa.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-43bb49b932b0.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-814037348ff5.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-e3275d8b8354.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-f5305bb676e2.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-939d808e94d8.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-2d9b1b42b1f6.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-b66029a4e6f8.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-e862c0b8859a.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"><img src="{{ asset('images/lp-2026/img-713938d54c96.jpg') }}" alt="Hasil produksi corporate gift HERVENT" loading="lazy"></div>
+<h2 class="h2" style="margin-top:56px;font-size:clamp(24px,2.8vw,34px)">Kami Tidak Mengatakan Kami Terbaik, <span class="red">Merekalah yang Mengatakannya</span></h2>
+<div class="sl-wrap"><div class="sl-head"><button type="button" class="sl-btn" data-sl-prev aria-label="Geser kiri">&#8249;</button><button type="button" class="sl-btn" data-sl-next aria-label="Geser kanan">&#8250;</button></div><div class="ts-w6 sl-track"><figure class="ts"><div class="st">★★★★★</div><blockquote>“Custom souvenir ke Bandung karena di Karawang harganya jauh lebih tinggi. HERVENT terbaik dari pelayanan, harga, dan kualitasnya. Sangat sabar mengikuti keinginan customer.”</blockquote><figcaption>Asraini Audia Hardarinata<small>4 ulasan · 9 foto</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Produsen hardbox gift dan custom tumbler terlengkap di Bandung.”</blockquote><figcaption>Yusuf Elok<small>Local Guide · 51 ulasan</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Pesanan tumbler mini dengan nama individual hasilnya bagus dan tepat waktu sesuai jadwal. Pelayanan baik, pengiriman paket juga lancar.”</blockquote><figcaption>Wisni Pratistari<small>1 ulasan · 1 foto</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Produk bagus sesuai yang ditawarkan. Pelayanannya ramah dan baik, jadi untuk yang mencari merchandise jangan ragu pesan di HERVENT.”</blockquote><figcaption>Sri Suci Wijayanti<small>2 ulasan · 3 foto</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Tempat membuat berbagai macam suvenir hingga seragam. Harga flashdisk terjangkau, pelayanan ramah dan baik, tempatnya juga nyaman.”</blockquote><figcaption>HARI<small>Local Guide · 355 ulasan</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Pertama kali pesan dan sangat puas dengan servicenya. Admin ramah, helpful, sabar saat revisi desain, dan waktu pengerjaan sesuai ekspektasi.”</blockquote><figcaption>Nabila Rifda<small>Local Guide · 77 ulasan</small></figcaption></figure></div></div><p class="mini">*Ulasan nyata klien HERVENT yang dirangkum dari Google Reviews.</p>
+<div class="rv"><h3>Review Google Kami</h3><div class="sl-wrap"><div class="sl-head"><button type="button" class="sl-btn" data-sl-prev aria-label="Geser kiri">&#8249;</button><button type="button" class="sl-btn" data-sl-next aria-label="Geser kanan">&#8250;</button></div><div class="rg sl-track"><a href="https://maps.app.goo.gl/u8hkuc9RgapZTaak8" target="_blank" rel="noopener"><img src="{{ asset('images/lp-2026/img-a7799a63f0b4.jpg') }}" alt="Review Google HERVENT" loading="lazy"><span>Lihat review asli di Google Maps →</span></a><a href="https://maps.app.goo.gl/u8hkuc9RgapZTaak8" target="_blank" rel="noopener"><img src="{{ asset('images/lp-2026/img-218e7e5c130f.jpg') }}" alt="Review Google HERVENT" loading="lazy"><span>Lihat review asli di Google Maps →</span></a><a href="https://maps.app.goo.gl/u8hkuc9RgapZTaak8" target="_blank" rel="noopener"><img src="{{ asset('images/lp-2026/img-e5b1906d5d5a.jpg') }}" alt="Review Google HERVENT" loading="lazy"><span>Lihat review asli di Google Maps →</span></a></div></div></div>
+<div class="gar"><svg viewBox="0 0 46 50" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M23 3 5 10v14c0 12 8 20 18 23 10-3 18-11 18-23V10z"/><path d="m15 25 6 6 11-12"/></svg><div><b>Garansi 100% Aman</b><p>Hasil tidak sesuai mockup yang disetujui atau cacat produksi? Laporkan maksimal 7 hari setelah barang diterima dengan foto, unit yang memenuhi ketentuan akan kami ganti.</p></div></div></div></section>
 
-    <section class="s cg-faq" id="faq"><div class="wrap"><div class="center"><p class="eyebrow">Pertanyaan</p><h2 class="h2">Pertanyaan yang Sering Ditanyakan</h2></div>
-      <div class="cg-faq-list">
-        @foreach([
-          ['Bagaimana cara mendapatkan harga corporate gift?', 'Kirim jumlah penerima, kebutuhan acara, dan perkiraan budget melalui WhatsApp. Tim kami akan menyusun opsi dan penawaran yang relevan.'],
-          ['Berapa minimum order pemesanan?', 'Minimum order umumnya 50 pcs untuk item satuan dan 25 set untuk gift set. Kebutuhan khusus dapat dikonsultasikan lebih dahulu.'],
-          ['Apakah desain dan mockup dikenakan biaya?', 'Tidak. Desain serta mockup untuk approval sebelum produksi disediakan tanpa biaya tambahan.'],
-          ['Berapa lama waktu pengerjaan?', 'Estimasi mengikuti jumlah, spesifikasi, dan jadwal produksi. Tim akan mengonfirmasi jadwal setelah kebutuhan Anda dipahami.'],
-          ['Apakah tersedia faktur pajak?', 'Tersedia. USAHA SOLUSI BANGSA INDONESIA dapat menyiapkan faktur pajak dan dokumen vendor untuk kebutuhan administrasi perusahaan.'],
-        ] as [$question, $answer])
-          <details><summary>{{ $question }} <span aria-hidden="true">+</span></summary><p>{{ $answer }}</p></details>
-        @endforeach
-      </div>
-    </div></section>
+<section class="sec faq gy" id="faq"><div class="w ct"><div class="eb">FAQ</div><h2 class="h2">Pertanyaan Seputar Corporate Gift</h2><div class="fl2"><details><summary>Berapa harga Corporate Gift per paket?<i></i></summary><p>Harga mengikuti isi, packaging, branding, dan jumlah pesanan. Rentang harga ditampilkan pada masing-masing paket Hardbox; harga final dikonfirmasi lewat quotation.</p></details><details><summary>Berapa minimum order Corporate Gift?<i></i></summary><p>Rentang harga di halaman ini berlaku untuk qty 25 – 100+ set. MOQ berbeda menurut jenis paket dan item penyusunnya, dan dikonfirmasi saat quotation.</p></details><details><summary>Apakah bisa membuat paket sesuai budget perusahaan?<i></i></summary><p>Bisa memilih paket yang tersedia atau kombinasi item katalog sesuai budget dan ketentuan produksi.</p></details><details><summary>Apakah isi gift set bisa diganti?<i></i></summary><p>Dapat disesuaikan menggunakan item katalog yang tersedia, setelah perubahan harga dan jadwal dikonfirmasi.</p></details><details><summary>Apakah bisa custom logo pada kemasan?<i></i></summary><p>Tergantung jenis packaging serta metode cetak yang tersedia. Detailnya dijelaskan pada quotation.</p></details><details><summary>Apakah tersedia paket untuk klien VIP?<i></i></summary><p>Tersedia koleksi Gift Set Premium dan Executive berdasarkan katalog HERVENT.</p></details><details><summary>Apakah bisa mendapat quotation untuk approval purchasing?<i></i></summary><p>Tim HERVENT membantu menyiapkan penawaran berdasarkan produk, quantity, dan spesifikasi pesanan.</p></details><details><summary>Apakah tersedia faktur pajak dan dokumen vendor?<i></i></summary><p>Ya, HERVENT menyediakan dokumen pengadaan dan faktur pajak sesuai ketentuan.</p></details><details><summary>Berapa lama produksi Corporate Gift?<i></i></summary><p>Bergantung pada jumlah, isi, packaging, branding, dan kapasitas produksi. Jadwal dikonfirmasi sebelum PO.</p></details><details><summary>Apakah ada diskon untuk order besar?<i></i></summary><p>Harga mengikuti quantity tier dan promo yang berlaku. Tim HERVENT dapat menyiapkan quotation berdasarkan kebutuhan.</p></details><details><summary>Bagaimana jika ada item rusak atau tidak sesuai?<i></i></summary><p>Klaim dapat diajukan maksimal 7 hari setelah penerimaan dengan bukti foto, sesuai ketentuan garansi.</p></details></div></div></section>
 
-    <section class="s cg-closing" id="konsultasi">
-      <div class="wrap cg-closing-grid">
-        <div>
-          <p class="eyebrow">Jadi partner kami</p>
-          <h2 class="h2">Reputasi brand Anda adalah <span>prioritas kami.</span></h2>
-          <p class="lede">Kirim tanggal acara dan jumlah penerima. Kami balas dengan opsi yang masih realistis dikerjakan sampai tanggal itu.</p>
-          <div class="cg-closing-actions">
-            <a href="{{ $whatsapp }}" class="btn b-light" data-gift-wa target="_blank" rel="noopener noreferrer">WhatsApp 0811-367-905</a>
-            <a href="mailto:cs@hervent.co.id" class="btn b-outline-light">cs@hervent.co.id</a>
-          </div>
-        </div>
-        <address class="cg-address-card">
-          <strong>Kantor pusat — Bandung</strong>
-          <span>Komplek Istana Kawaluyaan RW04, Jl. Kawaluyaan Indah XVII No.11, Jatisari, Buahbatu, Kota Bandung 40286</span>
-        </address>
-      </div>
-    </section>
-  </main>
+<section class="cta"><div class="w"><div class="eb">Minta Penawaran</div><h2>Corporate Gift untuk Karyawan, Klien, atau Mitra? <span class="pkc">Kami Siap Bantu.</span></h2>
+<p>Dapatkan rekomendasi produk, pilihan branding, dan quotation untuk kebutuhan pengadaan perusahaan. Paket sesuai budget · Custom logo · Mockup gratis · Faktur pajak tersedia.</p>
+<div class="acts"><a class="btn gr" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20mendapatkan%20penawaran%20Corporate%20Gift%20untuk%20kebutuhan%20perusahaan.%0AKebutuhan%3A%20%0AJumlah%20penerima%3A%20%0ABudget%20per%20paket%3A%20%0AMohon%20dibantu%20rekomendasi%20paket%20yang%20tersedia.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Quotation via WhatsApp</a><a class="btn ol" href="#paket">Lihat Pilihan Paket</a></div></div></section>
 
-  <footer class="cg-footer">
-    <div class="wrap cg-footer-grid">
-      <div class="cg-footer-brand">
-        <img src="{{ asset('images/Logo Hervent Footer Website.png') }}" alt="USAHA SOLUSI BANGSA INDONESIA">
-        <p>CV. USAHA SOLUSI BANGSA INDONESIA. Corporate gift, promotional merchandise, dan souvenir kantor custom sejak 2009.</p>
-        <a class="cg-footer-site" href="https://hervent.co.id">Kunjungi hervent.co.id <span aria-hidden="true">↗</span></a>
-      </div>
-      <nav class="cg-footer-links" aria-label="Tautan cepat">
-        <h2>Tautan cepat</h2>
-        <a href="https://hervent.co.id">Beranda</a>
-        <a href="{{ route('landing.corporate-gift') }}" data-scroll-target="susun-paket">Kategori produk</a>
-        <a href="#varian">Koleksi unggulan</a>
-        <a href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">Konsultasi gratis</a>
-      </nav>
-      <address class="cg-footer-contact">
-        <h2>Kontak</h2>
-        <a href="tel:+622287324188">(022) 87324188</a>
-        <a href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">0811-367-905</a>
-        <a href="mailto:cs@hervent.co.id">cs@hervent.co.id</a>
-        <span>Bandung, Indonesia</span>
-      </address>
-    </div>
-    <div class="wrap cg-footer-bottom"><span>© {{ date('Y') }} USAHA SOLUSI BANGSA INDONESIA. All rights reserved.</span><span>Corporate gift &amp; souvenir kantor custom.</span></div>
-  </footer>
+<footer><div class="w"><div><img src="{{ asset('images/lp-2026/img-a9b4b0ad6927.png') }}" alt="HERVENT"><p>PT Aventama Hervent Solusindo<br>Vendor Corporate Gift dan souvenir perusahaan custom.</p></div>
+<div><h5>ALAMAT</h5><ul><li>Komplek Istana Kawaluyaan RW04, Jl. Kawaluyaan Indah XVII No.11, Jatisari, Buahbatu, Bandung 40286</li></ul></div>
+<div><h5>KONTAK</h5><ul><li>WhatsApp 0811-367-905</li><li>Telepon (022) 87324188</li><li>cs@hervent.co.id</li></ul></div></div>
+<div class="w cp">© 2026 HERVENT. All rights reserved.</div></footer>
 
-  <a class="cg-floating-wa" href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer" aria-label="Ingin penawaran terbaik? Chat WhatsApp USAHA SOLUSI BANGSA INDONESIA" title="Chat WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.198.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.198-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.086 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495.001.16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-    <div class="cg-floating-wa-copy" aria-hidden="true"><b>Ingin Penawaran Terbaik?</b><strong>Chat WhatsApp</strong></div>
-  </a>
-  @include('partials.whatsapp-banner-modal')
+<div class="ob" role="region" aria-label="Paket dipilih"><div class="w"><img id="obi" alt=""><div class="nm"><b id="obn"></b><span id="obs"></span></div>
+<span class="ql" id="obu">Jumlah set</span><div class="qt"><button type="button" id="qm" aria-label="Kurangi">−</button><input id="qty" type="number" min="25" step="25" value="100" inputmode="numeric" aria-label="Jumlah set"><button type="button" id="qp" aria-label="Tambah">+</button></div>
+<div class="es"><small>Estimasi total</small><b id="obt"></b></div>
+<a class="btn gr" id="obw" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran</a><button class="x" id="obx" type="button" aria-label="Batalkan pilihan">×</button></div></div>
+<div class="mb"><a class="btn gr" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20mendapatkan%20penawaran%20Corporate%20Gift%20untuk%20kebutuhan%20perusahaan.%0AKebutuhan%3A%20%0AJumlah%20penerima%3A%20%0ABudget%20per%20paket%3A%20%0AMohon%20dibantu%20rekomendasi%20paket%20yang%20tersedia.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran via WhatsApp</a></div>
+<script>
+(function(){
+var P={"2": {"name": "Essence Desk", "lo": 118800, "hi": 136600, "items": ["Card Holder", "Pen Prive", "Key Ring", "Hardbox custom linen"], "unit": "set", "min": 25, "sec": "gift", "code": "HB-02", "cat": "Hardbox Package 2"}, "6": {"name": "Essence Note", "lo": 119300, "hi": 137200, "items": ["Notebook Hardcover A5", "Pen Prive", "Hardbox flip-top + foam"], "unit": "set", "min": 25, "sec": "gift", "code": "HB-06", "cat": "Hardbox Package 6"}, "3": {"name": "Essence Sip", "lo": 124200, "hi": 142800, "items": ["Tumbler Minora", "Pen Purvey", "Hardbox custom"], "unit": "set", "min": 25, "sec": "gift", "code": "HB-03", "cat": "Hardbox Package 3"}, "5": {"name": "Momentum Brew", "lo": 174600, "hi": 200700, "items": ["Agenda AG 30", "Mug Cyup", "Hardbox sliding lid"], "unit": "set", "min": 25, "sec": "gift", "code": "HB-05", "cat": "Hardbox Package 5"}, "1": {"name": "Momentum Tech", "lo": 263100, "hi": 328800, "items": ["Powerbank Prism 10.000 mAh", "TWS Hype", "Card Holder", "Goodie Bag Spunbond", "Hardbox flip-top"], "unit": "set", "min": 25, "sec": "gift", "code": "HB-01", "cat": "Hardbox Package 1"}, "4": {"name": "Momentum Executive", "lo": 273600, "hi": 314600, "items": ["Agenda Petaluxe", "Tumbler Celestial", "Hardbox custom"], "unit": "set", "min": 25, "sec": "gift", "code": "HB-04", "cat": "Hardbox Package 4"}, "8": {"name": "Zenith Pro", "lo": 388200, "hi": 485300, "items": ["Agenda Chapter", "Pen Purvey", "Flashdisk Metasync 16GB", "Tumbler Cuparo", "Hardbox flip-top + foam"], "unit": "set", "min": 25, "sec": "gift", "code": "HB-08", "cat": "Hardbox Package 8"}, "9": {"name": "Zenith Daily", "lo": 422200, "hi": 527800, "items": ["Folding Umbrella 3-Fold", "Tumbler Vista", "Powerbank Pathway", "Digital Clock Cyclock", "Hardbox flip-top + foam"], "unit": "set", "min": 25, "sec": "gift", "code": "HB-09", "cat": "Hardbox Package 9"}, "7": {"name": "Zenith Ultimate", "lo": 516800, "hi": 646000, "items": ["Tumbler Vista", "Agenda Verb", "Pen Purvey", "Flashdisk Onyx 16GB", "Bluetooth Speaker Bounce", "Powerbank Prism", "Hardbox flip-top + foam"], "unit": "set", "min": 25, "sec": "gift", "code": "HB-07", "cat": "Hardbox Package 7"}, "tumbler-vista": {"name": "Vista", "lo": 56500, "hi": 68800, "items": ["Sudah termasuk cetak digital 1 sisi"], "unit": "pcs", "min": 25, "sec": "solo", "code": "", "cat": ""}, "agenda-verb": {"name": "Verb New Cover", "lo": 45300, "hi": 49400, "items": ["PU Leather", "100 sheets", "Sudah termasuk UV print 1 sisi"], "unit": "pcs", "min": 25, "sec": "solo", "code": "", "cat": ""}, "kit-empower": {"name": "Empower", "lo": 50000, "hi": 57500, "items": ["Spunbond Goodie Bag", "Notes A5", "Insert Paper Pen", "Name Tag", "Ceramic Mug", "Pin Button 44 cm"], "unit": "paket", "min": 25, "sec": "solo", "code": "", "cat": ""}};var WA="62811367905",PROMO=@json($promoCode);
+var $=function(s,c){return(c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+function rp(n){return 'Rp'+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+var cur=null,ob=$('.ob'),qty=$('#qty');
+$$('.tabs').forEach(function(tb){var sec=tb.closest('[data-sec]');
+ function show(g){$$('.tab',tb).forEach(function(t){t.classList.toggle('on',t.dataset.g===g)});$$('.pk',sec).forEach(function(c){c.classList.toggle('show',c.dataset.g===g)})}
+ $$('.tab',tb).forEach(function(t){t.addEventListener('click',function(){show(t.dataset.g)})});show(tb.dataset.first)});
+function upd(){
+ if(!cur){ob.classList.remove('on');document.body.classList.remove('has-ob');return}
+ var p=P[cur],mn=p.min||25,q=Math.max(mn,parseInt(qty.value)||mn);
+ $('#obn').textContent=p.name;$('#obi').src=$('.pk[data-no="'+cur+'"] img').src;
+ $('#obs').textContent=rp(p.lo)+' – '+rp(p.hi)+' /'+p.unit;$('#obu').textContent='Jumlah '+p.unit;
+ $('#obt').textContent=rp(p.lo*q)+' – '+rp(p.hi*q);
+ var msg=PROMO+' Halo HERVENT, saya ingin penawaran '+(p.sec==='gift'?'Corporate Gift':'produk satuan')+'.\n'+(p.sec==='gift'?'Paket: ':'Produk: ')+p.name+(p.code?' (Kode '+p.code+' / '+p.cat+')':'')+'\nIsi/spesifikasi: '+p.items.join(', ')+'\nJumlah: '+q+' '+p.unit+'\nEstimasi harga: '+rp(p.lo)+' – '+rp(p.hi)+'/'+p.unit+' (total '+rp(p.lo*q)+' – '+rp(p.hi*q)+')\nMohon dibantu quotation dan mockup. Terima kasih.';
+ $('#obw').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+ ob.classList.add('on');document.body.classList.add('has-ob');
+}
+function pick(k){cur=(cur===k)?null:k;if(cur){var mn=P[cur].min||25;if((parseInt(qty.value)||0)<mn)qty.value=mn}$$('.pk[data-no]').forEach(function(c){c.classList.toggle('on',c.dataset.no===cur)});upd()}
+$$('.pk[data-no]').forEach(function(c){c.addEventListener('click',function(){pick(c.dataset.no)});c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(c.dataset.no)}})});
+$('#qm').addEventListener('click',function(){var mn=cur?(P[cur].min||25):25;qty.value=Math.max(mn,(parseInt(qty.value)||mn)-25);upd()});
+$('#qp').addEventListener('click',function(){qty.value=(parseInt(qty.value)||25)+25;upd()});
+qty.addEventListener('input',upd);qty.addEventListener('change',function(){var mn=cur?(P[cur].min||25):25;qty.value=Math.max(mn,parseInt(qty.value)||mn);upd()});
+$('#obx').addEventListener('click',function(){pick(cur)});
+var bn=$('#bn'),bb=$('#bb'),br=$('#br');
+function bud(){var n=Math.max(1,parseInt(bn.value)||1),b=parseInt(bb.value)||0,r=parseInt(br.value)||0;var tot=n*b+r;
+ $('#bt').textContent=rp(tot);
+ var ok=Object.keys(P).filter(function(k){return P[k].sec==='gift'&&P[k].lo<=b}).sort(function(a,c){return P[a].lo-P[c].lo}).map(function(k){return P[k].name});
+ $('#bok').textContent=ok.length?('Paket dalam budget: '+ok.join(', ')+'.'):'Budget di bawah harga paket gift set. Kami bantu cari alternatif item.';
+ var msg=PROMO+' Halo HERVENT, saya ingin rekomendasi Corporate Gift sesuai budget.\nJumlah penerima: '+n+'\nBudget per penerima: '+rp(b)+'\nCadangan anggaran: '+rp(r)+'\nEstimasi total anggaran: '+rp(tot)+'\nMohon dibantu rekomendasi paket yang tersedia. Terima kasih.';
+ $('#bw').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg)}
+[bn,bb,br].forEach(function(e){e.addEventListener('input',bud)});bud();
+
+// Horizontal sliders (1 row, 3 cards on desktop)
+document.querySelectorAll('.sl-wrap').forEach(function(wrap){
+  var track=wrap.querySelector('.sl-track'),prev=wrap.querySelector('[data-sl-prev]'),next=wrap.querySelector('[data-sl-next]');
+  if(!track)return;
+  function step(){var el=track.firstElementChild;return el?el.getBoundingClientRect().width+18:340;}
+  if(prev)prev.addEventListener('click',function(){track.scrollBy({left:-step(),behavior:'smooth'});});
+  if(next)next.addEventListener('click',function(){track.scrollBy({left:step(),behavior:'smooth'});});
+});
+})();
+</script>
 </body>
 </html>
