@@ -6,212 +6,188 @@
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PG99TCB8');</script>
   <!-- End Google Tag Manager -->
-  <title>Buku Agenda Custom untuk Corporate Gift | USAHA SOLUSI BANGSA INDONESIA</title>
-  <meta name="description" content="Buku agenda custom untuk corporate gift, souvenir kantor, dan merchandise perusahaan. Sesuaikan desain, logo, material, dan isi agenda bersama USAHA SOLUSI BANGSA INDONESIA.">
+  <title>Buku Agenda Custom dengan Logo Perusahaan untuk Souvenir Eksklusif | HERVENT</title>
+  <meta name="description" content="Buku agenda custom kulit dan hardcover dengan logo perusahaan untuk corporate gift, seminar kit, dan souvenir kantor eksklusif dari HERVENT.">
   <meta name="theme-color" content="#B81A1F">
   <link rel="canonical" href="{{ route('landing.buku-agenda') }}">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="id_ID">
-  <meta property="og:title" content="Buku Agenda Custom untuk Corporate Gift | USAHA SOLUSI BANGSA INDONESIA">
-  <meta property="og:description" content="Buku agenda custom yang dapat disesuaikan dengan identitas brand perusahaan Anda.">
-  @vite(['resources/css/landing.css', 'resources/js/app.js'])
+  <meta property="og:title" content="Buku Agenda Custom dengan Logo Perusahaan untuk Souvenir Eksklusif | HERVENT">
+  <meta property="og:description" content="Buku agenda custom kulit dan hardcover dengan logo perusahaan untuk corporate gift, seminar kit, dan souvenir kantor eksklusif dari HERVENT.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ asset('css/lp-2026.css') }}">
   <link rel="icon" type="image/png" href="{{ asset('images/Icon Logo.png') }}">
-  <script type="application/ld+json"><?php echo json_encode([
-    '@context' => 'https://schema.org',
-    '@type' => 'Product',
-    'name' => 'Buku Agenda Custom Corporate Gift',
-    'brand' => ['@type' => 'Brand', 'name' => 'USAHA SOLUSI BANGSA INDONESIA'],
-    'description' => 'Buku agenda custom untuk corporate gift, souvenir kantor, dan merchandise perusahaan.',
-    'manufacturer' => ['@type' => 'Organization', 'name' => 'CV. USAHA SOLUSI BANGSA INDONESIA'],
-  ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE); ?></script>
 </head>
-<body class="seminar-kit-page agenda-page">
+<body class="seminar-kit-page buku-agenda-page">
+  <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PG99TCB8" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
   @php
-    $whatsapp = 'https://wa.me/62811367905?text='.urlencode('[HA] Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi buku agenda custom untuk corporate gift perusahaan saya.');
-    $googleMaps = 'https://maps.app.goo.gl/u8hkuc9RgapZTaak8';
-    $agendaFiles = glob(public_path('images/products/Buku Agenda/*')) ?: [];
-    $agendaFiles = array_values(array_filter($agendaFiles, fn ($path) => is_file($path) && preg_match('/\.(?:jpe?g|png|webp)$/i', $path)));
-    sort($agendaFiles, SORT_NATURAL | SORT_FLAG_CASE);
-    $featuredAgendaNames = [
-      '6248982291477017656.jpg',
-      '6125055433967249936.jpg',
-      '6136378651386687326.jpg',
-      '6170001429201267267.jpg',
-      '6190416632824834536.jpg',
-      '6224049164510148118.jpg',
-      '6240280820879313379.jpg',
-      '6298447782012368435.jpg',
-    ];
-    $hiddenAgendaNames = [
-      '6136378651386687327.jpg',
-      '6237849628871608600.jpg',
-      '6240254707478151910.jpg',
-      '6303246548972189061.jpg',
-    ];
-    $newPortfolioAgendaNames = [
-      '6332183225409059717.jpg',
-      '6336684424149712887.jpg',
-      '6136454281465808501.jpg',
-      '6145422967752559540.jpg',
-      '6161330427105316494.jpg',
-      '6240254707478151910.jpg',
-      '6244503873242907157.jpg',
-    ];
-    $agendaByName = [];
-    foreach ($agendaFiles as $image) {
-      $agendaByName[basename($image)] = $image;
-    }
-    $featuredAgendas = array_values(array_filter(array_map(fn ($name) => $agendaByName[$name] ?? null, $featuredAgendaNames)));
-    $newPortfolioAgendas = array_values(array_filter(
-      array_map(fn ($name) => $agendaByName[$name] ?? null, $newPortfolioAgendaNames),
-      fn ($path) => $path && !in_array(basename($path), $hiddenAgendaNames, true)
-    ));
-    $remainingGalleryAgendas = array_values(array_filter($agendaFiles, fn ($path) => !in_array(basename($path), array_merge($featuredAgendaNames, $hiddenAgendaNames, $newPortfolioAgendaNames), true)));
-    $galleryAgendas = array_values(array_unique(array_merge($newPortfolioAgendas, $remainingGalleryAgendas)));
-    $logos = glob(public_path('images/Logo Client Hervent/*.png')) ?: [];
-    sort($logos, SORT_NATURAL | SORT_FLAG_CASE);
-    $logoRows = array_chunk($logos, (int) ceil(count($logos) / 2));
+    $promoCode = '[HA]';
   @endphp
 
-  <a class="cg-skip" href="#konten">Lewati ke konten</a>
-  <header class="cg-nav" aria-label="Navigasi landing page">
-    <div class="wrap cg-nav-in">
-      <a class="cg-logo" href="{{ url('/') }}" aria-label="USAHA SOLUSI BANGSA INDONESIA"><img src="{{ asset('images/Logo Landscape.png') }}" alt="USAHA SOLUSI BANGSA INDONESIA"></a>
-      <a class="btn b-red cg-nav-cta" href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">Konsultasi Gratis</a>
-    </div>
-  </header>
+<header class="hd"><div class="w"><a href="#top"><img src="{{ asset('images/lp-2026/img-2b2441ce806f.png') }}" alt="HERVENT"></a>
+<nav><a href="#katalog">Pilihan Agenda</a><a href="#adv">Keunggulan</a><a href="#bukti">Portofolio</a><a href="#faq">FAQ</a></nav>
+<a class="btn dk sm" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20penawaran%20Buku%20Agenda%20Custom%20Logo%20untuk%20perusahaan.%0AModel%20yang%20diminati%3A%20%0AJumlah%3A%20%0ATanggal%20kebutuhan%3A%20%0AMohon%20dibantu%20cek%20ketersediaan%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran</a></div></header>
 
-  <main id="konten">
-    <section class="hero on-red sk-hero">
-      <div class="wrap hero-in">
-        <div class="sk-hero-copy">
-          <span class="trust"><span class="dot"></span> Vendor Corporate Gift Sejak 2015 · 10000+ Customer Perusahaan</span>
-          <h1 class="h1">Buku Agenda Custom dengan Logo Perusahaan untuk <span class="hl">Souvenir Eksklusif</span></h1>
-          <p class="lede">Buku agenda custom yang menemani aktivitas kerja sekaligus memperkuat identitas brand perusahaan. Pilih material, warna, isi, dan cetak logo sesuai kebutuhan kantor, event, maupun apresiasi klien.</p>
-          <div class="hero-cta">
-            <a href="{{ $whatsapp }}" class="btn b-red" target="_blank" rel="noopener noreferrer">
-              <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.198.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.871.118.571-.086 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-              <i data-lucide="whatsapp" class="agenda-whatsapp-icon" aria-hidden="true"></i>
-              Konsultasi Gratis
-            </a>
-            <a href="#produk-agenda" class="btn b-line">Lihat Pilihan Agenda</a>
-          </div>
-          <ul class="hero-mini" aria-label="Keunggulan USAHA SOLUSI BANGSA INDONESIA">
-            <li><b>Sejak 2015</b>11 tahun berpengalaman</li>
-            <li><b>10000+</b>Customer perusahaan</li>
-            <li><b>Custom</b>Logo dan isi agenda</li>
-            <li><b>PPN</b>Faktur pajak tersedia</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+<section class="hero" id="top"><div class="w"><div>
+<div class="bdg"><i></i>Vendor Souvenir Perusahaan · Bandung</div>
+<h1>Buku Agenda Custom dengan Logo Perusahaan untuk <span class="pkc">Souvenir Eksklusif</span></h1>
+<p class="sb">Buat buku agenda custom untuk souvenir kantor, seminar, onboarding, hingga hadiah klien. Pilih model dari katalog HERVENT, sesuaikan logo perusahaan, dan dapatkan mockup gratis sebelum produksi.</p>
+<div class="hp"><b>Mulai Rp29.000/pcs</b><span>harga untuk pemesanan 250+ pcs · minimal order 25 pcs · harga final mengikuti model dan jumlah</span></div>
+<div class="acts"><a class="btn wh" href="#katalog">Lihat Model &amp; Harga</a><a class="btn ol" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20penawaran%20Buku%20Agenda%20Custom%20Logo%20untuk%20perusahaan.%0AModel%20yang%20diminati%3A%20%0AJumlah%3A%20%0ATanggal%20kebutuhan%3A%20%0AMohon%20dibantu%20cek%20ketersediaan%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran</a></div>
+<ul class="chk"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Gratis mockup logo</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Faktur pajak tersedia</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Garansi 100% Aman</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>10.000+ customer</li></ul></div>
+<div class="hv pn"><div class="logo-callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg><span>Our Logo Here</span></div><h4>Model unggulan &amp; harga mulai</h4><div class="gd"><a href="#katalog" data-go="basic"><img src="{{ asset('images/lp-2026/img-25d55150ef89.jpg') }}" alt="Pastella"><b>Pastella</b><span>Rp29.000</span></a><a href="#katalog" data-go="basic"><img src="{{ asset('images/lp-2026/img-069180dce2c6.jpg') }}" alt="Verb New Cover"><b>Verb New Cover</b><span>Rp45.300</span></a><a href="#katalog" data-go="bisnis"><img src="{{ asset('images/lp-2026/img-ab8b5080cc3f.jpg') }}" alt="Eklipse"><b>Eklipse</b><span>Rp79.500</span></a><a href="#katalog" data-go="prem"><img src="{{ asset('images/lp-2026/img-00df95081c46.jpg') }}" alt="Petaluxe"><b>Petaluxe</b><span>Rp103.100</span></a></div><p>12 model agenda · tap untuk melihat pilihan lengkap</p></div></div></section>
 
-    <section class="wall sk-proof" aria-label="Klien USAHA SOLUSI BANGSA INDONESIA">
-      <p>Dipercaya 10000+ customer perusahaan, BUMN, dan instansi pemerintah</p>
-      @foreach($logoRows as $rowIndex => $row)
-        <div class="rail {{ $rowIndex === 0 ? 'a' : 'b' }}" aria-hidden="true">
-          @foreach(array_merge($row, $row) as $logo)
-            <span class="slot"><img src="{{ asset('images/Logo Client Hervent/' . rawurlencode(basename($logo))) }}" alt=""></span>
-          @endforeach
-        </div>
-      @endforeach
-    </section>
+<section class="lg"><div class="w"><h4>Dipercaya 10.000+ customer perusahaan, BUMN, dan instansi</h4><div class="row"><img src="{{ asset('images/lp-2026/img-aca5dc7ff6ae.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-5f4b3db383b4.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-b2201f480340.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-8b2ee88e0488.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-5bc9ca2db553.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-554b25536d82.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-0484167d45fe.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-11856a4b7acd.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-39fac05edcf2.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-8f661c0bdaea.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-713fb404feed.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-c252bffb532a.png') }}" alt=""></div></div></section>
 
-    <section class="s sk-packages" id="pilihbukuagenda"><span id="produk-agenda"></span>
-      <div class="wrap">
-        <div class="center sk-heading">
-          <p class="eyebrow">Pilihan produk</p>
-          <h2 class="h2">Pilih Buku Agenda Custom Sesuai <span class="hl">Kebutuhan Brand Anda</span></h2>
-          <p class="lede">Gunakan koleksi ini sebagai referensi awal. Sampul, material, ukuran, isi halaman, dan teknik cetak dapat disesuaikan dengan kebutuhan perusahaan.</p>
-        </div>
-        <div class="sk-package-grid">
-          @foreach($featuredAgendas as $index => $image)
-            <article class="sk-package-card">
-              <img src="{{ asset('images/products/Buku Agenda/' . rawurlencode(basename($image))) }}" alt="Buku agenda custom USAHA SOLUSI BANGSA INDONESIA {{ $index + 1 }}" loading="lazy">
-              <span class="sk-custom-badge">Custom By Request</span>
-              <div>
-                <p class="eyebrow">Agenda Corporate</p>
-                <h3 class="h3">Pilihan Agenda {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}</h3>
-                <p>Cocok untuk kebutuhan kantor, onboarding, event, hadiah klien, dan program branding perusahaan.</p>
-              </div>
-            </article>
-          @endforeach
-        </div>
-        <div class="center cg-section-cta"><a href="{{ $whatsapp }}" class="btn b-red" target="_blank" rel="noopener noreferrer">Konsultasikan Model yang Cocok</a></div>
-      </div>
-    </section>
+<section class="sec tight" id="adv"><div class="w ct"><div class="eb">Keunggulan HERVENT</div><h2 class="h2">Kenapa Perusahaan Memilih Buku Agenda Custom <span class="red">HERVENT?</span></h2>
+<div class="adv6"><div class="wy"><div class="no">01</div><h3>Model katalog &amp; spesifikasi jelas</h3><p>Pilih model, ukuran, material cover, dan finishing dari pilihan yang tersedia. Spesifikasi dijelaskan sebelum pesan.</p></div><div class="wy"><div class="no">02</div><h3>Cetak logo perusahaan</h3><p>Sesuaikan penempatan logo dan teknik cetak dengan karakter brand serta jenis agenda yang dipilih.</p></div><div class="wy"><div class="no">03</div><h3>Gratis desain &amp; mockup</h3><p>Lihat preview penempatan logo pada agenda sebelum desain disetujui untuk produksi.</p></div><div class="wy"><div class="no">04</div><h3>Harga &amp; minimum order transparan</h3><p>Harga dan jumlah minimum tampil sejak awal untuk membantu perencanaan anggaran perusahaan.</p></div><div class="wy"><div class="no">05</div><h3>Vendor resmi &amp; faktur pajak</h3><p>Dikelola PT Aventama Hervent Solusindo, dengan dokumen vendor dan faktur pajak untuk pengadaan perusahaan dan instansi.</p></div><div class="wy"><div class="no">06</div><h3>Quality control sebelum kirim</h3><p>Produk diperiksa sebelum dikemas dan dikirim ke alamat tujuan di seluruh Indonesia.</p></div></div></div></section>
 
-    <section class="s sk-benefits" id="keunggulanhervent">
-      <div class="wrap cg-two-col">
-        <div><p class="eyebrow">Keunggulan USAHA SOLUSI BANGSA INDONESIA</p><h2 class="h2">Agenda yang Membawa <span class="hl">Identitas Brand Anda</span></h2><p class="lede">Kami membantu dari pemilihan model hingga proses produksi agar buku agenda custom Anda tampil rapi, fungsional, dan siap dibagikan.</p></div>
-        <div class="cg-benefit-list">
-          @foreach([
-            ['Bebas Pilih Material', 'Pilih material sampul, ukuran, warna, dan finishing yang sesuai dengan karakter perusahaan Anda.'],
-            ['Isi Bisa Disesuaikan', 'Atur isi halaman, kalender, notes, divider, dan elemen informasi sesuai kebutuhan penggunaan.'],
-            ['Gratis Desain & Mockup', 'Lihat visual penempatan logo serta desain sampul terlebih dahulu sebelum produksi dimulai.'],
-            ['Cocok untuk Berbagai Acara', 'Ideal untuk onboarding, seminar, gathering, anniversary, apresiasi klien, dan hadiah akhir tahun.'],
-            ['Legalitas Resmi', 'Dokumen vendor dan faktur pajak tersedia untuk kebutuhan pengadaan perusahaan maupun instansi.'],
-          ] as $index => [$title, $text])
-            <article><span>0{{ $index + 1 }}</span><div><h3 class="h3">{{ $title }}</h3><p>{{ $text }}</p></div></article>
-          @endforeach
-        </div>
-      </div>
-    </section>
+<section class="sec gy" id="katalog" data-sec><div class="w ct"><div class="eb">Pilihan Buku Agenda Custom &amp; Harga</div>
+<h2 class="h2">Pilih Model Agenda Sesuai <span class="red">Budget &amp; Kebutuhan</span></h2>
+<p class="ld">Setiap model dilengkapi spesifikasi, rentang harga, dan minimum order. Pilih satu model, atur jumlahnya, lalu minta penawaran.</p>
+<div class="tabs" role="tablist" data-first="basic"><button class="tab on" data-g="basic" type="button"><b>Basic</b><span>Mulai Rp29 rb</span></button><button class="tab" data-g="bisnis" type="button"><b>Bisnis</b><span>Mulai Rp79 rb</span></button><button class="tab" data-g="prem" type="button"><b>Premium</b><span>Mulai Rp97 rb</span></button></div>
+<div class="grid"><article class="pk sl" data-g="basic" data-no="pastella" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-25d55150ef89.jpg') }}" alt="Buku agenda custom logo Pastella"><span class="tg">Harga termurah</span><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Pastella</h3><div class="pi">Cetak: Screen · Laser · Digital</div>
+<div class="pr"><b>Rp29.000 – Rp32.500</b><span>/pcs · qty 25 – 250+</span></div>
+<ul class="pl"><li>210 × 140 mm</li><li>PU Leather</li><li>100 lembar</li><li>7 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="verb" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-069180dce2c6.jpg') }}" alt="Buku agenda custom logo Verb New Cover"><span class="tg">Planner lengkap</span><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Verb New Cover</h3><div class="pi">Cetak: Screen · Laser · Digital</div>
+<div class="pr"><b>Rp45.300 – Rp49.400</b><span>/pcs · qty 25 – 250+</span></div>
+<ul class="pl"><li>211 × 145 mm</li><li>PU Leather</li><li>100 lembar</li><li>2 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="quill" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-d672e6772510.jpg') }}" alt="Buku agenda custom logo Quill"><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Quill</h3><div class="pi">Cetak: Screen · Laser · Digital</div>
+<div class="pr"><b>Rp47.600 – Rp51.700</b><span>/pcs · qty 25 – 250+</span></div>
+<ul class="pl"><li>212 × 145 mm</li><li>PU Leather</li><li>100 lembar</li><li>3 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="timberly" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-1906a4a718c2.jpg') }}" alt="Buku agenda custom logo Timberly"><span class="tg">Aksen kayu</span><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Timberly</h3><div class="pi">Cetak: Laser · Digital · Screen</div>
+<div class="pr"><b>Rp49.100 – Rp50.400</b><span>/pcs · qty 25 – 250+</span></div>
+<ul class="pl"><li>211 × 140 mm</li><li>PU Leather</li><li>80 lembar</li><li>2 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="eklipse" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-ab8b5080cc3f.jpg') }}" alt="Buku agenda custom logo Eklipse"><span class="tg">Aksen kayu + pen holder</span><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Eklipse</h3><div class="pi">Cetak: Screen · Laser · Digital</div>
+<div class="pr"><b>Rp79.500 – Rp81.800</b><span>/pcs · qty 25 – 250+</span></div>
+<ul class="pl"><li>211 × 140 mm</li><li>PU Leather</li><li>100 lembar</li><li>2 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="chapter" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-2ce601fe7490.jpg') }}" alt="Buku agenda custom logo Chapter"><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Chapter</h3><div class="pi">Cetak: Screen · Laser · Digital</div>
+<div class="pr"><b>Rp86.100 – Rp91.700</b><span>/pcs · qty 25 – 250+</span></div>
+<ul class="pl"><li>232 × 170 mm</li><li>Faux leather</li><li>100 lembar</li><li>2 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="script" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-585f0b1a7d2b.jpg') }}" alt="Buku agenda custom logo Script"><span class="tg">Ring-binder</span><span class="sz">min. 50 pcs</span></div>
+<div class="pbd"><h3>Script</h3><div class="pi">Cetak UV 1 sisi</div>
+<div class="pr"><b>Rp86.000 – Rp94.700</b><span>/pcs · qty 50 – 250+</span></div>
+<ul class="pl"><li>Seri ring-binder</li><li>Detail spek via WhatsApp</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="invent" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-449cdadd2ce6.jpg') }}" alt="Buku agenda custom logo Invent"><span class="tg">Ring-binder</span><span class="sz">min. 50 pcs</span></div>
+<div class="pbd"><h3>Invent</h3><div class="pi">Cetak UV 1 sisi</div>
+<div class="pr"><b>Rp93.400 – Rp102.400</b><span>/pcs · qty 50 – 250+</span></div>
+<ul class="pl"><li>Seri ring-binder</li><li>Detail spek via WhatsApp</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="lexicon" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-84c26f9fd4ae.jpg') }}" alt="Buku agenda custom logo Lexicon"><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Lexicon</h3><div class="pi">Cetak: Screen · Laser · Digital</div>
+<div class="pr"><b>Rp97.200 – Rp103.200</b><span>/pcs · qty 25 – 250+</span></div>
+<ul class="pl"><li>233 × 176 mm</li><li>PU Leather</li><li>100 lembar</li><li>3 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="petaluxe" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-00df95081c46.jpg') }}" alt="Buku agenda custom logo Petaluxe"><span class="tg">Termasuk pulpen metal</span><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Petaluxe</h3><div class="pi">Cetak: Digital · Laser</div>
+<div class="pr"><b>Rp103.100 – Rp109.400</b><span>/pcs · qty 25 – 250+</span></div>
+<ul class="pl"><li>230 × 180 mm</li><li>PU Leather</li><li>100 lembar</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="woodra" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-50304f3b7345.jpg') }}" alt="Buku agenda custom logo Woodra"><span class="tg">Cover kayu natural</span><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Woodra</h3><div class="pi">Cetak: Screen · Digital · Laser</div>
+<div class="pr"><b>Rp121.000 – Rp124.900</b><span>/pcs · qty 25 – 250+</span></div>
+<ul class="pl"><li>221 × 150 mm</li><li>Kayu natural</li><li>100 lembar</li><li>2 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="chargette" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-cda96b59025c.jpg') }}" alt="Buku agenda custom logo Chargette"><span class="tg">Smart agenda + powerbank</span><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Chargette</h3><div class="pi">Cetak: Laser · Digital · Screen</div>
+<div class="pr"><b>Rp482.600 – Rp499.800</b><span>/pcs · qty 25 – 250+</span></div>
+<ul class="pl"><li>240 × 185 mm</li><li>Powerbank 8.000 mAh</li><li>Wireless charging</li><li>LED logo</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article></div>
+<p class="note">Harga estimasi per pcs, sudah termasuk cetak UV 1 sisi (maks. 3 × 5 cm). Batas bawah berlaku untuk pemesanan 250+ pcs; jumlah di bawahnya mendekati batas atas. Logo dan finishing sesuai spesifikasi tiap model. Harga final, ketersediaan, dan jadwal dikonfirmasi di quotation.</p>
+<div class="bg"><div><div class="eb">Cek Budget</div><h3>Sudah punya budget per agenda?</h3><p>Isi jumlah dan budget per pcs. Kami tampilkan model yang masuk budget Anda.</p><p id="bok" style="margin-top:10px;font-weight:600;color:#b91a1f"></p></div>
+<div class="bf"><div><label for="bn">Jumlah agenda (pcs)</label><input id="bn" type="number" min="1" value="100" inputmode="numeric"></div><div><label for="bb">Budget per pcs (Rp)</label><input id="bb" type="number" min="0" step="5000" value="60000" inputmode="numeric"></div>
+<div class="bt"><div><small>Estimasi total anggaran (ilustrasi budget, bukan penawaran resmi).</small><b id="bt"></b></div><a class="btn rd" id="bw" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Rekomendasi Model</a></div></div></div>
+<div class="combo"><div><h3>Belum menemukan model yang cocok?</h3><p>Ceritakan ukuran, material, dan budget Anda. Sudah punya tanggal kebutuhan? Kirim juga, tim kami bantu cek estimasi produksi dan pengirimannya.</p></div>
+<a class="btn rd" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20mencari%20buku%20agenda%20untuk%20perusahaan%20tetapi%20belum%20menemukan%20yang%20cocok%20di%20katalog.%0AKebutuhan%20%28ukuran/material/budget%29%3A%20%0AJumlah%3A%20%0AMohon%20direkomendasikan%20model%20yang%20tersedia.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Konsultasi Model Pilihan</a></div></div></section>
 
-    <section class="s sk-gallery" id="portofolio">
-      <div class="wrap"><div class="center"><p class="eyebrow">Portofolio</p><h2 class="h2">Inspirasi Buku Agenda Custom untuk <span class="hl">Berbagai Kebutuhan</span></h2><p class="lede">Lihat beberapa hasil dan referensi buku agenda yang dapat dikembangkan bersama tim USAHA SOLUSI BANGSA INDONESIA.</p></div>
-        <div class="sk-gallery-grid">
-          @foreach($galleryAgendas as $image)
-            <img src="{{ asset('images/products/Buku Agenda/' . rawurlencode(basename($image))) }}" alt="Inspirasi buku agenda custom USAHA SOLUSI BANGSA INDONESIA" loading="lazy">
-          @endforeach
-        </div>
-      </div>
-    </section>
+<section class="sec" id="bukti"><div class="w ct"><div class="eb">Portofolio &amp; Testimoni</div><h2 class="h2">Hasil Produksi Buku Agenda Custom <span class="red">HERVENT</span></h2>
+<p class="ld">Referensi agenda custom untuk kebutuhan perusahaan, seminar, onboarding, dan program corporate gift.</p>
+<div class="pg2"><img src="{{ asset('images/lp-2026/img-21e2113c7426.jpg') }}" alt="Hasil produksi buku agenda custom HERVENT"><img src="{{ asset('images/lp-2026/img-5b24796d52cf.jpg') }}" alt="Hasil produksi buku agenda custom HERVENT"><img src="{{ asset('images/lp-2026/img-17d9ea61089f.jpg') }}" alt="Hasil produksi buku agenda custom HERVENT"><img src="{{ asset('images/lp-2026/img-ed55a9bf7836.jpg') }}" alt="Hasil produksi buku agenda custom HERVENT"><img src="{{ asset('images/lp-2026/img-668838a22435.jpg') }}" alt="Hasil produksi buku agenda custom HERVENT"><img src="{{ asset('images/lp-2026/img-b78d81e49b85.jpg') }}" alt="Hasil produksi buku agenda custom HERVENT"><img src="{{ asset('images/lp-2026/img-55911941bb18.jpg') }}" alt="Hasil produksi buku agenda custom HERVENT"><img src="{{ asset('images/lp-2026/img-4c09a7085991.jpg') }}" alt="Hasil produksi buku agenda custom HERVENT"><img src="{{ asset('images/lp-2026/img-477f29517be7.jpg') }}" alt="Hasil produksi buku agenda custom HERVENT"><img src="{{ asset('images/lp-2026/img-560cb4b79a45.jpg') }}" alt="Hasil produksi buku agenda custom HERVENT"><img src="{{ asset('images/lp-2026/img-9311f1e6b808.jpg') }}" alt="Hasil produksi buku agenda custom HERVENT"><img src="{{ asset('images/lp-2026/img-c50045a8336e.jpg') }}" alt="Hasil produksi buku agenda custom HERVENT"></div>
+<div style="margin-top:22px"><a class="btn dk sm" href="#katalog">Pesan Model dari Katalog</a></div>
+<h2 class="h2" style="margin-top:56px;font-size:clamp(24px,2.8vw,34px)">Dipercaya <span class="red">10.000+ Customer</span> Perusahaan</h2>
+<div class="sl-wrap"><div class="sl-head"><button type="button" class="sl-btn" data-sl-prev aria-label="Geser kiri">&#8249;</button><button type="button" class="sl-btn" data-sl-next aria-label="Geser kanan">&#8250;</button></div><div class="ts-w6 sl-track"><figure class="ts"><div class="st">★★★★★</div><blockquote>“Custom souvenir ke Bandung karena di Karawang harganya jauh lebih tinggi. HERVENT terbaik dari pelayanan, harga, dan kualitasnya. Sangat sabar mengikuti keinginan customer.”</blockquote><figcaption>Asraini Audia Hardarinata<small>4 ulasan · 9 foto</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Produk bagus sesuai yang ditawarkan. Pelayanannya ramah dan baik, jadi untuk yang mencari merchandise jangan ragu pesan di HERVENT.”</blockquote><figcaption>Sri Suci Wijayanti<small>2 ulasan · 3 foto</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Pertama kali pesan dan sangat puas dengan servicenya. Admin ramah, helpful, sabar saat revisi desain, dan waktu pengerjaan sesuai ekspektasi.”</blockquote><figcaption>Nabila Rifda<small>Local Guide · 77 ulasan</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Tempat membuat berbagai macam suvenir hingga seragam. Harga flashdisk terjangkau, pelayanan ramah dan baik, tempatnya juga nyaman.”</blockquote><figcaption>HARI<small>Local Guide · 355 ulasan</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“HERVENT respons cepat dan support penuh untuk kebutuhan mendesak kami. Layak direkomendasikan untuk pemesanan berulang.”</blockquote><figcaption>Ms. Margaretha<small>PT Honda Prospect Motor</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Dari H-10 sebelum acara kantor, semua selesai tepat waktu sebelum hari acara meski ada beberapa kali revisi PO.”</blockquote><figcaption>Bapak Mario Senjaya<small>PT Isuzu Astra Motor Indonesia</small></figcaption></figure></div></div><p class="mini">*Ulasan klien HERVENT yang dirangkum dari Google Reviews dan testimoni customer.</p>
+<div class="rv"><h3>Review Google Kami</h3><div class="sl-wrap"><div class="sl-head"><button type="button" class="sl-btn" data-sl-prev aria-label="Geser kiri">&#8249;</button><button type="button" class="sl-btn" data-sl-next aria-label="Geser kanan">&#8250;</button></div><div class="rg sl-track"><a href="https://maps.app.goo.gl/u8hkuc9RgapZTaak8" target="_blank" rel="noopener"><img src="{{ asset('images/lp-2026/img-a45c6d21c254.jpg') }}" alt="Review Google HERVENT"><span>Lihat review asli di Google Maps →</span></a><a href="https://maps.app.goo.gl/u8hkuc9RgapZTaak8" target="_blank" rel="noopener"><img src="{{ asset('images/lp-2026/img-6c3b61f6ead2.jpg') }}" alt="Review Google HERVENT"><span>Lihat review asli di Google Maps →</span></a><a href="https://maps.app.goo.gl/u8hkuc9RgapZTaak8" target="_blank" rel="noopener"><img src="{{ asset('images/lp-2026/img-e9e25ad7b06c.jpg') }}" alt="Review Google HERVENT"><span>Lihat review asli di Google Maps →</span></a></div></div></div>
+<div class="gar"><svg viewBox="0 0 46 50" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M23 3 5 10v14c0 12 8 20 18 23 10-3 18-11 18-23V10z"/><path d="m15 25 6 6 11-12"/></svg><div><b>Garansi 100% Aman</b><p>Hasil tidak sesuai mockup yang disetujui atau cacat produksi? Laporkan maksimal 7 hari setelah barang diterima dengan foto, unit yang memenuhi ketentuan akan kami ganti. Setiap agenda juga melewati quality control sebelum dikirim.</p></div></div></div></section>
 
-    <section class="s cg-reviews sk-reviews">
-      <div class="wrap"><div class="center"><p class="eyebrow">Testimoni</p><h2 class="h2">Kami Tidak Mengatakan Kami Terbaik, <span class="hl">Merekalah yang Mengatakannya</span></h2><p class="lede">Dipercaya lebih dari 10000 customer perusahaan dan instansi.</p></div>
-        <div class="cg-review-grid sk-testimonial-grid">
-          @foreach([
-            ['Asraini Audia Hardarinata', 'Custom souvenir ke Bandung karena di Karawang harganya jauh lebih tinggi. USAHA SOLUSI BANGSA INDONESIA terbaik dari pelayanan, harga, dan kualitasnya. Sangat sabar mengikuti keinginan customer.', '4 ulasan · 9 foto'],
-            ['Sri Suci Wijayanti', 'Produk bagus sesuai yang ditawarkan. Pelayanannya ramah dan baik, jadi untuk yang mencari merchandise jangan ragu pesan di USAHA SOLUSI BANGSA INDONESIA.', '2 ulasan · 3 foto'],
-            ['Nabila Rifda', 'Pertama kali pesan dan sangat puas dengan servicenya. Admin ramah, helpful, sabar saat revisi desain, dan waktu pengerjaan sesuai ekspektasi.', 'Local Guide · 77 ulasan'],
-          ] as [$name, $quote, $meta])
-            <blockquote><span class="cg-stars" aria-label="5 dari 5 bintang">★★★★★</span><p>“{{ $quote }}”</p><footer><strong>{{ $name }}</strong><span>{{ $meta }}</span></footer></blockquote>
-          @endforeach
-        </div>
-        <p class="cg-review-disclaimer">*Ulasan nyata klien USAHA SOLUSI BANGSA INDONESIA yang dirangkum dari Google Reviews.</p>
-        <h3 class="cg-google-title">Review Google Kami</h3>
-        <div class="cg-google-grid">
-          @foreach(['images/products/Testimoni/Hampers.jpg', 'images/products/Testimoni/Giftset.jpg', 'images/products/Testimoni/Flashdisk.jpg'] as $image)
-            <a class="cg-google-card" href="{{ $googleMaps }}" target="_blank" rel="noopener noreferrer" aria-label="Lihat ulasan USAHA SOLUSI BANGSA INDONESIA di Google Maps"><img class="cg-google-review-image" src="{{ asset($image) }}" alt="Review klien USAHA SOLUSI BANGSA INDONESIA" loading="lazy"><div class="cg-google-card-foot"><span>Lihat review asli di Google Maps</span><span aria-hidden="true">→</span></div></a>
-          @endforeach
-        </div>
-      </div>
-    </section>
+<section class="sec faq gy" id="faq"><div class="w ct"><div class="eb">FAQ</div><h2 class="h2">Pertanyaan Seputar Buku Agenda Custom</h2><div class="fl2"><details><summary>Apakah harga agenda custom sudah termasuk cetak logo?<i></i></summary><p>Harga yang tampil sudah termasuk estimasi cetak UV 1 sisi (maks. 3 × 5 cm). Jenis cetak lain, jumlah warna, dan finishing tambahan dijelaskan di penawaran sebelum pesanan dikonfirmasi.</p></details><details><summary>Berapa minimum order buku agenda custom?<i></i></summary><p>Minimum pemesanan tercantum pada tiap model: mulai 25 pcs untuk sebagian besar model dan 50 pcs untuk seri ring-binder (Script, Invent, dan sejenisnya).</p></details><details><summary>Kenapa ada rentang harga, bukan satu harga?<i></i></summary><p>Batas bawah berlaku untuk pemesanan 250+ pcs, sedangkan jumlah yang lebih kecil mendekati batas atas. Harga final dikonfirmasi lewat quotation sesuai jumlah Anda.</p></details><details><summary>Apakah tersedia model agenda di luar katalog?<i></i></summary><p>Penawaran utama kami menggunakan model katalog yang tersedia. Logo serta pilihan warna atau finishing dapat disesuaikan mengikuti opsi tiap produk.</p></details><details><summary>Apakah bisa dibuatkan mockup terlebih dahulu?<i></i></summary><p>Ya. Tim HERVENT membantu menyiapkan mockup penempatan logo sebelum produksi sesuai alur persetujuan pesanan.</p></details><details><summary>Berapa lama waktu produksi buku agenda?<i></i></summary><p>Bergantung pada jumlah pesanan, spesifikasi, dan kapasitas produksi. Tim kami mengonfirmasi estimasi setelah kebutuhan pesanan diterima.</p></details><details><summary>Apakah tersedia faktur pajak dan dokumen vendor?<i></i></summary><p>Ya. HERVENT menyediakan dokumen vendor serta faktur pajak untuk kebutuhan administrasi pengadaan perusahaan sesuai ketentuan yang berlaku.</p></details><details><summary>Bagaimana jika produk yang diterima cacat?<i></i></summary><p>Laporkan maksimal 7 hari sejak diterima dengan bukti foto. Produk yang memenuhi ketentuan garansi diproses melalui penggantian unit.</p></details></div></div></section>
 
-    <section class="s cg-guarantee"><div class="wrap cg-guarantee-box"><div class="cg-guarantee-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.75 20 6v5.7c0 4.75-3.4 8.1-8 9.55-4.6-1.45-8-4.8-8-9.55V6l8-3.25Z"/><path d="m8.7 12 2.15 2.15 4.45-4.45"/></svg></div><div><p class="eyebrow">Garansi USAHA SOLUSI BANGSA INDONESIA</p><h2 class="h2">Garansi yang Membuat Anda Tenang</h2><p>Hasil tidak sesuai mockup atau ada cacat produksi? Laporkan maksimal 7 hari setelah barang diterima dengan foto, dan unit akan kami ganti.</p></div></div></section>
+<section class="cta"><div class="w"><div class="eb">Minta Penawaran</div><h2>Sudah Pilih Buku Agenda untuk Perusahaan Anda? <span class="pkc">Kirim Model, Jumlah &amp; Tanggal Kebutuhan.</span></h2>
+<p>Tim HERVENT membantu memeriksa ketersediaan dan menyiapkan penawaran sesuai spesifikasi produk. Harga jelas · Custom logo · Mockup gratis · Faktur pajak tersedia.</p>
+<div class="acts"><a class="btn gr" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20penawaran%20Buku%20Agenda%20Custom%20Logo%20untuk%20perusahaan.%0AModel%20yang%20diminati%3A%20%0AJumlah%3A%20%0ATanggal%20kebutuhan%3A%20%0AMohon%20dibantu%20cek%20ketersediaan%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran via WhatsApp</a><a class="btn ol" href="#katalog">Lihat Model &amp; Harga</a></div></div></section>
 
-    <section class="s cg-faq" id="faq"><div class="wrap"><div class="center"><p class="eyebrow">Pertanyaan</p><h2 class="h2">Pertanyaan Seputar Buku Agenda Custom</h2></div><div class="cg-faq-list">
-      @foreach([
-        ['Apakah bisa custom logo dan warna?', 'Bisa. Logo, warna, material, finishing, dan penempatan desain dapat disesuaikan dengan identitas brand perusahaan Anda.'],
-        ['Apakah isi agenda bisa disesuaikan?', 'Bisa. Isi halaman, kalender, notes, divider, dan informasi perusahaan dapat dirancang sesuai kebutuhan.'],
-        ['Apakah bisa dibuatkan mockup terlebih dahulu?', 'Bisa. Tim desain USAHA SOLUSI BANGSA INDONESIA membantu membuat visual sampul dan penempatan logo sebelum produksi dimulai.'],
-        ['Berapa lama waktu produksinya?', 'Estimasi bergantung pada jumlah, model, spesifikasi, dan jadwal produksi. Tim kami akan mengonfirmasi timeline setelah brief diterima.'],
-        ['Apakah tersedia faktur pajak?', 'Tersedia. USAHA SOLUSI BANGSA INDONESIA dapat menyiapkan faktur pajak serta dokumen vendor untuk kebutuhan administrasi perusahaan dan instansi.'],
-      ] as [$question, $answer])<details><summary>{{ $question }} <span aria-hidden="true">+</span></summary><p>{{ $answer }}</p></details>@endforeach
-    </div></div></section>
+<footer><div class="w"><div><img src="{{ asset('images/lp-2026/img-a9b4b0ad6927.png') }}" alt="HERVENT"><p>PT Aventama Hervent Solusindo<br>Vendor corporate gift dan souvenir kantor custom.</p></div>
+<div><h5>ALAMAT</h5><ul><li>Komplek Istana Kawaluyaan RW04, Jl. Kawaluyaan Indah XVII No.11, Jatisari, Buahbatu, Bandung 40286</li></ul></div>
+<div><h5>KONTAK</h5><ul><li>WhatsApp 0811-367-905</li><li>Telepon (022) 87324188</li><li>cs@hervent.co.id</li></ul></div></div>
+<div class="w cp">© 2026 HERVENT. All rights reserved.</div></footer>
 
-    <section class="s cg-closing" id="konsultasi"><div class="wrap cg-closing-grid"><div><p class="eyebrow">Mulai konsultasi</p><h2 class="h2">Siapkan Buku Agenda yang <span>Mewakili Brand Anda.</span></h2><p class="lede">Ceritakan jumlah kebutuhan, model yang disukai, tanggal acara, dan perkiraan budget. Kami akan bantu pilihkan opsi yang realistis.</p><div class="cg-closing-actions"><a href="{{ $whatsapp }}" class="btn b-light" target="_blank" rel="noopener noreferrer">WhatsApp 0811-367-905</a><a href="mailto:cs@hervent.co.id" class="btn b-outline-light">cs@hervent.co.id</a></div></div><address class="cg-address-card"><strong>Kantor pusat — Bandung</strong><span>Komplek Istana Kawaluyaan RW04, Jl. Kawaluyaan Indah XVII No.11, Jatisari, Buahbatu, Kota Bandung 40286</span></address></div></section>
-  </main>
+<div class="ob" role="region" aria-label="Agenda dipilih"><div class="w"><img id="obi" alt=""><div class="nm"><b id="obn"></b><span id="obs"></span></div>
+<span class="ql">Jumlah pcs</span><div class="qt"><button type="button" id="qm" aria-label="Kurangi">−</button><input id="qty" type="number" min="25" step="25" value="100" inputmode="numeric" aria-label="Jumlah pcs"><button type="button" id="qp" aria-label="Tambah">+</button></div>
+<div class="es"><small>Estimasi total</small><b id="obt"></b></div>
+<a class="btn gr" id="obw" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran</a><button class="x" id="obx" type="button" aria-label="Batalkan pilihan">×</button></div></div>
+<div class="mb"><a class="btn ol2" href="#katalog">Lihat Harga</a><a class="btn gr" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20penawaran%20Buku%20Agenda%20Custom%20Logo%20untuk%20perusahaan.%0AModel%20yang%20diminati%3A%20%0AJumlah%3A%20%0ATanggal%20kebutuhan%3A%20%0AMohon%20dibantu%20cek%20ketersediaan%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Chat WhatsApp</a></div>
+<script>
+(function(){
+var P={"pastella": {"name": "Pastella", "lo": 29000, "hi": 32500, "min": 25, "spec": "210 \u00d7 140 mm, PU Leather, 100 lembar, Green, Orange, Red, Blue, Grey, Black, White", "logo": "Screen print / Grafir laser / Digital print"}, "verb": {"name": "Verb New Cover", "lo": 45300, "hi": 49400, "min": 25, "spec": "211 \u00d7 145 mm, PU Leather, 100 lembar, Deluxe Brown, Deluxe Black", "logo": "Screen print / Grafir laser / Digital print"}, "quill": {"name": "Quill", "lo": 47600, "hi": 51700, "min": 25, "spec": "212 \u00d7 145 mm, PU Leather, 100 lembar, Black, Red, Navy", "logo": "Screen print / Grafir laser / Digital print"}, "timberly": {"name": "Timberly", "lo": 49100, "hi": 50400, "min": 25, "spec": "211 \u00d7 140 mm, PU Leather, 80 lembar, Light brown & dark brown", "logo": "Grafir laser / Digital print / Screen print / Poly"}, "eklipse": {"name": "Eklipse", "lo": 79500, "hi": 81800, "min": 25, "spec": "211 \u00d7 140 mm, PU Leather, 100 lembar, Light brown with natural wood accent, black trim", "logo": "Screen print / Grafir laser / Digital print / Poly"}, "chapter": {"name": "Chapter", "lo": 86100, "hi": 91700, "min": 25, "spec": "232 \u00d7 170 mm, Faux Leather, 100 lembar, Black, Navy", "logo": "Screen print / Grafir laser / Digital print"}, "script": {"name": "Script", "lo": 86000, "hi": 94700, "min": 50, "spec": "", "logo": ""}, "invent": {"name": "Invent", "lo": 93400, "hi": 102400, "min": 50, "spec": "", "logo": ""}, "lexicon": {"name": "Lexicon", "lo": 97200, "hi": 103200, "min": 25, "spec": "233 \u00d7 176 mm, PU Leather, 100 lembar, Black, Red, Brown", "logo": "Screen print / Grafir laser / Digital print"}, "petaluxe": {"name": "Petaluxe", "lo": 103100, "hi": 109400, "min": 25, "spec": "230 \u00d7 180 mm, PU Leather A5, 100 lembar, Dual color (Grey-Black)", "logo": "Digital print / Grafir laser"}, "woodra": {"name": "Woodra", "lo": 121000, "hi": 124900, "min": 25, "spec": "221 \u00d7 150 mm, Natural wood, 100 lembar, Light brown & dark brown", "logo": "Screen print / Digital print / Grafir laser"}, "chargette": {"name": "Chargette", "lo": 482600, "hi": 499800, "min": 25, "spec": "240 \u00d7 185 mm, PU Leather, fabric texture, 100 lembar, Black", "logo": "Grafir laser / Digital print / Screen print / DTF / Emboss"}};var WA="62811367905",PROMO=@json($promoCode);
+var $=function(s,c){return(c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+function rp(n){return 'Rp'+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+var cur=null,ob=$('.ob'),qty=$('#qty'),showTab=null;
+$$('.tabs').forEach(function(tb){var sec=tb.closest('[data-sec]');
+ function show(g){$$('.tab',tb).forEach(function(t){t.classList.toggle('on',t.dataset.g===g)});$$('.pk',sec).forEach(function(c){c.classList.toggle('show',c.dataset.g===g)})}
+ showTab=show;$$('.tab',tb).forEach(function(t){t.addEventListener('click',function(){show(t.dataset.g)})});show(tb.dataset.first)});
+$$('[data-go]').forEach(function(b){b.addEventListener('click',function(e){if(showTab)showTab(b.dataset.go);if(b.tagName==='A')e.preventDefault();document.getElementById('katalog').scrollIntoView({behavior:'smooth'})})});
+function mn(){return cur?(P[cur].min||25):25}
+function upd(){
+ if(!cur){ob.classList.remove('on');document.body.classList.remove('has-ob');return}
+ var p=P[cur],q=Math.max(mn(),parseInt(qty.value)||mn());
+ $('#obn').textContent='Agenda '+p.name;$('#obi').src=$('.pk[data-no="'+cur+'"] img').src;
+ $('#obs').textContent=rp(p.lo)+' – '+rp(p.hi)+' /pcs';
+ $('#obt').textContent=rp(p.lo*q)+' – '+rp(p.hi*q);
+ var msg=PROMO+' Halo HERVENT, saya ingin penawaran Buku Agenda Custom Logo.\nModel: '+p.name+'\nSpesifikasi: '+(p.spec||'-')+'\nJumlah: '+q+' pcs (minimal order '+p.min+' pcs)\nEstimasi harga: '+rp(p.lo)+' – '+rp(p.hi)+'/pcs (total '+rp(p.lo*q)+' – '+rp(p.hi*q)+')\nTanggal kebutuhan: \nMohon dibantu cek ketersediaan, mockup, dan quotation. Terima kasih.';
+ $('#obw').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+ ob.classList.add('on');document.body.classList.add('has-ob');
+}
+function pick(k){cur=(cur===k)?null:k;if(cur&&(parseInt(qty.value)||0)<mn())qty.value=mn();$$('.pk[data-no]').forEach(function(c){c.classList.toggle('on',c.dataset.no===cur)});upd()}
+$$('.pk[data-no]').forEach(function(c){c.addEventListener('click',function(){pick(c.dataset.no)});c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(c.dataset.no)}})});
+$('#qm').addEventListener('click',function(){qty.value=Math.max(mn(),(parseInt(qty.value)||mn())-25);upd()});
+$('#qp').addEventListener('click',function(){qty.value=(parseInt(qty.value)||25)+25;upd()});
+qty.addEventListener('input',upd);qty.addEventListener('change',function(){qty.value=Math.max(mn(),parseInt(qty.value)||mn());upd()});
+$('#obx').addEventListener('click',function(){pick(cur)});
+var bn=$('#bn'),bb=$('#bb');
+function bud(){var n=Math.max(1,parseInt(bn.value)||1),b=parseInt(bb.value)||0,tot=n*b;
+ $('#bt').textContent=rp(tot);
+ var ok=Object.keys(P).filter(function(k){return P[k].lo<=b&&n>=P[k].min}).sort(function(a,c){return P[a].lo-P[c].lo}).map(function(k){return P[k].name});
+ $('#bok').textContent=n<25?'Minimum pemesanan mulai 25 pcs (seri ring-binder 50 pcs).':(ok.length?('Model dalam budget: '+ok.join(', ')+'.'):'Budget di bawah harga model termurah (mulai '+rp(29000)+'/pcs untuk 250+ pcs).');
+ var msg=PROMO+' Halo HERVENT, saya ingin rekomendasi Buku Agenda Custom sesuai budget.\nJumlah: '+n+' pcs\nBudget per pcs: '+rp(b)+'\nEstimasi total: '+rp(tot)+'\nTanggal kebutuhan: \nMohon dibantu rekomendasi model yang tersedia. Terima kasih.';
+ $('#bw').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg)}
+[bn,bb].forEach(function(e){e.addEventListener('input',bud)});bud();
 
-  <footer class="cg-footer"><div class="wrap cg-footer-grid"><div class="cg-footer-brand"><img src="{{ asset('images/Logo Hervent Footer Website.png') }}" alt="USAHA SOLUSI BANGSA INDONESIA"><p>CV. USAHA SOLUSI BANGSA INDONESIA. Corporate gift, promotional merchandise, dan souvenir kantor custom sejak 2009.</p><a class="cg-footer-site" href="https://hervent.co.id">Kunjungi hervent.co.id <span aria-hidden="true">↗</span></a></div><nav class="cg-footer-links" aria-label="Tautan cepat"><h2>Tautan cepat</h2><a href="https://hervent.co.id">Beranda</a><a href="#produk-agenda">Pilihan agenda</a><a href="#faq">FAQ</a><a href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">Konsultasi gratis</a></nav><address class="cg-footer-contact"><h2>Kontak</h2><a href="tel:+622287324188">(022) 87324188</a><a href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">0811-367-905</a><a href="mailto:cs@hervent.co.id">cs@hervent.co.id</a><span>Bandung, Indonesia</span></address></div><div class="wrap cg-footer-bottom"><span>© {{ date('Y') }} USAHA SOLUSI BANGSA INDONESIA. All rights reserved.</span><span>Buku agenda custom untuk corporate gift dan souvenir kantor.</span></div></footer>
-
-  <a class="cg-floating-wa" href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer" aria-label="Ingin penawaran terbaik? Chat WhatsApp USAHA SOLUSI BANGSA INDONESIA" title="Chat WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.198.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.871.118.571-.086 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-    <i data-lucide="whatsapp" class="agenda-whatsapp-icon" aria-hidden="true"></i>
-    <div class="cg-floating-wa-copy" aria-hidden="true"><b>Ingin Penawaran Terbaik?</b><strong>Chat WhatsApp</strong></div>
-  </a>
-  @include('partials.whatsapp-banner-modal')
+// Horizontal sliders (1 row, 3 cards on desktop)
+document.querySelectorAll('.sl-wrap').forEach(function(wrap){
+  var track=wrap.querySelector('.sl-track'),prev=wrap.querySelector('[data-sl-prev]'),next=wrap.querySelector('[data-sl-next]');
+  if(!track)return;
+  function step(){var el=track.firstElementChild;return el?el.getBoundingClientRect().width+18:340;}
+  if(prev)prev.addEventListener('click',function(){track.scrollBy({left:-step(),behavior:'smooth'});});
+  if(next)next.addEventListener('click',function(){track.scrollBy({left:step(),behavior:'smooth'});});
+});
+})();
+</script>
 </body>
 </html>

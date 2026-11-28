@@ -6,194 +6,193 @@
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PG99TCB8');</script>
   <!-- End Google Tag Manager -->
-  <title>Tumbler Custom untuk Corporate Gift | USAHA SOLUSI BANGSA INDONESIA</title>
-  <meta name="description" content="Tumbler custom untuk corporate gift, souvenir kantor, dan merchandise perusahaan. Pilih model, sesuaikan logo, dan konsultasikan kebutuhan Anda dengan USAHA SOLUSI BANGSA INDONESIA.">
+  <title>Tumbler Custom Logo untuk Hadiah Acara & Perusahaan | HERVENT</title>
+  <meta name="description" content="Tumbler custom logo untuk corporate gift, souvenir kantor, dan acara perusahaan. Pilih model, tentukan jumlah, dan cetak logo perusahaan di HERVENT.">
   <meta name="theme-color" content="#B81A1F">
   <link rel="canonical" href="{{ route('landing.thumbler') }}">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="id_ID">
-  <meta property="og:title" content="Tumbler Custom untuk Corporate Gift | USAHA SOLUSI BANGSA INDONESIA">
-  <meta property="og:description" content="Tumbler custom untuk corporate gift dan souvenir kantor yang dapat disesuaikan dengan identitas brand perusahaan Anda.">
-  @vite(['resources/css/landing.css', 'resources/js/app.js'])
-  <link rel="icon" type="image/png" href="{{ asset('images/Icon Logo.png') }}">
-  <script type="application/ld+json"><?php echo json_encode([
-    '@context' => 'https://schema.org',
-    '@type' => 'Product',
-    'name' => 'Tumbler Custom Corporate Gift',
-    'brand' => ['@type' => 'Brand', 'name' => 'USAHA SOLUSI BANGSA INDONESIA'],
-    'description' => 'Tumbler custom untuk corporate gift, souvenir kantor, dan merchandise perusahaan.',
-    'manufacturer' => ['@type' => 'Organization', 'name' => 'CV. USAHA SOLUSI BANGSA INDONESIA'],
-  ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE); ?></script>
+  <meta property="og:title" content="Tumbler Custom Logo untuk Hadiah Acara & Perusahaan | HERVENT">
+  <meta property="og:description" content="Tumbler custom logo untuk corporate gift, souvenir kantor, dan acara perusahaan. Pilih model, tentukan jumlah, dan cetak logo perusahaan di HERVENT.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ asset('css/lp-2026.css') }}">
+  <style>.combo .cl{display:none}@media(min-width:981px){.pg2{grid-template-columns:repeat(6,1fr)!important}}</style>
+<link rel="icon" type="image/png" href="{{ asset('images/Icon Logo.png') }}">
 </head>
 <body class="seminar-kit-page thumbler-page">
+  <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PG99TCB8" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
   @php
-    $whatsapp = 'https://wa.me/62811367905?text='.urlencode('[HT] Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi tumbler custom untuk corporate gift perusahaan saya.');
-    $googleMaps = 'https://maps.app.goo.gl/u8hkuc9RgapZTaak8';
-    $tumblerFiles = glob(public_path('images/products/Thumbler/*')) ?: [];
-    $tumblerFiles = array_values(array_filter($tumblerFiles, fn ($path) => is_file($path) && preg_match('/\.(?:jpe?g|png|webp)$/i', $path)));
-    sort($tumblerFiles, SORT_NATURAL | SORT_FLAG_CASE);
-    $featuredTumblerNames = [
-      '6098206317794671175.jpg',
-      '6195100075617796862.jpg',
-      '6199387578260634016.jpg',
-      '6203856813854669343.jpg',
-      '6289405029018351689.jpg',
-      '6240254707478151909.jpg',
-      '6140790824045230208.jpg',
-      '6316609884447160574.jpg',
-    ];
-    $tumblerByName = [];
-    foreach ($tumblerFiles as $image) {
-      $tumblerByName[basename($image)] = $image;
-    }
-    $featuredTumblers = array_values(array_filter(array_map(fn ($name) => $tumblerByName[$name] ?? null, $featuredTumblerNames)));
-    $galleryTumblers = array_values(array_filter($tumblerFiles, fn ($path) => !in_array(basename($path), $featuredTumblerNames, true)));
-    $logos = glob(public_path('images/Logo Client Hervent/*.png')) ?: [];
-    sort($logos, SORT_NATURAL | SORT_FLAG_CASE);
-    $logoRows = array_chunk($logos, (int) ceil(count($logos) / 2));
+    $promoCode = '[HT]';
   @endphp
 
-  <a class="cg-skip" href="#konten">Lewati ke konten</a>
-  <header class="cg-nav" aria-label="Navigasi landing page">
-    <div class="wrap cg-nav-in">
-      <a class="cg-logo" href="{{ url('/') }}" aria-label="USAHA SOLUSI BANGSA INDONESIA">
-        <img src="{{ asset('images/Logo Landscape.png') }}" alt="USAHA SOLUSI BANGSA INDONESIA">
-      </a>
-      <a class="btn b-red cg-nav-cta" href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">Konsultasi Gratis</a>
-    </div>
-  </header>
+<header class="hd"><div class="w"><a href="#top"><img src="{{ asset('images/lp-2026/img-2b2441ce806f.png') }}" alt="HERVENT"></a>
+<nav><a href="#katalog">Pilihan Tumbler</a><a href="#panduan">Panduan</a><a href="#bukti">Hasil Produksi</a><a href="#faq">FAQ</a></nav>
+<a class="btn dk sm" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20penawaran%20Tumbler%20Custom%20Logo%20untuk%20perusahaan.%0AModel%20yang%20diminati%3A%20%0AJumlah%3A%20%0ATanggal%20kebutuhan%3A%20%0AMohon%20dibantu%20cek%20ketersediaan%2C%20pilihan%20warna%2C%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran</a></div></header>
 
-  <main id="konten">
-    <section class="hero on-red sk-hero">
-      <div class="wrap hero-in">
-        <div class="sk-hero-copy">
-          <span class="trust"><span class="dot"></span> Vendor Corporate Gift Sejak 2015 · 10000+ Customer Perusahaan</span>
-          <h1 class="h1">Tumbler Custom untuk <span class="hl">Hadiah Perusahaan yang Dipakai Setiap Hari</span></h1>
-          <p class="lede">Tumbler custom yang membantu brand perusahaan Anda tetap terlihat dalam aktivitas harian. Pilih model, warna, material, dan cetak logo sesuai kebutuhan kantor, event, maupun apresiasi klien.</p>
-          <div class="hero-cta">
-            <a href="{{ $whatsapp }}" class="btn b-red" target="_blank" rel="noopener noreferrer">
-              <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.198.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.871.118.571-.086 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-              <i data-lucide="whatsapp" class="wa-consult-icon" aria-hidden="true"></i>
-              Konsultasi Gratis
-            </a>
-            <a href="#produk-tumbler" class="btn b-line">Lihat Pilihan Tumbler</a>
-          </div>
-          <ul class="hero-mini" aria-label="Keunggulan USAHA SOLUSI BANGSA INDONESIA">
-            <li><b>Sejak 2015</b>11 tahun berpengalaman</li>
-            <li><b>10000+</b>Customer perusahaan</li>
-            <li><b>Custom</b>Logo dan warna brand</li>
-            <li><b>PPN</b>Faktur pajak tersedia</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+<section class="hero" id="top"><div class="w"><div>
+<div class="bdg"><i></i>Vendor Tumbler Custom Perusahaan · Bandung</div>
+<h1>Tumbler Custom Logo untuk <span class="pkc">Hadiah Acara/Perusahaan yang Dipakai Setiap Hari</span></h1>
+<p class="sb">Pilih model tumbler dari katalog HERVENT untuk souvenir kantor, seminar, gathering, dan hadiah klien. Tersedia pilihan warna dan cetak logo sesuai spesifikasi produk, dengan harga dan minimum order yang jelas.</p>
+<div class="hp"><b>Mulai Rp33.500/pcs</b><span>minimal order 50 pcs · model lain mulai 25 pcs</span></div>
+<div class="acts"><a class="btn wh" href="#katalog">Lihat Model &amp; Harga</a><a class="btn ol" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20penawaran%20Tumbler%20Custom%20Logo%20untuk%20perusahaan.%0AModel%20yang%20diminati%3A%20%0AJumlah%3A%20%0ATanggal%20kebutuhan%3A%20%0AMohon%20dibantu%20cek%20ketersediaan%2C%20pilihan%20warna%2C%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran</a></div>
+<ul class="chk"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Gratis mockup logo</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Faktur pajak tersedia</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Garansi 100% Aman</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>10.000+ customer</li></ul></div>
+<div class="hv pn"><div class="logo-callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg><span>Our Logo Here</span></div><h4>Model unggulan &amp; harga mulai</h4><div class="gd"><a href="#katalog" data-go="basic"><img src="{{ asset('images/lp-2026/img-8d36fdd1f7f1.jpg') }}" alt="Florida"><b>Florida</b><span>Rp33.500</span></a><a href="#katalog" data-go="bisnis"><img src="{{ asset('images/lp-2026/img-2f0b9876daec.jpg') }}" alt="Tactile"><b>Tactile</b><span>Rp62.100</span></a><a href="#katalog" data-go="prem"><img src="{{ asset('images/lp-2026/img-40a80ec2f916.jpg') }}" alt="Concord"><b>Concord</b><span>Rp75.100</span></a><a href="#katalog" data-go="prem"><img src="{{ asset('images/lp-2026/img-a801892fe38f.jpg') }}" alt="Bamboozen"><b>Bamboozen</b><span>Rp79.600</span></a></div><p>12 model tumbler · tap untuk melihat pilihan lengkap</p></div></div></section>
 
-    <section class="wall sk-proof" aria-label="Klien USAHA SOLUSI BANGSA INDONESIA">
-      <p>Dipercaya 10000+ customer perusahaan, BUMN, dan instansi pemerintah</p>
-      @foreach($logoRows as $rowIndex => $row)
-        <div class="rail {{ $rowIndex === 0 ? 'a' : 'b' }}" aria-hidden="true">
-          @foreach(array_merge($row, $row) as $logo)
-            <span class="slot"><img src="{{ asset('images/Logo Client Hervent/' . rawurlencode(basename($logo))) }}" alt=""></span>
-          @endforeach
-        </div>
-      @endforeach
-    </section>
+<section class="lg"><div class="w"><h4>Dipercaya 10.000+ customer perusahaan, BUMN, dan instansi</h4><div class="row"><img src="{{ asset('images/lp-2026/img-aca5dc7ff6ae.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-5f4b3db383b4.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-b2201f480340.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-8b2ee88e0488.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-5bc9ca2db553.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-554b25536d82.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-0484167d45fe.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-11856a4b7acd.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-39fac05edcf2.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-8f661c0bdaea.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-713fb404feed.png') }}" alt=""><img src="{{ asset('images/lp-2026/img-c252bffb532a.png') }}" alt=""></div></div></section>
 
-    <section class="s sk-packages" id="pilihantumbler"><span id="produk-tumbler"></span>
-      <div class="wrap">
-        <div class="center sk-heading">
-          <p class="eyebrow">Pilihan produk</p>
-          <h2 class="h2">Pilih Tumbler Custom Sesuai <span class="hl">Kebutuhan Brand Anda</span></h2>
-          <p class="lede">Gunakan koleksi ini sebagai referensi awal. Model, warna, material, dan teknik cetak dapat disesuaikan dengan jumlah pesanan serta budget perusahaan Anda.</p>
-        </div>
-        <div class="sk-package-grid">
-          @foreach($featuredTumblers as $index => $image)
-            <article class="sk-package-card">
-              <img src="{{ asset('images/products/Thumbler/' . rawurlencode(basename($image))) }}" alt="Tumbler custom USAHA SOLUSI BANGSA INDONESIA {{ $index + 1 }}" loading="lazy">
-              <span class="sk-custom-badge">Custom By Request</span>
-              <div>
-                <p class="eyebrow">Tumbler Corporate</p>
-                <h3 class="h3">Pilihan Tumbler {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}</h3>
-                <p>Cocok untuk souvenir kantor, event, hadiah klien, dan kebutuhan branding perusahaan.</p>
-              </div>
-            </article>
-          @endforeach
-        </div>
-        <div class="center cg-section-cta"><a href="{{ $whatsapp }}" class="btn b-red" target="_blank" rel="noopener noreferrer">Konsultasikan Model yang Cocok</a></div>
-      </div>
-    </section>
+<section class="sec tight" id="adv"><div class="w ct"><div class="eb">Keunggulan HERVENT</div><h2 class="h2">Kenapa Pesan Tumbler Custom di <span class="red">HERVENT?</span></h2>
+<div class="adv6"><div class="wy"><div class="no">01</div><h3>Model &amp; spesifikasi jelas</h3><p>Material, kapasitas, pilihan warna, harga, dan minimum order tampil di setiap pilihan tumbler.</p></div><div class="wy"><div class="no">02</div><h3>Harga sesuai jumlah pesanan</h3><p>Penawaran menyesuaikan model, quantity, dan teknik cetak agar anggaran mudah direncanakan.</p></div><div class="wy"><div class="no">03</div><h3>Gratis desain &amp; mockup</h3><p>Lihat penempatan logo sebelum tumbler masuk produksi.</p></div><div class="wy"><div class="no">04</div><h3>Vendor perusahaan resmi</h3><p>Faktur pajak dan dokumen vendor tersedia untuk kebutuhan pengadaan perusahaan.</p></div><div class="wy"><div class="no">05</div><h3>Quality control produksi</h3><p>Produk dan hasil cetak diperiksa sebelum dikemas dan dikirim.</p></div><div class="wy"><div class="no">06</div><h3>Pengiriman seluruh Indonesia</h3><p>Melayani kebutuhan tumbler perusahaan, seminar, dan acara di berbagai wilayah.</p></div></div></div></section>
 
-    <section class="s sk-benefits">
-      <div class="wrap cg-two-col">
-        <div><p class="eyebrow">Keunggulan USAHA SOLUSI BANGSA INDONESIA</p><h2 class="h2">Tumbler yang Membawa <span class="hl">Identitas Brand Anda</span></h2><p class="lede">Kami membantu dari pemilihan model hingga proses produksi agar tumbler custom Anda tampil rapi, relevan, dan siap dibagikan.</p></div>
-        <div class="cg-benefit-list">
-          @foreach([
-            ['Bebas Pilih Model', 'Pilih bentuk, kapasitas, material, dan warna yang sesuai dengan karakter perusahaan Anda.'],
-            ['Cetak Logo Berkualitas', 'Logo dapat disesuaikan dengan teknik cetak dan penempatan yang paling cocok untuk model tumbler.'],
-            ['Gratis Desain & Mockup', 'Lihat visual penempatan logo terlebih dahulu sebelum produksi dimulai.'],
-            ['Cocok untuk Berbagai Acara', 'Ideal untuk onboarding, seminar, gathering, apresiasi klien, dan kampanye brand.'],
-            ['Legalitas Resmi', 'Dokumen vendor dan faktur pajak tersedia untuk kebutuhan pengadaan perusahaan maupun instansi.'],
-          ] as $index => [$title, $text])
-            <article><span>0{{ $index + 1 }}</span><div><h3 class="h3">{{ $title }}</h3><p>{{ $text }}</p></div></article>
-          @endforeach
-        </div>
-      </div>
-    </section>
+<section class="sec gy" id="katalog" data-sec><div class="w ct"><div class="eb">Pilihan Tumbler Custom Logo &amp; Harga</div>
+<h2 class="h2">Pilih Model, Tentukan Jumlah, <span class="red">Cetak Logo Perusahaan</span></h2>
+<p class="ld">Setiap pilihan dilengkapi spesifikasi, rentang harga, dan minimum order. Pilih satu model, atur jumlahnya, lalu kirim permintaan penawaran.</p>
+<div class="tabs" role="tablist" data-first="basic"><button class="tab on" data-g="basic" type="button"><b>Basic</b><span>Rp33 – 69 rb</span></button><button class="tab" data-g="bisnis" type="button"><b>Bisnis</b><span>Rp57 – 76 rb</span></button><button class="tab" data-g="prem" type="button"><b>Premium</b><span>Rp70 – 88 rb</span></button></div>
+<div class="grid"><article class="pk sl" data-g="basic" data-no="florida" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-8d36fdd1f7f1.jpg') }}" alt="Tumbler custom logo Florida"><span class="tg">Harga termurah</span><span class="sz">min. 50 pcs</span></div>
+<div class="pbd"><h3>Florida</h3><div class="pi">Cetak: Screen print</div>
+<div class="pr"><b>Rp33.500 – Rp37.400</b><span>/pcs · sudah termasuk cetak logo</span></div>
+<ul class="pl"><li>560 ml</li><li>Plastik AS + PP</li><li>7 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="apex" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-c8a905dc5499.jpg') }}" alt="Tumbler custom logo Apex"><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Apex</h3><div class="pi">Cetak: Screen print · Grafir laser</div>
+<div class="pr"><b>Rp48.600 – Rp60.700</b><span>/pcs · sudah termasuk cetak logo</span></div>
+<ul class="pl"><li>500 ml</li><li>Aluminium</li><li>5 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="vista" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-e43f72a92322.jpg') }}" alt="Tumbler custom logo Vista"><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Vista</h3><div class="pi">Cetak digital 1 sisi</div>
+<div class="pr"><b>Rp56.500 – Rp68.800</b><span>/pcs · sudah termasuk cetak logo</span></div>
+<ul class="pl"><li>Cetak digital 1 sisi</li><li>Detail spek via WhatsApp</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="cyup" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-e9f3c401739f.jpg') }}" alt="Tumbler custom logo Cyup"><span class="tg">Ukuran ringkas</span><span class="sz">min. 50 pcs</span></div>
+<div class="pbd"><h3>Cyup</h3><div class="pi">Cetak: Screen print · Grafir laser</div>
+<div class="pr"><b>Rp56.800 – Rp60.900</b><span>/pcs · sudah termasuk cetak logo</span></div>
+<ul class="pl"><li>350 ml</li><li>Stainless 304</li><li>2 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="minora" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-38c23d20aa22.jpg') }}" alt="Tumbler custom logo Minora"><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Minora</h3><div class="pi">Cetak: Grafir laser · Digital print · Screen print</div>
+<div class="pr"><b>Rp57.100 – Rp69.400</b><span>/pcs · sudah termasuk cetak logo</span></div>
+<ul class="pl"><li>300 ml</li><li>Double wall SUS304</li><li>6 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="tactile" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-2f0b9876daec.jpg') }}" alt="Tumbler custom logo Tactile"><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Tactile</h3><div class="pi">Cetak: Screen print · Grafir laser · Digital print</div>
+<div class="pr"><b>Rp62.100 – Rp74.500</b><span>/pcs · sudah termasuk cetak logo</span></div>
+<ul class="pl"><li>500 ml</li><li>Double wall SUS304</li><li>5 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="torch" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-1b915f8233e3.jpg') }}" alt="Tumbler custom logo Torch 3 in 1"><span class="tg">Set 3 in 1</span><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Torch 3 in 1</h3><div class="pi">Cetak: Screen print · Grafir laser</div>
+<div class="pr"><b>Rp62.900 – Rp75.300</b><span>/pcs · sudah termasuk cetak logo</span></div>
+<ul class="pl"><li>500 ml</li><li>Double wall SUS304</li><li>7 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="elite" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-c41836825e92.jpg') }}" alt="Tumbler custom logo Elite"><span class="tg">Banyak pilihan warna</span><span class="sz">min. 50 pcs</span></div>
+<div class="pbd"><h3>Elite</h3><div class="pi">Cetak: Screen print · Grafir laser · Digital print</div>
+<div class="pr"><b>Rp68.900 – Rp73.100</b><span>/pcs · sudah termasuk cetak logo</span></div>
+<ul class="pl"><li>500 ml</li><li>Double wall SUS304</li><li>7 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="cuparo" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-8416c9d59a9f.jpg') }}" alt="Tumbler custom logo Cuparo"><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Cuparo</h3><div class="pi">Cetak: Screen print · Grafir laser</div>
+<div class="pr"><b>Rp70.100 – Rp82.600</b><span>/pcs · sudah termasuk cetak logo</span></div>
+<ul class="pl"><li>500 ml</li><li>Double wall SUS304</li><li>3 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="celestial" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-de30c9220a7b.jpg') }}" alt="Tumbler custom logo Celestial"><span class="sz">min. 50 pcs</span></div>
+<div class="pbd"><h3>Celestial</h3><div class="pi">Cetak: Screen print · Grafir laser</div>
+<div class="pr"><b>Rp74.300 – Rp78.500</b><span>/pcs · sudah termasuk cetak logo</span></div>
+<ul class="pl"><li>500 ml</li><li>Double wall SUS304</li><li>4 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="concord" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-40a80ec2f916.jpg') }}" alt="Tumbler custom logo Concord"><span class="tg">Kapasitas terbesar</span><span class="sz">min. 25 pcs</span></div>
+<div class="pbd"><h3>Concord</h3><div class="pi">Cetak: Screen print · Grafir laser</div>
+<div class="pr"><b>Rp75.100 – Rp87.800</b><span>/pcs · sudah termasuk cetak logo</span></div>
+<ul class="pl"><li>750 ml</li><li>Stainless 304</li><li>8 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="bamboozen" tabindex="0">
+<div class="pim"><img src="{{ asset('images/lp-2026/img-a801892fe38f.jpg') }}" alt="Tumbler custom logo Bamboozen"><span class="tg">Bamboo finish</span><span class="sz">min. 50 pcs</span></div>
+<div class="pbd"><h3>Bamboozen</h3><div class="pi">Cetak: Screen print · Digital print</div>
+<div class="pr"><b>Rp79.600 – Rp83.900</b><span>/pcs · sudah termasuk cetak logo</span></div>
+<ul class="pl"><li>500 ml</li><li>Double wall SUS304</li><li>1 warna</li></ul>
+<button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article></div>
+<p class="note">Harga estimasi per pcs, sudah termasuk cetak logo digital 1 sisi. Qty besar cenderung mendekati batas bawah; harga final, warna, dan ketersediaan dikonfirmasi di quotation. Seluruh model mengikuti katalog dan ketersediaan produksi yang dikonfirmasi tim HERVENT.</p>
+<div class="bg"><div><div class="eb">Cek Budget</div><h3>Sudah punya budget per tumbler?</h3><p>Isi jumlah dan budget per pcs. Kami tampilkan model yang masuk budget Anda.</p><p id="bok" style="margin-top:10px;font-weight:600;color:#b91a1f"></p></div>
+<div class="bf"><div><label for="bn">Jumlah tumbler (pcs)</label><input id="bn" type="number" min="1" value="100" inputmode="numeric"></div><div><label for="bb">Budget per pcs (Rp)</label><input id="bb" type="number" min="0" step="5000" value="60000" inputmode="numeric"></div>
+<div class="bt"><div><small>Estimasi total anggaran (ilustrasi budget, bukan penawaran resmi).</small><b id="bt"></b></div><a class="btn rd" id="bw" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Rekomendasi Model</a></div></div></div>
+<div class="combo"><div><h3>Belum menemukan model yang cocok?</h3><p>Ceritakan kapasitas, material, dan budget Anda. Kami rekomendasikan model serupa dari pilihan aktif.</p></div>
+<a class="btn rd" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20mencari%20tumbler%20untuk%20souvenir%20perusahaan%20tetapi%20belum%20menemukan%20yang%20cocok%20di%20katalog.%0AKebutuhan%20%28kapasitas/material/budget%29%3A%20%0AJumlah%3A%20%0AMohon%20direkomendasikan%20model%20yang%20tersedia.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Konsultasi Model Pilihan</a></div></div></section>
 
-    <section class="s sk-gallery">
-      <div class="wrap"><div class="center"><p class="eyebrow">Portofolio</p><h2 class="h2">Inspirasi Tumbler Custom untuk <span class="hl">Berbagai Kebutuhan</span></h2><p class="lede">Lihat beberapa hasil dan referensi tumbler yang dapat dikembangkan bersama tim USAHA SOLUSI BANGSA INDONESIA.</p></div>
-        <div class="sk-gallery-grid">
-          @foreach($galleryTumblers as $image)
-            <img src="{{ asset('images/products/Thumbler/' . rawurlencode(basename($image))) }}" alt="Inspirasi tumbler custom USAHA SOLUSI BANGSA INDONESIA" loading="lazy">
-          @endforeach
-        </div>
-      </div>
-    </section>
+<section class="sec" id="panduan"><div class="w ct"><div class="eb">Panduan Memilih</div><h2 class="h2">Bingung Pilih Tumbler untuk <span class="red">Acara Perusahaan?</span></h2>
+<p class="ld">Tentukan berdasarkan siapa penerimanya, lalu lihat rekomendasi tumbler sesuai budget.</p>
+<div class="use"><div class="wy"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12l-1.5 16h-9z"/><path d="M6.5 9h11"/></svg></div><h3>Seminar &amp; Training</h3><p>Praktis dibawa peserta dan pas untuk anggaran pengadaan jumlah besar.</p><button class="go" type="button" data-go="basic">Lihat pilihan Basic →</button></div><div class="wy"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.6-4 3.3-6 7-6s6.4 2 7 6"/></svg></div><h3>Karyawan &amp; Onboarding</h3><p>Nyaman dipakai tiap hari, mudah dibawa, dengan area logo yang jelas.</p><button class="go" type="button" data-go="bisnis">Lihat pilihan Bisnis →</button></div><div class="wy"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4"/><path d="M5 12v8h14v-8M12 8v12M12 8c-2-3-5-3-5-1s3 1 5 1zm0 0c2-3 5-3 5-1s-3 1-5 1z"/></svg></div><h3>Hadiah Klien &amp; Corporate Gift</h3><p>Material dan finishing yang sesuai citra perusahaan di mata klien.</p><button class="go" type="button" data-go="prem">Lihat pilihan Premium →</button></div><div class="wy"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 5h12l-2 4 2 4H5"/></svg></div><h3>Event &amp; Merchandise Promosi</h3><p>Mudah dibagikan dan sesuai kebutuhan branding acara.</p><button class="go" type="button" data-go="basic">Lihat pilihan Basic →</button></div></div></div></section>
 
-    <section class="s cg-reviews sk-reviews">
-      <div class="wrap"><div class="center"><p class="eyebrow">Testimoni</p><h2 class="h2">Kami Tidak Mengatakan Kami Terbaik, <span class="hl">Merekalah yang Mengatakannya</span></h2><p class="lede">Dipercaya lebih dari 10000 customer perusahaan dan instansi.</p></div>
-        <div class="cg-review-grid sk-testimonial-grid">
-          @foreach([
-            ['Asraini Audia Hardarinata', 'Custom souvenir ke Bandung karena di Karawang harganya jauh lebih tinggi. USAHA SOLUSI BANGSA INDONESIA terbaik dari pelayanan, harga, dan kualitasnya. Sangat sabar mengikuti keinginan customer.', '4 ulasan · 9 foto'],
-            ['Yusuf Elok', 'Produsen hardbox gift dan custom tumbler terlengkap di Bandung.', 'Local Guide · 51 ulasan'],
-            ['Wisni Pratistari', 'Pesanan tumbler mini dengan nama individual hasilnya bagus dan tepat waktu sesuai jadwal. Pelayanan baik, pengiriman paket juga lancar.', '1 ulasan · 1 foto'],
-          ] as [$name, $quote, $meta])
-            <blockquote><span class="cg-stars" aria-label="5 dari 5 bintang">★★★★★</span><p>“{{ $quote }}”</p><footer><strong>{{ $name }}</strong><span>{{ $meta }}</span></footer></blockquote>
-          @endforeach
-        </div>
-        <p class="cg-review-disclaimer">*Ulasan nyata klien USAHA SOLUSI BANGSA INDONESIA yang dirangkum dari Google Reviews.</p>
-        <h3 class="cg-google-title">Review Google Kami</h3>
-        <div class="cg-google-grid">
-          @foreach(['images/products/Testimoni/Hampers.jpg', 'images/products/Testimoni/Giftset.jpg', 'images/products/Testimoni/Flashdisk.jpg'] as $image)
-            <a class="cg-google-card" href="{{ $googleMaps }}" target="_blank" rel="noopener noreferrer" aria-label="Lihat ulasan USAHA SOLUSI BANGSA INDONESIA di Google Maps"><img class="cg-google-review-image" src="{{ asset($image) }}" alt="Review klien USAHA SOLUSI BANGSA INDONESIA" loading="lazy"><div class="cg-google-card-foot"><span>Lihat review asli di Google Maps</span><span aria-hidden="true">→</span></div></a>
-          @endforeach
-        </div>
-      </div>
-    </section>
+<section class="sec gy" id="bukti"><div class="w ct"><div class="eb">Portofolio &amp; Testimoni</div><h2 class="h2">Hasil Produksi Tumbler Custom <span class="red">HERVENT</span></h2>
+<p class="ld">Referensi tumbler custom logo yang pernah dikerjakan untuk kebutuhan kantor, souvenir acara, dan hadiah perusahaan.</p>
+<div class="pg2"><img src="{{ asset('images/lp-2026/img-ac52a45509a4.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-76e293b8ce93.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-f215d3c5f441.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-54bc90dc22f1.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-b3f95252f729.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-b5a69a377c2b.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-c5115ef34784.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-ef586237fa92.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-465c53dd6411.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-83ebd5cf7b4b.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-092374023596.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-5ca723c8c11e.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-1d48857c365b.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-75211bdf2cf5.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-b347d986db04.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"><img src="{{ asset('images/lp-2026/img-a487ab917e39.jpg') }}" alt="Hasil produksi tumbler custom HERVENT"></div>
+<div style="margin-top:22px"><a class="btn dk sm" href="#katalog">Lihat Tumbler dari Katalog</a></div>
+<h2 class="h2" style="margin-top:56px;font-size:clamp(24px,2.8vw,34px)">Kami Tidak Mengatakan Kami Terbaik, <span class="red">Merekalah yang Mengatakannya</span></h2>
+<div class="sl-wrap"><div class="sl-head"><button type="button" class="sl-btn" data-sl-prev aria-label="Geser kiri">&#8249;</button><button type="button" class="sl-btn" data-sl-next aria-label="Geser kanan">&#8250;</button></div><div class="ts-w6 sl-track"><figure class="ts"><div class="st">★★★★★</div><blockquote>“Pesanan tumbler mini dengan nama individual hasilnya bagus dan tepat waktu sesuai jadwal. Pelayanan baik, pengiriman paket juga lancar.”</blockquote><figcaption>Wisni Pratistari<small>1 ulasan · 1 foto</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Produsen hardbox gift dan custom tumbler terlengkap di Bandung.”</blockquote><figcaption>Yusuf Elok<small>Local Guide · 51 ulasan</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Custom souvenir ke Bandung karena di Karawang harganya jauh lebih tinggi. HERVENT terbaik dari pelayanan, harga, dan kualitasnya. Sangat sabar mengikuti keinginan customer.”</blockquote><figcaption>Asraini Audia Hardarinata<small>4 ulasan · 9 foto</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Produk bagus sesuai yang ditawarkan. Pelayanannya ramah dan baik, jadi untuk yang mencari merchandise jangan ragu pesan di HERVENT.”</blockquote><figcaption>Sri Suci Wijayanti<small>2 ulasan · 3 foto</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Tempat membuat berbagai macam suvenir hingga seragam. Harga flashdisk terjangkau, pelayanan ramah dan baik, tempatnya juga nyaman.”</blockquote><figcaption>HARI<small>Local Guide · 355 ulasan</small></figcaption></figure><figure class="ts"><div class="st">★★★★★</div><blockquote>“Pertama kali pesan dan sangat puas dengan servicenya. Admin ramah, helpful, sabar saat revisi desain, dan waktu pengerjaan sesuai ekspektasi.”</blockquote><figcaption>Nabila Rifda<small>Local Guide · 77 ulasan</small></figcaption></figure></div></div><p class="mini">*Ulasan nyata klien HERVENT yang dirangkum dari Google Reviews.</p>
+<div class="rv"><h3>Review Google Kami</h3><div class="sl-wrap"><div class="sl-head"><button type="button" class="sl-btn" data-sl-prev aria-label="Geser kiri">&#8249;</button><button type="button" class="sl-btn" data-sl-next aria-label="Geser kanan">&#8250;</button></div><div class="rg sl-track"><a href="https://maps.app.goo.gl/u8hkuc9RgapZTaak8" target="_blank" rel="noopener"><img src="{{ asset('images/lp-2026/img-049d600f9605.jpg') }}" alt="Review Google HERVENT"><span>Lihat review asli di Google Maps →</span></a><a href="https://maps.app.goo.gl/u8hkuc9RgapZTaak8" target="_blank" rel="noopener"><img src="{{ asset('images/lp-2026/img-e99da592ccc0.jpg') }}" alt="Review Google HERVENT"><span>Lihat review asli di Google Maps →</span></a><a href="https://maps.app.goo.gl/u8hkuc9RgapZTaak8" target="_blank" rel="noopener"><img src="{{ asset('images/lp-2026/img-a00d50d1e749.jpg') }}" alt="Review Google HERVENT"><span>Lihat review asli di Google Maps →</span></a></div></div></div>
+<div class="gar"><svg viewBox="0 0 46 50" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M23 3 5 10v14c0 12 8 20 18 23 10-3 18-11 18-23V10z"/><path d="m15 25 6 6 11-12"/></svg><div><b>Garansi 100% Aman</b><p>Hasil tidak sesuai mockup yang disetujui atau cacat produksi? Laporkan maksimal 7 hari setelah barang diterima dengan foto, unit yang memenuhi ketentuan akan kami ganti. Setiap tumbler juga melewati quality control sebelum dikirim.</p></div></div></div></section>
 
-    <section class="s cg-guarantee" id="garansi7hari"><div class="wrap cg-guarantee-box"><div class="cg-guarantee-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.75 20 6v5.7c0 4.75-3.4 8.1-8 9.55-4.6-1.45-8-4.8-8-9.55V6l8-3.25Z"/><path d="m8.7 12 2.15 2.15 4.45-4.45"/></svg></div><div><p class="eyebrow">Garansi USAHA SOLUSI BANGSA INDONESIA</p><h2 class="h2">Garansi yang Membuat Anda Tenang</h2><p>Hasil tidak sesuai mockup atau ada cacat produksi? Laporkan maksimal 7 hari setelah barang diterima dengan foto, dan unit akan kami ganti.</p></div></div></section>
+<section class="sec faq" id="faq"><div class="w ct"><div class="eb">FAQ</div><h2 class="h2">Pertanyaan Seputar Tumbler Custom</h2><div class="fl2"><details><summary>Berapa harga tumbler custom per pcs?<i></i></summary><p>Harga tergantung model, kapasitas, material, jenis cetak logo, dan jumlah pesanan. Rentang harga tiap model tampil di katalog (mulai Rp33.500/pcs); harga final dikonfirmasi lewat quotation.</p></details><details><summary>Berapa minimum order tumbler custom?<i></i></summary><p>Mulai 25 pcs untuk sebagian besar model. Beberapa model (Florida, Cyup, Elite, Celestial, Bamboozen) mulai 50 pcs. Minimum tertera di kartu tiap produk.</p></details><details><summary>Apakah bisa memesan tumbler yang sama persis dengan foto?<i></i></summary><p>Produk mengikuti model dan spesifikasi katalog. Pilihan warna dan cetak logo kami konfirmasi sebelum pesanan diproses.</p></details><details><summary>Apakah bisa request model tumbler dari luar katalog?<i></i></summary><p>Penawaran standar memakai model katalog yang tersedia. Tim kami dapat merekomendasikan model serupa dari pilihan aktif.</p></details><details><summary>Apakah harga sudah termasuk cetak logo?<i></i></summary><p>Harga yang tampil sudah termasuk estimasi cetak digital 1 sisi. Teknik lain atau tambahan sisi cetak dijelaskan di quotation.</p></details><details><summary>Apakah tumbler bisa custom warna?<i></i></summary><p>Pilihan warna mengikuti varian yang tersedia untuk masing-masing model, tertera di spesifikasi.</p></details><details><summary>Apakah tersedia mockup gratis?<i></i></summary><p>Ya. Tim HERVENT membantu preview penempatan logo sebelum desain disetujui untuk produksi.</p></details><details><summary>Berapa lama proses produksi tumbler?<i></i></summary><p>Estimasi mengikuti model, material, kuantitas, dan jadwal produksi. Tim HERVENT mengonfirmasi sebelum pesanan diproses.</p></details><details><summary>Apakah ada diskon untuk order ratusan pcs?<i></i></summary><p>Harga mengikuti jumlah pesanan; qty besar cenderung mendekati batas bawah rentang harga. Minta quotation sesuai kuantitas Anda.</p></details><details><summary>Apakah tersedia faktur pajak?<i></i></summary><p>Ya, HERVENT menyediakan dokumen vendor dan faktur pajak sesuai ketentuan yang berlaku.</p></details><details><summary>Bagaimana jika produk cacat atau tidak sesuai mockup?<i></i></summary><p>Laporkan maksimal 7 hari setelah produk diterima beserta foto. Klaim diproses sesuai ketentuan garansi.</p></details></div></div></section>
 
-    <section class="s cg-faq" id="faq"><div class="wrap"><div class="center"><p class="eyebrow">Pertanyaan</p><h2 class="h2">Pertanyaan Seputar Tumbler Custom</h2></div><div class="cg-faq-list">
-      @foreach([
-        ['Apakah bisa custom logo dan warna?', 'Bisa. Logo, warna, teknik cetak, dan penempatan dapat disesuaikan dengan identitas brand perusahaan Anda.'],
-        ['Berapa minimum order tumbler?', 'Minimum order menyesuaikan model dan spesifikasi tumbler. Kirimkan kebutuhan Anda agar tim kami dapat memberikan opsi yang paling relevan.'],
-        ['Apakah bisa dibuatkan mockup terlebih dahulu?', 'Bisa. Tim desain USAHA SOLUSI BANGSA INDONESIA membantu membuat visual penempatan logo sebelum produksi dimulai.'],
-        ['Berapa lama waktu produksinya?', 'Estimasi bergantung pada jumlah, model, teknik cetak, dan jadwal produksi. Tim kami akan mengonfirmasi timeline setelah brief diterima.'],
-        ['Apakah tersedia faktur pajak?', 'Tersedia. USAHA SOLUSI BANGSA INDONESIA dapat menyiapkan faktur pajak serta dokumen vendor untuk kebutuhan administrasi perusahaan dan instansi.'],
-      ] as [$question, $answer])<details><summary>{{ $question }} <span aria-hidden="true">+</span></summary><p>{{ $answer }}</p></details>@endforeach
-    </div></div></section>
+<section class="cta"><div class="w"><div class="eb">Minta Penawaran</div><h2>Sudah Menemukan Model Tumbler yang Cocok? <span class="pkc">Kirim Jumlah &amp; Tanggal Kebutuhan.</span></h2>
+<p>Tim HERVENT bantu memastikan ketersediaan, pilihan warna, dan harga sesuai spesifikasi Anda. Model katalog · Custom logo · Harga transparan · Faktur pajak.</p>
+<div class="acts"><a class="btn gr" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20penawaran%20Tumbler%20Custom%20Logo%20untuk%20perusahaan.%0AModel%20yang%20diminati%3A%20%0AJumlah%3A%20%0ATanggal%20kebutuhan%3A%20%0AMohon%20dibantu%20cek%20ketersediaan%2C%20pilihan%20warna%2C%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran via WhatsApp</a><a class="btn ol" href="#katalog">Lihat Model &amp; Harga</a></div></div></section>
 
-    <section class="s cg-closing" id="konsultasiwhatsapp"><span id="konsultasi"></span><div class="wrap cg-closing-grid"><div><p class="eyebrow">Mulai konsultasi</p><h2 class="h2">Siapkan Tumbler yang <span>Mewakili Brand Anda.</span></h2><p class="lede">Ceritakan jumlah kebutuhan, model yang disukai, tanggal acara, dan perkiraan budget. Kami akan bantu pilihkan opsi yang realistis.</p><div class="cg-closing-actions"><a href="{{ $whatsapp }}" class="btn b-light" target="_blank" rel="noopener noreferrer">WhatsApp 0811-367-905</a><a href="mailto:cs@hervent.co.id" class="btn b-outline-light">cs@hervent.co.id</a></div></div><address class="cg-address-card"><strong>Kantor pusat — Bandung</strong><span>Komplek Istana Kawaluyaan RW04, Jl. Kawaluyaan Indah XVII No.11, Jatisari, Buahbatu, Kota Bandung 40286</span></address></div></section>
-  </main>
+<footer><div class="w"><div><img src="{{ asset('images/lp-2026/img-a9b4b0ad6927.png') }}" alt="HERVENT"><p>PT Aventama Hervent Solusindo<br>Vendor tumbler custom logo dan corporate merchandise untuk perusahaan.</p></div>
+<div><h5>ALAMAT</h5><ul><li>Komplek Istana Kawaluyaan RW04, Jl. Kawaluyaan Indah XVII No.11, Jatisari, Buahbatu, Bandung 40286</li></ul></div>
+<div><h5>KONTAK</h5><ul><li>WhatsApp 0811-367-905</li><li>Telepon (022) 87324188</li><li>cs@hervent.co.id</li></ul></div></div>
+<div class="w cp">© 2026 HERVENT. All rights reserved.</div></footer>
 
-  <footer class="cg-footer"><div class="wrap cg-footer-grid"><div class="cg-footer-brand"><img src="{{ asset('images/Logo Hervent Footer Website.png') }}" alt="USAHA SOLUSI BANGSA INDONESIA"><p>CV. USAHA SOLUSI BANGSA INDONESIA. Corporate gift, promotional merchandise, dan souvenir kantor custom sejak 2009.</p><a class="cg-footer-site" href="https://hervent.co.id">Kunjungi hervent.co.id <span aria-hidden="true">↗</span></a></div><nav class="cg-footer-links" aria-label="Tautan cepat"><h2>Tautan cepat</h2><a href="https://hervent.co.id">Beranda</a><a href="#produk-tumbler">Pilihan tumbler</a><a href="#faq">FAQ</a><a href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">Konsultasi gratis</a></nav><address class="cg-footer-contact"><h2>Kontak</h2><a href="tel:+622287324188">(022) 87324188</a><a href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">0811-367-905</a><a href="mailto:cs@hervent.co.id">cs@hervent.co.id</a><span>Bandung, Indonesia</span></address></div><div class="wrap cg-footer-bottom"><span>© {{ date('Y') }} USAHA SOLUSI BANGSA INDONESIA. All rights reserved.</span><span>Tumbler custom untuk corporate gift dan souvenir kantor.</span></div></footer>
+<div class="ob" role="region" aria-label="Tumbler dipilih"><div class="w"><img id="obi" alt=""><div class="nm"><b id="obn"></b><span id="obs"></span></div>
+<span class="ql">Jumlah pcs</span><div class="qt"><button type="button" id="qm" aria-label="Kurangi">−</button><input id="qty" type="number" min="25" step="25" value="100" inputmode="numeric" aria-label="Jumlah pcs"><button type="button" id="qp" aria-label="Tambah">+</button></div>
+<div class="es"><small>Estimasi total</small><b id="obt"></b></div>
+<a class="btn gr" id="obw" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran</a><button class="x" id="obx" type="button" aria-label="Batalkan pilihan">×</button></div></div>
+<div class="mb"><a class="btn ol2" href="#katalog">Lihat Harga</a><a class="btn gr" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20penawaran%20Tumbler%20Custom%20Logo%20untuk%20perusahaan.%0AModel%20yang%20diminati%3A%20%0AJumlah%3A%20%0ATanggal%20kebutuhan%3A%20%0AMohon%20dibantu%20cek%20ketersediaan%2C%20pilihan%20warna%2C%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Chat WhatsApp</a></div>
+<script>
+(function(){
+var P={"florida": {"name": "Florida", "lo": 33500, "hi": 37400, "min": 50, "spec": "560 ml, Plastik AS + PP, warna: Black, Purple, Turquoise, Orange, Blue, Green, Red", "logo": "Screen print"}, "apex": {"name": "Apex", "lo": 48600, "hi": 60700, "min": 25, "spec": "500 ml, Aluminium, warna: Blue, Red, Black, Silver, White", "logo": "Screen print / Grafir laser"}, "vista": {"name": "Vista", "lo": 56500, "hi": 68800, "min": 25, "spec": "", "logo": ""}, "cyup": {"name": "Cyup", "lo": 56800, "hi": 60900, "min": 50, "spec": "350 ml, Stainless 304, warna: Black, White", "logo": "Screen print / Grafir laser"}, "minora": {"name": "Minora", "lo": 57100, "hi": 69400, "min": 25, "spec": "300 ml, Double wall SUS304, warna: Rose Gold, Sage Green, Black, Mint, Silver, White", "logo": "Grafir laser / Digital print / Screen print"}, "tactile": {"name": "Tactile", "lo": 62100, "hi": 74500, "min": 25, "spec": "500 ml, Double wall SUS304, warna: Black, Blue, Red, Gray, White", "logo": "Screen print / Grafir laser / Digital print"}, "torch": {"name": "Torch 3 in 1", "lo": 62900, "hi": 75300, "min": 25, "spec": "500 ml, Double wall SUS304, warna: Black, Blue, Gray, Green, Silver + Mocca, Pink", "logo": "Screen print / Grafir laser"}, "elite": {"name": "Elite", "lo": 68900, "hi": 73100, "min": 50, "spec": "500 ml, Double wall SUS304, warna: White, Black, Blue, Turquoise, Mint Green, Red, Pink", "logo": "Screen print / Grafir laser / Digital print"}, "cuparo": {"name": "Cuparo", "lo": 70100, "hi": 82600, "min": 25, "spec": "500 ml, Double wall SUS304, warna: Black, Blue, White", "logo": "Screen print / Grafir laser"}, "celestial": {"name": "Celestial", "lo": 74300, "hi": 78500, "min": 50, "spec": "500 ml, Double wall SUS304, warna: White, Black, Blue, Silver", "logo": "Screen print / Grafir laser"}, "concord": {"name": "Concord", "lo": 75100, "hi": 87800, "min": 25, "spec": "750 ml, Stainless 304, warna: Black, Silver, Blue, Red, White, Yellow, Gray, Pink", "logo": "Screen print / Grafir laser"}, "bamboozen": {"name": "Bamboozen", "lo": 79600, "hi": 83900, "min": 50, "spec": "500 ml, Double wall SUS304, warna: Bamboo Brown", "logo": "Screen print / Digital print"}};var WA="62811367905",PROMO=@json($promoCode);
+var $=function(s,c){return(c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+function rp(n){return 'Rp'+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+var cur=null,ob=$('.ob'),qty=$('#qty'),showTab=null;
+$$('.tabs').forEach(function(tb){var sec=tb.closest('[data-sec]');
+ function show(g){$$('.tab',tb).forEach(function(t){t.classList.toggle('on',t.dataset.g===g)});$$('.pk',sec).forEach(function(c){c.classList.toggle('show',c.dataset.g===g)})}
+ showTab=show;$$('.tab',tb).forEach(function(t){t.addEventListener('click',function(){show(t.dataset.g)})});show(tb.dataset.first)});
+$$('[data-go]').forEach(function(b){b.addEventListener('click',function(e){var g=b.dataset.go;if(showTab)showTab(g);if(b.tagName==='A'){e.preventDefault()}document.getElementById('katalog').scrollIntoView({behavior:'smooth'})})});
+function mn(){return cur?(P[cur].min||25):25}
+function upd(){
+ if(!cur){ob.classList.remove('on');document.body.classList.remove('has-ob');return}
+ var p=P[cur],q=Math.max(mn(),parseInt(qty.value)||mn());
+ $('#obn').textContent='Tumbler '+p.name;$('#obi').src=$('.pk[data-no="'+cur+'"] img').src;
+ $('#obs').textContent=rp(p.lo)+' – '+rp(p.hi)+' /pcs';
+ $('#obt').textContent=rp(p.lo*q)+' – '+rp(p.hi*q);
+ var msg=PROMO+' Halo HERVENT, saya ingin penawaran Tumbler Custom Logo.\nModel: '+p.name+'\nSpesifikasi: '+(p.spec||'-')+'\nJumlah: '+q+' pcs\nEstimasi harga: '+rp(p.lo)+' – '+rp(p.hi)+'/pcs (total '+rp(p.lo*q)+' – '+rp(p.hi*q)+')\nTanggal kebutuhan: \nMohon dibantu cek ketersediaan, warna, mockup, dan quotation. Terima kasih.';
+ $('#obw').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+ ob.classList.add('on');document.body.classList.add('has-ob');
+}
+function pick(k){cur=(cur===k)?null:k;if(cur&&(parseInt(qty.value)||0)<mn())qty.value=mn();$$('.pk[data-no]').forEach(function(c){c.classList.toggle('on',c.dataset.no===cur)});upd()}
+$$('.pk[data-no]').forEach(function(c){c.addEventListener('click',function(){pick(c.dataset.no)});c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(c.dataset.no)}})});
+$('#qm').addEventListener('click',function(){qty.value=Math.max(mn(),(parseInt(qty.value)||mn())-25);upd()});
+$('#qp').addEventListener('click',function(){qty.value=(parseInt(qty.value)||25)+25;upd()});
+qty.addEventListener('input',upd);qty.addEventListener('change',function(){qty.value=Math.max(mn(),parseInt(qty.value)||mn());upd()});
+$('#obx').addEventListener('click',function(){pick(cur)});
+var bn=$('#bn'),bb=$('#bb');
+function bud(){var n=Math.max(1,parseInt(bn.value)||1),b=parseInt(bb.value)||0,tot=n*b;
+ $('#bt').textContent=rp(tot);
+ var ok=Object.keys(P).filter(function(k){return P[k].lo<=b&&n>=P[k].min}).sort(function(a,c){return P[a].lo-P[c].lo}).map(function(k){return P[k].name});
+ $('#bok').textContent=ok.length?('Model dalam budget: '+ok.join(', ')+'.'):'Budget di bawah harga model termurah (mulai '+rp(33500)+'/pcs) atau jumlah di bawah minimum order.';
+ var msg=PROMO+' Halo HERVENT, saya ingin rekomendasi Tumbler Custom Logo sesuai budget.\nJumlah: '+n+' pcs\nBudget per pcs: '+rp(b)+'\nEstimasi total: '+rp(tot)+'\nTanggal kebutuhan: \nMohon dibantu rekomendasi model yang tersedia. Terima kasih.';
+ $('#bw').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg)}
+[bn,bb].forEach(function(e){e.addEventListener('input',bud)});bud();
 
-  <a class="cg-floating-wa" href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer" aria-label="Ingin penawaran terbaik? Chat WhatsApp USAHA SOLUSI BANGSA INDONESIA" title="Chat WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.198.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.871.118.571-.086 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-    <i data-lucide="whatsapp" class="wa-floating-icon" aria-hidden="true"></i>
-    <div class="cg-floating-wa-copy" aria-hidden="true"><b>Ingin Penawaran Terbaik?</b><strong>Chat WhatsApp</strong></div>
-  </a>
-  @include('partials.whatsapp-banner-modal')
+// Horizontal sliders (1 row, 3 cards on desktop)
+document.querySelectorAll('.sl-wrap').forEach(function(wrap){
+  var track=wrap.querySelector('.sl-track'),prev=wrap.querySelector('[data-sl-prev]'),next=wrap.querySelector('[data-sl-next]');
+  if(!track)return;
+  function step(){var el=track.firstElementChild;return el?el.getBoundingClientRect().width+18:340;}
+  if(prev)prev.addEventListener('click',function(){track.scrollBy({left:-step(),behavior:'smooth'});});
+  if(next)next.addEventListener('click',function(){track.scrollBy({left:step(),behavior:'smooth'});});
+});
+})();
+</script>
 </body>
 </html>
