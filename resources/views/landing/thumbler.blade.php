@@ -194,5 +194,6 @@ document.querySelectorAll('.sl-wrap').forEach(function(wrap){
 });
 })();
 </script>
+@include('landing.partials.floating-wa-pc', ['waTopic' => 'Tumbler Custom Perusahaan'])
 </body>
 </html>

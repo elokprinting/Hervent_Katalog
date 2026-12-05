@@ -215,5 +215,6 @@ document.querySelectorAll('.sl-wrap').forEach(function(wrap){
 });
 })();
 </script>
+@include('landing.partials.floating-wa-pc', ['waTopic' => 'Paket Seminar Kit Custom'])
 </body>
 </html>
