@@ -77,8 +77,8 @@ svg { width: 1em; height: 1em; flex: none; }
 .lg-rail.b { animation: lgSlideR 54s linear infinite; }
 .lg-marquee:hover .lg-rail { animation-play-state: paused; }
 .lg-slot { flex: none; width: 126px; height: 50px; display: flex; align-items: center; justify-content: center; }
-.lg-slot img { max-height: 44px; max-width: 118px; width: auto; object-fit: contain; filter: grayscale(1); opacity: .75; transition: filter .2s, opacity .2s; }
-.lg-slot img:hover { filter: grayscale(0); opacity: 1; }
+.lg-slot img { max-height: 44px; max-width: 118px; width: auto; object-fit: contain; transition: transform .2s; }
+.lg-slot img:hover { transform: scale(1.04); }
 @keyframes lgSlideL { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @keyframes lgSlideR { from { transform: translateX(-50%); } to { transform: translateX(0); } }
 
