@@ -291,10 +291,10 @@ footer .w.cp { display: block; }
 .mb .btn { height: 48px; padding: 0 14px; }
 .mb .btn.gr { flex: 1.4; }
 .mb .btn.ol2 { flex: 1; border: 1.5px solid #b91a1f; color: #b91a1f; background: #fff; }
-.pc-float-wa { position: fixed; right: 22px; bottom: 22px; z-index: 58; display: inline-flex; align-items: center; gap: 10px; height: 50px; padding: 0 20px; border-radius: 999px; background: #1faa59; color: #fff; font: 700 14.5px 'Plus Jakarta Sans', sans-serif; box-shadow: 0 10px 26px rgba(31, 170, 89, .38); transition: transform .18s, box-shadow .18s, bottom .25s; }
-.pc-float-wa svg { font-size: 20px; }
-.pc-float-wa:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(31, 170, 89, .46); }
-body.has-ob .pc-float-wa { bottom: 92px; }
+.pc-float-wa { position: fixed; right: 24px; bottom: 24px; z-index: 58; display: inline-flex; align-items: center; gap: 12px; height: 58px; padding: 0 26px 0 20px; border-radius: 999px; border: 2px solid rgba(255, 255, 255, .85); background: #25d366; color: #fff; font: 700 16.5px/1 'Plus Jakarta Sans', sans-serif; letter-spacing: .01em; box-shadow: 0 12px 30px rgba(22, 163, 74, .42); transition: transform .18s, box-shadow .18s, background .18s, bottom .25s; }
+.pc-float-wa svg { width: 28px; height: 28px; flex: none; }
+.pc-float-wa:hover { background: #1ebe5d; transform: translateY(-2px); box-shadow: 0 16px 36px rgba(22, 163, 74, .52); }
+body.has-ob .pc-float-wa { bottom: 96px; }
 body.has-ob { padding-bottom: 84px; }
 
 /* Tablet Breakpoint */
