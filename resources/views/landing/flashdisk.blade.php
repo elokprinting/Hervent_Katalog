@@ -238,10 +238,121 @@
 
   <footer class="cg-footer"><div class="wrap cg-footer-grid"><div class="cg-footer-brand"><img src="{{ asset('images/Logo Hervent Footer Website.png') }}" alt="USAHA SOLUSI BANGSA INDONESIA"><p>CV. USAHA SOLUSI BANGSA INDONESIA. Corporate gift, promotional merchandise, dan souvenir kantor custom sejak 2009.</p><a class="cg-footer-site" href="https://hervent.co.id">Kunjungi hervent.co.id <span aria-hidden="true">↗</span></a></div><nav class="cg-footer-links" aria-label="Tautan cepat"><h2>Tautan cepat</h2><a href="https://hervent.co.id">Beranda</a><a href="#produk-flashdisk">Pilihan flashdisk</a><a href="#faq">FAQ</a><a href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">Konsultasi gratis</a></nav><address class="cg-footer-contact"><h2>Kontak</h2><a href="tel:+622287324188">(022) 87324188</a><a href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer">0811-367-905</a><a href="mailto:cs@hervent.co.id">cs@hervent.co.id</a><span>Bandung, Indonesia</span></address></div><div class="wrap cg-footer-bottom"><span>© {{ date('Y') }} USAHA SOLUSI BANGSA INDONESIA. All rights reserved.</span><span>Flashdisk custom untuk corporate gift dan souvenir kantor.</span></div></footer>
 
-  <a class="cg-floating-wa" href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer" aria-label="Ingin penawaran terbaik? Chat Whatsapp USAHA SOLUSI BANGSA INDONESIA" title="Chat Whatsapp" data-open-wa-modal data-product="Flashdisk" data-promo-code="FD">
-    <i data-lucide="whatsapp" class="wa-floating-icon" aria-hidden="true"></i>
-    <div class="cg-floating-wa-copy" aria-hidden="true"><b>Ingin Penawaran Terbaik?</b> <strong>Chat Whatsapp</strong></div>
-    <span class="cg-floating-wa-mobile-text" aria-hidden="true">Chat WA Sekarang</span>
+  <style>
+    .fd-float-wa {
+      position: fixed;
+      right: max(24px, env(safe-area-inset-right));
+      bottom: max(24px, env(safe-area-inset-bottom));
+      z-index: 120;
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      transition: transform .18s ease, bottom .25s ease;
+    }
+    .fd-float-wa-bubble {
+      display: grid;
+      gap: 2px;
+      background: #ffffff;
+      color: #374151;
+      padding: 12px 20px;
+      border-radius: 16px;
+      border: 1px solid rgba(0, 0, 0, .06);
+      font: 400 14.5px/1.25 var(--f-body, 'Plus Jakarta Sans', sans-serif);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, .15);
+      text-align: left;
+      white-space: nowrap;
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .fd-float-wa-bubble strong {
+      font: 800 16px/1.2 var(--f-head, 'Plus Jakarta Sans', sans-serif);
+      color: #1f2937;
+    }
+    .fd-float-wa-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: #25d366;
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 26px rgba(37, 211, 102, .4);
+      flex: none;
+      transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+    }
+    .fd-float-wa-icon svg {
+      width: 32px;
+      height: 32px;
+      display: block;
+      fill: currentColor;
+      flex: none;
+    }
+    .fd-float-wa-mobile {
+      display: none;
+    }
+    .fd-float-wa:hover .fd-float-wa-bubble {
+      transform: translateX(-2px);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, .2);
+    }
+    .fd-float-wa:hover .fd-float-wa-icon {
+      background: #1ebe5d;
+      transform: scale(1.06) rotate(-4deg);
+      box-shadow: 0 14px 32px rgba(22, 163, 74, .52);
+    }
+    .fd-float-wa:focus-visible {
+      outline: 3px solid #ffb3a8;
+      outline-offset: 4px;
+      border-radius: 20px;
+    }
+    @media (max-width: 640px) {
+      .fd-float-wa {
+        right: max(12px, env(safe-area-inset-right));
+        bottom: max(12px, env(safe-area-inset-bottom));
+        flex-direction: row-reverse;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 999px;
+        background: #25d366;
+        border: 2px solid rgba(255, 255, 255, .9);
+        box-shadow: 0 10px 24px rgba(22, 163, 74, .4);
+      }
+      .fd-float-wa:hover,
+      .fd-float-wa:active {
+        background: #1ebe5d;
+      }
+      .fd-float-wa-bubble {
+        display: none;
+      }
+      .fd-float-wa-mobile {
+        display: inline;
+        color: #ffffff;
+        font: 700 13.5px/1 var(--f-head, 'Plus Jakarta Sans', sans-serif);
+        white-space: nowrap;
+      }
+      .fd-float-wa-icon {
+        width: 22px;
+        height: 22px;
+        background: transparent;
+        box-shadow: none;
+      }
+      .fd-float-wa-icon svg {
+        width: 22px;
+        height: 22px;
+      }
+      .fd-float-wa:hover .fd-float-wa-icon {
+        background: transparent;
+        box-shadow: none;
+        transform: none;
+      }
+    }
+  </style>
+  <a class="fd-float-wa" href="{{ $whatsapp }}" target="_blank" rel="noopener noreferrer" aria-label="Ingin Penawaran Terbaik? Chat Whatsapp" title="Chat Whatsapp" data-open-wa-modal data-product="Flashdisk" data-promo-code="FD">
+    <span class="fd-float-wa-bubble" aria-hidden="true"><span>Ingin Penawaran Terbaik?</span><strong>Chat Whatsapp</strong></span>
+    <span class="fd-float-wa-mobile" aria-hidden="true">Chat WA Sekarang</span>
+    <span class="fd-float-wa-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>
+    </span>
   </a>
   @include('partials.whatsapp-banner-modal', ['interceptAllWa' => true, 'preservePageCode' => true])
 </body>
