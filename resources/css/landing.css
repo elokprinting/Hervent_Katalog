@@ -1083,27 +1083,27 @@ select {
 }
 
 .cg-floating-wa-copy {
-    display: inline-flex;
-    align-items: center;
-    gap: .3rem;
-    padding: .72rem 1.05rem;
+    display: grid;
+    gap: 2px;
+    padding: .75rem 1.2rem;
     border-radius: 1rem;
     background: #ffffff;
-    border: 1px solid rgba(0, 0, 0, .07);
-    box-shadow: 0 10px 26px rgba(0, 0, 0, .16);
-    color: #1f2937;
-    font: 500 .82rem/1.25 var(--f-body);
+    border: 1px solid rgba(0, 0, 0, .06);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, .15);
+    color: #374151;
+    font: 400 .88rem/1.25 var(--f-body);
+    text-align: left;
     white-space: nowrap;
 }
 
 .cg-floating-wa-copy b {
-    color: #1f2937;
-    font: 500 .82rem/1.25 var(--f-body);
+    color: #374151;
+    font: 400 .88rem/1.25 var(--f-body);
 }
 
 .cg-floating-wa-copy strong {
-    color: #111827;
-    font: 800 .84rem/1.25 var(--f-head);
+    color: #1f2937;
+    font: 800 .98rem/1.2 var(--f-head);
 }
 
 .cg-floating-wa-mobile-text {
@@ -1114,17 +1114,18 @@ select {
 .cg-floating-wa > svg.wa-floating-icon,
 .cg-floating-wa > svg.agenda-whatsapp-icon,
 .cg-floating-wa > svg:not(.wa-floating-icon):not(.agenda-whatsapp-icon) {
-    width: 3.7rem !important;
-    height: 3.7rem !important;
-    flex: 0 0 3.7rem !important;
+    width: 3.75rem !important;
+    height: 3.75rem !important;
+    flex: 0 0 3.75rem !important;
     box-sizing: border-box;
-    padding: .65rem !important;
-    border: 3px solid rgba(255, 255, 255, .8);
+    padding: .72rem !important;
+    border: none;
     border-radius: 50%;
     background: #25d366;
     color: var(--white);
     fill: currentColor !important;
     stroke: none !important;
+    box-shadow: 0 10px 26px rgba(37, 211, 102, .4);
 }
 
 .cg-floating-wa:hover,
