@@ -1,4 +1,4 @@
-/* ---------- WhatsApp Banner Modal (Shelly CS HERVENT) ---------- */
+/* ---------- WhatsApp Banner Modal (Hervent Azqia CS HERVENT) ---------- */
 (function () {
   if (window.__waBannerModalInit) return;
   window.__waBannerModalInit = true;
@@ -66,7 +66,7 @@
         ? codeInput.value.replace(/[\[\]]/g, '').trim().toUpperCase()
         : getPageDefaultCode();
 
-      var autotext = 'Halo Mba Shelly, saya ' + (name || '...') +
+      var autotext = 'Halo Hervent Azqia, saya ' + (name || '...') +
         ', ingin tanya produk ' + product +
         '. Perkiraan budget: ' + budget +
         '. Bisa tolong dibantu? Kode Promo: [' + code + ']';
