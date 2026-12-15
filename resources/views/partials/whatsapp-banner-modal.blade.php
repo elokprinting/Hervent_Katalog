@@ -25,7 +25,12 @@
 @endphp
 
 <!-- WA BANNER MODAL COMPONENT (SHELLY CS USAHA SOLUSI BANGSA INDONESIA) -->
-<div id="waBannerModal" class="wa-modal-backdrop" aria-hidden="true" style="display:none;">
+<div id="waBannerModal"
+     class="wa-modal-backdrop"
+     aria-hidden="true"
+     style="display:none;"
+     data-intercept-all="{{ !empty($interceptAllWa) ? '1' : '0' }}"
+     data-preserve-page-code="{{ !empty($preservePageCode) ? '1' : '0' }}">
   <div class="wa-modal-card" role="dialog" aria-modal="true" aria-labelledby="waModalTitle">
     
     <!-- Top Green Header -->
@@ -49,6 +54,7 @@
 
     <!-- Body Form -->
     <div class="wa-modal-body">
+      <div id="waContextBox" class="wa-context-box" hidden></div>
       <form id="waModalForm" onsubmit="return false;">
         
         <!-- Kolom 1: Nama Anda / Perusahaan -->
@@ -115,4 +121,5 @@
 
   </div>
 </div>
+<script src="{{ asset('js/wa-banner-modal.js') }}?v={{ filemtime(public_path('js/wa-banner-modal.js')) }}" defer></script>
 

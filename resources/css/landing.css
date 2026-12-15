@@ -1084,40 +1084,48 @@ select {
 
 .cg-floating-wa-copy {
     display: grid;
-    gap: .15rem;
-    padding: .6rem .8rem;
-    border-radius: .55rem;
-    background: #3b3b3d;
-    color: var(--white);
-    font: 500 .72rem/1.2 var(--f-body);
+    gap: 2px;
+    padding: .75rem 1.2rem;
+    border-radius: 1rem;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, .06);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, .15);
+    color: #374151;
+    font: 400 .88rem/1.25 var(--f-body);
+    text-align: left;
     white-space: nowrap;
 }
 
 .cg-floating-wa-copy b {
-    color: var(--white);
-    font: 500 .72rem/1.2 var(--f-body);
+    color: #374151;
+    font: 400 .88rem/1.25 var(--f-body);
 }
 
 .cg-floating-wa-copy strong {
-    color: var(--white);
-    font: 700 .78rem/1.2 var(--f-head);
+    color: #1f2937;
+    font: 800 .98rem/1.2 var(--f-head);
+}
+
+.cg-floating-wa-mobile-text {
+    display: none;
 }
 
 .cg-floating-wa > svg,
 .cg-floating-wa > svg.wa-floating-icon,
 .cg-floating-wa > svg.agenda-whatsapp-icon,
 .cg-floating-wa > svg:not(.wa-floating-icon):not(.agenda-whatsapp-icon) {
-    width: 3.7rem !important;
-    height: 3.7rem !important;
-    flex: 0 0 3.7rem !important;
+    width: 3.75rem !important;
+    height: 3.75rem !important;
+    flex: 0 0 3.75rem !important;
     box-sizing: border-box;
-    padding: .65rem !important;
-    border: 3px solid rgba(255, 255, 255, .8);
+    padding: .72rem !important;
+    border: none;
     border-radius: 50%;
     background: #25d366;
     color: var(--white);
     fill: currentColor !important;
     stroke: none !important;
+    box-shadow: 0 10px 26px rgba(37, 211, 102, .4);
 }
 
 .cg-floating-wa:hover,
@@ -1174,30 +1182,43 @@ select {
         gap: .45rem;
         width: auto;
         height: auto;
-        justify-content: initial;
+        flex-direction: row-reverse;
+        padding: .55rem .95rem;
+        border-radius: 999px;
+        background: #25d366;
+        border: 2px solid rgba(255, 255, 255, .9);
+        box-shadow: 0 10px 24px rgba(22, 163, 74, .4);
+        justify-content: center;
+    }
+
+    .cg-floating-wa:hover,
+    .cg-floating-wa:focus-visible,
+    .cg-floating-wa:active {
+        background: #1ebe5d;
     }
 
     .cg-floating-wa-copy {
-        padding: .5rem .6rem;
-        font-size: .64rem;
+        display: none;
     }
 
-    .cg-floating-wa-copy b {
-        font-size: .64rem;
-    }
-
-    .cg-floating-wa-copy strong {
-        font-size: .68rem;
+    .cg-floating-wa-mobile-text {
+        display: inline;
+        color: #ffffff;
+        font: 700 .82rem/1 var(--f-head);
+        white-space: nowrap;
     }
 
     .cg-floating-wa > svg,
     .cg-floating-wa > svg.wa-floating-icon,
     .cg-floating-wa > svg.agenda-whatsapp-icon,
     .cg-floating-wa > svg:not(.wa-floating-icon):not(.agenda-whatsapp-icon) {
-        width: 3.25rem !important;
-        height: 3.25rem !important;
-        flex-basis: 3.25rem !important;
-        padding: .55rem !important;
+        width: 1.35rem !important;
+        height: 1.35rem !important;
+        flex-basis: 1.35rem !important;
+        padding: 0 !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        background: transparent !important;
     }
 }
 
@@ -1345,6 +1366,20 @@ select {
 .wa-modal-body {
     padding: 1.4rem;
     background: #ffffff;
+}
+.wa-context-box {
+    margin-bottom: 0.9rem;
+    padding: 0.55rem 0.8rem;
+    border-radius: 10px;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+.wa-context-box[hidden] {
+    display: none;
 }
 .wa-form-group {
     margin-bottom: 1.1rem;

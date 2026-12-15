@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ asset('css/lp-2026.css') }}">
+  <link rel="stylesheet" href="{{ asset('css/lp-2026.css') }}?v={{ filemtime(public_path('css/lp-2026.css')) }}">
   <link rel="icon" type="image/png" href="{{ asset('images/Icon Logo.png') }}">
 </head>
 <body class="seminar-kit-page">
@@ -36,83 +36,84 @@
 <div class="bdg"><i></i>Vendor Seminar Kit Perusahaan · Bandung</div>
 <h1>Seminar Kit Custom untuk <span class="pkc">Training, Workshop, dan Acara Perusahaan</span></h1>
 <p class="sb">Siapkan kebutuhan seminar, workshop, training, hingga gathering dalam satu paket. Pilih dari paket ekonomis sampai premium, lengkap dengan custom logo dan pilihan isi sesuai katalog HERVENT.</p>
-<div class="hp"><b>Mulai Rp15.800/paket</b><span>harga untuk pemesanan 100+ paket · minimal order 50 paket · harga final mengikuti isi dan jumlah</span></div>
+<div class="hp"><b id="hpb">Mulai Rp15.800/paket</b><span>harga untuk pemesanan 100+ paket · minimal order 50 paket · harga final mengikuti isi dan jumlah</span></div>
 <div class="acts"><a class="btn wh" href="#katalog">Lihat Paket &amp; Harga</a><a class="btn ol" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20tertarik%20dengan%20Paket%20Seminar%20Kit%20untuk%20acara%20perusahaan.%0APaket%20yang%20diminati%3A%20%0AJumlah%20peserta%3A%20%0ATanggal%20acara%3A%20%0AMohon%20bantu%20konfirmasi%20harga%2C%20ketersediaan%20item%2C%20dan%20estimasi%20pengerjaannya.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran</a></div>
 <ul class="chk"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Gratis desain &amp; mockup</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Faktur pajak tersedia</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Garansi 100% Aman</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>10.000+ customer</li></ul>
 <p class="hl" style="margin-top:16px;font-size:14px;color:#ffd9d4">Sudah ada tanggal acara? <a href="#jadwal" style="text-decoration:underline;font-weight:700">Cek jadwal produksinya →</a></p></div>
-<div class="hv pn"><div class="logo-callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg><span>Our Logo Here</span></div><h4>Paket unggulan &amp; harga mulai</h4><div class="gd"><a href="#katalog" data-go="basic"><img src="{{ asset('images/lp-2026/img-3095886b01c7.jpg') }}" alt="Insight"><b>Insight</b><span>Rp15.800</span></a><a href="#katalog" data-go="basic"><img src="{{ asset('images/lp-2026/img-0179935fe7aa.jpg') }}" alt="Empower"><b>Empower</b><span>Rp50.000</span></a><a href="#katalog" data-go="bisnis"><img src="{{ asset('images/lp-2026/img-df4445dc21b5.jpg') }}" alt="Optimum Exec"><b>Optimum Exec</b><span>Rp80.000</span></a><a href="#katalog" data-go="prem"><img src="{{ asset('images/lp-2026/img-437800822843.jpg') }}" alt="Optimum Desk"><b>Optimum Desk</b><span>Rp135.000</span></a></div><p>12 paket seminar kit · tap untuk melihat pilihan lengkap</p></div></div></section>
+<div class="hv pn"><div class="logo-callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg><span>Our Logo Here</span></div><h4>Paket unggulan &amp; harga mulai</h4><div class="gd"><a href="#katalog" data-go="basic"><img src="{{ asset('images/lp-2026/sk-insight.png') }}" alt="Insight"><b>Insight</b><span data-pk="kit-insight">Rp15.800</span></a><a href="#katalog" data-go="basic"><img src="{{ asset('images/lp-2026/sk-empower.png') }}" alt="Empower"><b>Empower</b><span data-pk="kit-empower">Rp50.000</span></a><a href="#katalog" data-go="bisnis"><img src="{{ asset('images/lp-2026/sk-optimum-exec.png') }}" alt="Optimum Exec"><b>Optimum Exec</b><span data-pk="kit-optimum-exec">Rp80.000</span></a><a href="#katalog" data-go="prem"><img src="{{ asset('images/lp-2026/sk-optimum-desk.png') }}" alt="Optimum Desk"><b>Optimum Desk</b><span data-pk="kit-optimum-desk">Rp135.000</span></a></div><p>12 paket seminar kit · tap untuk melihat pilihan lengkap</p></div></div></section>
 
 @include('landing.partials.client-logos-marquee')
 
-<section class="sec tight" id="adv"><div class="w ct"><div class="eb">Keunggulan HERVENT</div><h2 class="h2">Kenapa Perusahaan Mempercayakan Seminar Kit kepada <span class="red">HERVENT?</span></h2>
-<div class="adv6"><div class="wy"><div class="no">01</div><h3>Pilihan paket sesuai anggaran</h3><p>Paket praktis hingga eksekutif dengan isi dan harga yang bisa dibandingkan.</p></div><div class="wy"><div class="no">02</div><h3>Express service</h3><p>Tanggal acara sudah ditentukan? Kami bantu cek pilihan paket dan jadwal produksi yang memungkinkan.</p></div><div class="wy"><div class="no">03</div><h3>Sampel produk tersedia</h3><p>Periksa material dan finishing sebelum pesan banyak, sesuai ketentuan layanan.</p></div><div class="wy"><div class="no">04</div><h3>Custom logo &amp; isi paket</h3><p>Sesuaikan logo, warna, dan kombinasi item dari katalog yang tersedia.</p></div><div class="wy"><div class="no">05</div><h3>Gratis desain &amp; mockup</h3><p>Lihat penempatan logo pada item seminar kit sebelum desain disetujui.</p></div><div class="wy"><div class="no">06</div><h3>Dokumen vendor &amp; faktur pajak</h3><p>Dikelola PT Aventama Hervent Solusindo, dengan dokumen pengadaan untuk perusahaan dan instansi.</p></div></div></div></section>
+<section class="sec tight" id="adv"><span id="keunggulanhervent" class="lp-anchor" aria-hidden="true"></span><div class="w ct"><div class="eb">Keunggulan HERVENT</div><h2 class="h2">Kenapa Perusahaan Mempercayakan Seminar Kit kepada <span class="red">HERVENT?</span></h2>
+<div class="adv6"><article class="wy"><img class="adv-photo" src="{{ asset('images/lp-2026/adv-01.jpg') }}" alt="Showroom dan pilihan paket seminar kit HERVENT" loading="lazy"><div class="adv-copy"><div class="no">01</div><h3>Pilihan paket sesuai anggaran</h3><p>Paket praktis hingga eksekutif dengan isi dan harga yang bisa dibandingkan.</p></div></article><article class="wy"><img class="adv-photo" src="{{ asset('images/lp-2026/adv-02.jpg') }}" alt="Tim HERVENT berdiskusi mengenai kebutuhan acara" loading="lazy"><div class="adv-copy"><div class="no">02</div><h3>Express service</h3><p>Tanggal acara sudah ditentukan? Kami bantu cek pilihan paket dan jadwal produksi yang memungkinkan.</p></div></article><article class="wy"><img class="adv-photo" src="{{ asset('images/lp-2026/adv-03.jpg') }}" alt="Proses cetak dan produksi seminar kit" loading="lazy"><div class="adv-copy"><div class="no">03</div><h3>Sampel produk tersedia</h3><p>Periksa material dan finishing sebelum pesan banyak, sesuai ketentuan layanan.</p></div></article><article class="wy"><img class="adv-photo" src="{{ asset('images/lp-2026/adv-04.jpg') }}" alt="Tim HERVENT di area kantor" loading="lazy"><div class="adv-copy"><div class="no">04</div><h3>Custom logo &amp; isi paket</h3><p>Sesuaikan logo, warna, dan kombinasi item dari katalog yang tersedia.</p></div></article><article class="wy"><img class="adv-photo" src="{{ asset('images/lp-2026/adv-05.jpg') }}" alt="Quality control produk seminar kit" loading="lazy"><div class="adv-copy"><div class="no">05</div><h3>Gratis desain &amp; mockup</h3><p>Lihat penempatan logo pada item seminar kit sebelum desain disetujui.</p></div></article><article class="wy"><img class="adv-photo" src="{{ asset('images/lp-2026/adv-06.jpg') }}" alt="Pengiriman seminar kit seluruh Indonesia" loading="lazy"><div class="adv-copy"><div class="no">06</div><h3>Dokumen vendor &amp; faktur pajak</h3><p>Dikelola PT Aventama Hervent Solusindo, dengan dokumen pengadaan untuk perusahaan dan instansi.</p></div></article></div></div></section>
 
-<section class="sec gy" id="katalog" data-sec><div class="w ct"><div class="eb">Paket Seminar Kit Custom &amp; Harga</div>
+<section class="sec gy" id="katalog" data-sec><span id="paketseminarkit" class="lp-anchor" aria-hidden="true"></span><div class="w ct"><div class="eb">Paket Seminar Kit Custom &amp; Harga</div>
 <h2 class="h2">Pilih Paket Seminar Kit Sesuai <span class="red">Peserta &amp; Anggaran</span></h2>
 <p class="ld">Dari totebag, notes, dan pulpen sampai paket lengkap dengan tumbler dan notebook kulit. Pilih satu paket, atur jumlahnya, lalu minta penawaran.</p>
-<div class="tabs" role="tablist" data-first="basic"><button class="tab on" data-g="basic" type="button"><b>Basic</b><span>Rp15 – 58 rb</span></button><button class="tab" data-g="bisnis" type="button"><b>Bisnis</b><span>Rp55 – 92 rb</span></button><button class="tab" data-g="prem" type="button"><b>Premium</b><span>Rp95 – 156 rb</span></button></div>
+<div class="tabs" role="tablist" data-first="basic"><button class="tab on" data-g="basic" type="button"><b>Basic</b><span data-tg="basic" data-tg-mode="range">Rp15 – 58 rb</span></button><button class="tab" data-g="bisnis" type="button"><b>Bisnis</b><span data-tg="bisnis" data-tg-mode="range">Rp55 – 92 rb</span></button><button class="tab" data-g="prem" type="button"><b>Premium</b><span data-tg="prem" data-tg-mode="range">Rp95 – 156 rb</span></button></div>
 <div class="grid"><article class="pk sl" data-g="basic" data-no="kit-insight" tabindex="0">
-<div class="pim"><img src="{{ asset('images/lp-2026/img-3095886b01c7.jpg') }}" alt="Seminar kit custom Insight"><span class="tg">Harga termurah</span><span class="sz">3 item</span></div>
+<div class="pim"><img src="{{ asset('images/lp-2026/sk-insight.png') }}" alt="Seminar kit custom Insight"><span class="tg">Harga termurah</span><span class="sz">3 item</span></div>
 <div class="pbd"><h3>Insight</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp15.800 – Rp18.200</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp15.800 – Rp18.200</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Goodie bag spunbond</li><li>Notes A6</li><li>Pulpen</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="kit-summit" tabindex="0">
-<div class="pim"><img src="{{ asset('images/lp-2026/img-fd7e2e6bd6a4.jpg') }}" alt="Seminar kit custom Summit"><span class="sz">4 item</span></div>
+<div class="pim"><img src="{{ asset('images/lp-2026/sk-summit.png') }}" alt="Seminar kit custom Summit"><span class="sz">4 item</span></div>
 <div class="pbd"><h3>Summit</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp20.800 – Rp24.000</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp20.800 – Rp24.000</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Goodie bag spunbond</li><li>Notes A5</li><li>Pulpen</li><li>Pin button</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="kit-suite-pen" tabindex="0">
-<div class="pim"><img src="{{ asset('images/lp-2026/img-2ec5beb6346a.jpg') }}" alt="Seminar kit custom Suite Pen"><span class="sz">4 item</span></div>
+<div class="pim"><img src="{{ asset('images/lp-2026/sk-suite-pen.png') }}" alt="Seminar kit custom Suite Pen"><span class="sz">4 item</span></div>
 <div class="pbd"><h3>Suite Pen</h3><div class="pi">Min. 25 paket · custom logo</div>
-<div class="pr"><b>Rp30.000 – Rp37.500</b><span>/paket · qty 25 – 50</span></div>
+<div class="pr"><b>Rp30.000 – Rp37.500</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Pulpen flashdisk</li><li>Hardbox</li><li>Pita satin</li><li>Kartu ucapan</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="kit-empower" tabindex="0">
-<div class="pim"><img src="{{ asset('images/lp-2026/img-0179935fe7aa.jpg') }}" alt="Seminar kit custom Empower"><span class="tg">6 item lengkap</span><span class="sz">6 item</span></div>
+<div class="pim"><img src="{{ asset('images/lp-2026/sk-empower.png') }}" alt="Seminar kit custom Empower"><span class="tg">6 item lengkap</span><span class="sz">6 item</span></div>
 <div class="pbd"><h3>Empower</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp50.000 – Rp57.500</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp50.000 – Rp57.500</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Goodie bag spunbond</li><li>Notes A5</li><li>Pulpen</li><li>Name tag</li><li>Mug keramik</li><li>Pin button</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="kit-suite-script" tabindex="0">
-<div class="pim"><img src="{{ asset('images/lp-2026/img-6904f0fc73d1.jpg') }}" alt="Seminar kit custom Suite Script"><span class="sz">3 item</span></div>
+<div class="pim"><img src="{{ asset('images/lp-2026/sk-suite-script.png') }}" alt="Seminar kit custom Suite Script"><span class="sz">3 item</span></div>
 <div class="pbd"><h3>Suite Script</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp55.000 – Rp63.300</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp55.000 – Rp63.300</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Pulpen metal</li><li>Buku agenda</li><li>Goodie bag spunbond</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="kit-optimum-tumvel" tabindex="0">
-<div class="pim"><img src="{{ asset('images/lp-2026/img-db8abbe5c085.jpg') }}" alt="Seminar kit custom Optimum Tumvel"><span class="sz">2 item</span></div>
+<div class="pim"><img src="{{ asset('images/lp-2026/sk-optimum-tumvel.png') }}" alt="Seminar kit custom Optimum Tumvel"><span class="sz">2 item</span></div>
 <div class="pbd"><h3>Optimum Tumvel</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp60.000 – Rp69.000</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp60.000 – Rp69.000</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Tumbler Japan</li><li>Goodie bag spunbond</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="kit-nexus" tabindex="0">
-<div class="pim"><img src="{{ asset('images/lp-2026/img-1d8865b5c99d.jpg') }}" alt="Seminar kit custom Nexus"><span class="tg">6 item lengkap</span><span class="sz">6 item</span></div>
+<div class="pim"><img src="{{ asset('images/lp-2026/sk-nexus.png') }}" alt="Seminar kit custom Nexus"><span class="tg">6 item lengkap</span><span class="sz">6 item</span></div>
 <div class="pbd"><h3>Nexus</h3><div class="pi">Min. 25 paket · custom logo</div>
-<div class="pr"><b>Rp60.500 – Rp69.600</b><span>/paket · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp60.500 – Rp69.600</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Tote bag blacu</li><li>Notes A5</li><li>Pulpen</li><li>Name tag</li><li>Mug keramik</li><li>Gantungan kunci</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="kit-optimum-exec" tabindex="0">
-<div class="pim"><img src="{{ asset('images/lp-2026/img-df4445dc21b5.jpg') }}" alt="Seminar kit custom Optimum Exec"><span class="sz">4 item</span></div>
+<div class="pim"><img src="{{ asset('images/lp-2026/sk-optimum-exec.png') }}" alt="Seminar kit custom Optimum Exec"><span class="sz">4 item</span></div>
 <div class="pbd"><h3>Optimum Exec</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp80.000 – Rp92.000</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp80.000 – Rp92.000</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Goodie bag</li><li>Tumbler</li><li>Notebook</li><li>Pulpen</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="kit-optimum-tumflask" tabindex="0">
-<div class="pim"><img src="{{ asset('images/lp-2026/img-fa6c776c4d2f.jpg') }}" alt="Seminar kit custom Optimum Tumflask"><span class="sz">1 item</span></div>
+<div class="pim"><img src="{{ asset('images/lp-2026/sk-optimum-tumflask.png') }}" alt="Seminar kit custom Optimum Tumflask"><span class="sz">1 item</span></div>
 <div class="pbd"><h3>Optimum Tumflask</h3><div class="pi">Min. 25 paket · custom logo</div>
-<div class="pr"><b>Rp95.000 – Rp109.300</b><span>/paket · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp95.000 – Rp109.300</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Tumbler + 2 mug</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="kit-optimum-prime" tabindex="0">
-<div class="pim"><img src="{{ asset('images/lp-2026/img-1f91e5186e4e.jpg') }}" alt="Seminar kit custom Optimum Prime"><span class="sz">3 item</span></div>
+<div class="pim"><img src="{{ asset('images/lp-2026/sk-optimum-prime.png') }}" alt="Seminar kit custom Optimum Prime"><span class="sz">3 item</span></div>
 <div class="pbd"><h3>Optimum Prime</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp100.000 – Rp115.000</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp100.000 – Rp115.000</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Tumbler</li><li>Goodie bag kanvas</li><li>Mug</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="kit-optimum-canvas" tabindex="0">
-<div class="pim"><img src="{{ asset('images/lp-2026/img-f844fb1680ee.jpg') }}" alt="Seminar kit custom Optimum Canvas"><span class="sz">3 item</span></div>
+<div class="pim"><img src="{{ asset('images/lp-2026/sk-optimum-canvas.png') }}" alt="Seminar kit custom Optimum Canvas"><span class="sz">3 item</span></div>
 <div class="pbd"><h3>Optimum Canvas</h3><div class="pi">Min. 25 paket · custom logo</div>
-<div class="pr"><b>Rp104.000 – Rp119.600</b><span>/paket · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp104.000 – Rp119.600</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Notebook kulit</li><li>Tote bag</li><li>Pouch custom</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="kit-optimum-desk" tabindex="0">
-<div class="pim"><img src="{{ asset('images/lp-2026/img-437800822843.jpg') }}" alt="Seminar kit custom Optimum Desk"><span class="tg">Paling premium</span><span class="sz">3 item</span></div>
+<div class="pim"><img src="{{ asset('images/lp-2026/sk-optimum-desk.png') }}" alt="Seminar kit custom Optimum Desk"><span class="tg">Paling premium</span><span class="sz">3 item</span></div>
 <div class="pbd"><h3>Optimum Desk</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp135.000 – Rp155.300</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp135.000 – Rp155.300</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Tumbler</li><li>Goodie bag kanvas</li><li>Kalender meja</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article></div>
 <p class="note">Harga estimasi per paket (1 paket per peserta), custom logo sesuai spesifikasi item. Batas bawah berlaku untuk pemesanan 100+ paket; qty di bawah 100 mendekati batas atas. Paket berisi goodie bag minimal 50 paket, paket lain mulai 25 paket (Suite Pen berlaku untuk qty 25 – 50). Harga final, ketersediaan item, dan jadwal dikonfirmasi di quotation.</p>
+<p class="note pt-note" hidden></p>
 <div class="bg"><div><div class="eb">Cek Budget</div><h3>Sudah tahu jumlah peserta dan budget?</h3><p>Isi jumlah peserta dan budget per peserta. Kami tampilkan paket yang masuk budget Anda.</p><p id="bok" style="margin-top:10px;font-weight:600;color:#b91a1f"></p></div>
 <div class="bf"><div><label for="bn">Jumlah peserta</label><input id="bn" type="number" min="1" value="100" inputmode="numeric"></div><div><label for="bb">Budget per peserta (Rp)</label><input id="bb" type="number" min="0" step="5000" value="60000" inputmode="numeric"></div>
 <div class="bt"><div><small>Estimasi total anggaran produk (ilustrasi, bukan penawaran resmi). Belum termasuk pajak dan ongkir bila dikenakan terpisah.</small><b id="bt"></b></div><a class="btn rd" id="bw" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Rekomendasi Paket</a></div></div></div>
@@ -132,7 +133,7 @@
 <div class="sc b"><div class="wy" style="border:0;padding:0;background:none"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></div></div><h3 style="margin-top:14px">Ingin Cek Kualitas Sebelum Pesan Banyak?</h3><p>Kami menyediakan pengiriman sampel agar tim Anda dapat memeriksa material, finishing, dan kelengkapan produk. Ketentuan, biaya, dan jadwal sampel dikonfirmasi tim HERVENT sesuai wilayah.</p>
 <a class="btn dk" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20menanyakan%20pengiriman%20sampel%20Seminar%20Kit.%0APaket%20yang%20ingin%20dicek%3A%20%0AAlamat/wilayah%20pengiriman%3A%20%0AMohon%20info%20ketentuan%2C%20biaya%2C%20dan%20jadwal%20sampel.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Tanyakan Sampel Produk</a></div></div></div></section>
 
-<section class="sec" id="bukti"><div class="w ct"><div class="eb">Portofolio &amp; Testimoni</div><h2 class="h2">Hasil Produksi Seminar Kit untuk <span class="red">Berbagai Acara</span></h2>
+<section class="sec" id="bukti"><span id="portofolio" class="lp-anchor" aria-hidden="true"></span><div class="w ct"><div class="eb">Portofolio &amp; Testimoni</div><h2 class="h2">Hasil Produksi Seminar Kit untuk <span class="red">Berbagai Acara</span></h2>
 <p class="ld">Referensi seminar kit yang pernah diproduksi HERVENT untuk training, workshop, event perusahaan, dan kegiatan instansi.</p>
 <div class="pg2"><img src="{{ asset('images/lp-2026/img-cf8fbad1cd29.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-591e79daa5d9.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-751bc28f76e6.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-c984072e60e6.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-1dffe17c0aa6.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-24f1ec2b4fce.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-e003ac7911d4.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-2c1e62d1a941.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-336ca312e2d6.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-b72742f9d0f9.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-0201f5bf0f34.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-39041cb968f2.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-953eb8c7c7a6.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-12523dfe4d20.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-647ffaf96dad.jpg') }}" alt="Hasil produksi seminar kit HERVENT"><img src="{{ asset('images/lp-2026/img-b5f072bf791b.jpg') }}" alt="Hasil produksi seminar kit HERVENT"></div>
 <div style="margin-top:22px"><a class="btn dk sm" href="#katalog">Lihat Paket Serupa</a></div>
@@ -143,7 +144,7 @@
 
 <section class="sec faq gy" id="faq"><div class="w ct"><div class="eb">FAQ</div><h2 class="h2">Pertanyaan Seputar Seminar Kit</h2><div class="fl2"><details><summary>Berapa harga paket seminar kit custom?<i></i></summary><p>Harga mengikuti pilihan paket, isi, spesifikasi branding, dan jumlah pemesanan. Rentang harga tampil di setiap paket (mulai Rp15.800/paket untuk pemesanan 100+ paket); harga final dikonfirmasi lewat quotation.</p></details><details><summary>Berapa minimum order seminar kit?<i></i></summary><p>Paket berisi goodie bag minimal 50 paket, sedangkan paket lainnya mulai 25 paket. Minimum tertera pada setiap paket dan dikonfirmasi saat quotation.</p></details><details><summary>Apakah saya bisa mengganti isi paket?<i></i></summary><p>Bisa untuk item yang tersedia di katalog dan memenuhi ketentuan produksi. Perubahan isi dapat memengaruhi harga serta jadwal pengerjaan.</p></details><details><summary>Apakah bisa pesan untuk seminar yang sudah dekat?<i></i></summary><p>Tim HERVENT dapat memeriksa kemungkinan express service berdasarkan jumlah, pilihan paket, tanggal acara, dan lokasi pengiriman.</p></details><details><summary>Apakah harga sudah termasuk cetak logo?<i></i></summary><p>Ketentuan cetak logo mengikuti spesifikasi tiap paket. Biaya yang termasuk dijelaskan pada detail paket dan quotation.</p></details><details><summary>Apakah sampel seminar kit dapat dikirim ke kantor?<i></i></summary><p>Tersedia layanan pengiriman atau pengantaran sampel sesuai wilayah dan ketentuan. Biaya serta jadwal dikonfirmasi tim HERVENT.</p></details><details><summary>Apakah tersedia desain dan mockup gratis?<i></i></summary><p>HERVENT menyediakan bantuan preview penempatan logo sebelum produksi sesuai proses persetujuan desain.</p></details><details><summary>Apakah tersedia faktur pajak untuk perusahaan?<i></i></summary><p>Ya, HERVENT menyediakan faktur pajak dan dokumen vendor sesuai ketentuan yang berlaku.</p></details><details><summary>Apakah pesanan bisa dikirim ke luar Bandung?<i></i></summary><p>HERVENT melayani pengiriman ke seluruh Indonesia. Estimasi ongkir dan waktu pengiriman ditentukan berdasarkan alamat tujuan dan pesanan.</p></details><details><summary>Bagaimana jika ada item yang kurang atau cacat?<i></i></summary><p>Laporkan maksimal 7 hari setelah barang diterima dengan bukti foto. Penanganan mengikuti ketentuan garansi HERVENT.</p></details></div></div></section>
 
-<section class="cta"><div class="w"><div class="eb">Minta Penawaran</div><h2>Sudah Tahu Jumlah Peserta dan Tanggal Acara? <span class="pkc">Kami Bantu Siapkan Paketnya.</span></h2>
+<section class="cta"><div class="w"><div class="eb">Minta Penawaran</div><h2>Sudah Tahu Jumlah Peserta dan Tanggal Acara? <span class="pkc">Dapatkan Diskon hingga 20% untuk Pesanan Pertama Anda!</span></h2>
 <p>Pilih paket yang tersedia, kirim jumlah peserta dan tanggal acara. Tim kami bantu memastikan spesifikasi, harga, dan jadwal produksi yang memungkinkan. Paket ekonomis hingga premium · Custom logo · Faktur pajak.</p>
 <div class="acts"><a class="btn gr" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20tertarik%20dengan%20Paket%20Seminar%20Kit%20untuk%20acara%20perusahaan.%0APaket%20yang%20diminati%3A%20%0AJumlah%20peserta%3A%20%0ATanggal%20acara%3A%20%0AMohon%20bantu%20konfirmasi%20harga%2C%20ketersediaan%20item%2C%20dan%20estimasi%20pengerjaannya.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran via WhatsApp</a><a class="btn ol" href="#katalog">Lihat Paket &amp; Harga</a></div></div></section>
 
@@ -154,67 +155,40 @@
 
 <div class="ob" role="region" aria-label="Paket dipilih"><div class="w"><img id="obi" alt=""><div class="nm"><b id="obn"></b><span id="obs"></span></div>
 <span class="ql">Jumlah paket</span><div class="qt"><button type="button" id="qm" aria-label="Kurangi">−</button><input id="qty" type="number" min="25" step="25" value="100" inputmode="numeric" aria-label="Jumlah paket"><button type="button" id="qp" aria-label="Tambah">+</button></div>
-<div class="es"><small>Estimasi total</small><b id="obt"></b></div>
+<div class="es"><small>Estimasi total</small><b id="obt"></b><small class="ob-countdown" id="obcd" hidden>BERAKHIR DALAM <b data-discount-timer>24:00:00</b></small></div>
 <a class="btn gr" id="obw" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Minta Penawaran</a><button class="x" id="obx" type="button" aria-label="Batalkan pilihan">×</button></div></div>
-<div class="mb"><a class="btn ol2" href="#katalog">Lihat Paket</a><a class="btn gr" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20tertarik%20dengan%20Paket%20Seminar%20Kit%20untuk%20acara%20perusahaan.%0APaket%20yang%20diminati%3A%20%0AJumlah%20peserta%3A%20%0ATanggal%20acara%3A%20%0AMohon%20bantu%20konfirmasi%20harga%2C%20ketersediaan%20item%2C%20dan%20estimasi%20pengerjaannya.%20Terima%20kasih." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Chat WhatsApp</a></div>
+<div class="mb"><a class="btn ol2" href="#katalog">Lihat Paket</a><a class="btn gr" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20tertarik%20dengan%20Paket%20Seminar%20Kit%20untuk%20acara%20perusahaan.%0APaket%20yang%20diminati%3A%20%0AJumlah%20peserta%3A%20%0ATanggal%20acara%3A%20%0AMohon%20bantu%20konfirmasi%20harga%2C%20ketersediaan%20item%2C%20dan%20estimasi%20pengerjaannya.%20Terima%20kasih." target="_blank" rel="noopener" data-open-wa-modal data-product="Seminar Kit" data-promo-code="HS"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-4 14.3l-.3-.2-2.8.8.8-2.7-.2-.3A7.7 7.7 0 0 1 12 4.3zM8.6 7.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4l-.5-.3-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.1c-.2-.5-.4-.5-.6-.5z"/></svg>Chat WA Sekarang</a></div>
 <script>
-(function(){
-var P={"kit-insight": {"name": "Insight", "lo": 15800, "hi": 18200, "min": 50, "items": "Goodie bag spunbond, Notes A6, Pulpen"}, "kit-summit": {"name": "Summit", "lo": 20800, "hi": 24000, "min": 50, "items": "Goodie bag spunbond, Notes A5, Pulpen, Pin button"}, "kit-suite-pen": {"name": "Suite Pen", "lo": 30000, "hi": 37500, "min": 25, "items": "Pulpen flashdisk, Hardbox, Pita satin, Kartu ucapan"}, "kit-empower": {"name": "Empower", "lo": 50000, "hi": 57500, "min": 50, "items": "Goodie bag spunbond, Notes A5, Pulpen, Name tag, Mug keramik, Pin button"}, "kit-suite-script": {"name": "Suite Script", "lo": 55000, "hi": 63300, "min": 50, "items": "Pulpen metal, Buku agenda, Goodie bag spunbond"}, "kit-optimum-tumvel": {"name": "Optimum Tumvel", "lo": 60000, "hi": 69000, "min": 50, "items": "Tumbler Japan, Goodie bag spunbond"}, "kit-nexus": {"name": "Nexus", "lo": 60500, "hi": 69600, "min": 25, "items": "Tote bag blacu, Notes A5, Pulpen, Name tag, Mug keramik, Gantungan kunci"}, "kit-optimum-exec": {"name": "Optimum Exec", "lo": 80000, "hi": 92000, "min": 50, "items": "Goodie bag, Tumbler, Notebook, Pulpen"}, "kit-optimum-tumflask": {"name": "Optimum Tumflask", "lo": 95000, "hi": 109300, "min": 25, "items": "Tumbler + 2 mug"}, "kit-optimum-prime": {"name": "Optimum Prime", "lo": 100000, "hi": 115000, "min": 50, "items": "Tumbler, Goodie bag kanvas, Mug"}, "kit-optimum-canvas": {"name": "Optimum Canvas", "lo": 104000, "hi": 119600, "min": 25, "items": "Notebook kulit, Tote bag, Pouch custom"}, "kit-optimum-desk": {"name": "Optimum Desk", "lo": 135000, "hi": 155300, "min": 50, "items": "Tumbler, Goodie bag kanvas, Kalender meja"}};var WA="62811367905",PROMO=@json($promoCode);
-var $=function(s,c){return(c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
-function rp(n){return 'Rp'+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
-var cur=null,ob=$('.ob'),qty=$('#qty'),showTab=null;
-$$('.tabs').forEach(function(tb){var sec=tb.closest('[data-sec]');
- function show(g){$$('.tab',tb).forEach(function(t){t.classList.toggle('on',t.dataset.g===g)});$$('.pk',sec).forEach(function(c){c.classList.toggle('show',c.dataset.g===g)})}
- showTab=show;$$('.tab',tb).forEach(function(t){t.addEventListener('click',function(){show(t.dataset.g)})});show(tb.dataset.first)});
-$$('[data-go]').forEach(function(b){b.addEventListener('click',function(e){if(showTab)showTab(b.dataset.go);if(b.tagName==='A')e.preventDefault();document.getElementById('katalog').scrollIntoView({behavior:'smooth'})})});
-function mn(){return cur?(P[cur].min||25):25}
-function upd(){
- if(!cur){ob.classList.remove('on');document.body.classList.remove('has-ob');return}
- var p=P[cur],q=Math.max(mn(),parseInt(qty.value)||mn());
- $('#obn').textContent='Seminar Kit '+p.name;$('#obi').src=$('.pk[data-no="'+cur+'"] img').src;
- $('#obs').textContent=rp(p.lo)+' – '+rp(p.hi)+' /paket';
- $('#obt').textContent=rp(p.lo*q)+' – '+rp(p.hi*q);
- var msg=PROMO+' Halo HERVENT, saya tertarik dengan Paket Seminar Kit.\nPaket: '+p.name+'\nIsi paket: '+p.items+'\nHarga katalog: '+rp(p.lo)+' – '+rp(p.hi)+'/paket\nJumlah: '+q+' paket (estimasi total '+rp(p.lo*q)+' – '+rp(p.hi*q)+')\nMinimal order: '+(p.min||25)+' paket\nTanggal acara: \nMohon bantu konfirmasi harga, ketersediaan item, dan estimasi pengerjaannya. Terima kasih.';
- $('#obw').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
- ob.classList.add('on');document.body.classList.add('has-ob');
- var jn=$('#jn');if(jn)jn.textContent=' · '+p.name;
-}
-function pick(k){cur=(cur===k)?null:k;if(cur&&(parseInt(qty.value)||0)<mn())qty.value=mn();$$('.pk[data-no]').forEach(function(c){c.classList.toggle('on',c.dataset.no===cur)});upd()}
-$$('.pk[data-no]').forEach(function(c){c.addEventListener('click',function(){pick(c.dataset.no)});c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(c.dataset.no)}})});
-$('#qm').addEventListener('click',function(){qty.value=Math.max(mn(),(parseInt(qty.value)||mn())-25);upd()});
-$('#qp').addEventListener('click',function(){qty.value=(parseInt(qty.value)||25)+25;upd()});
-qty.addEventListener('input',upd);qty.addEventListener('change',function(){qty.value=Math.max(mn(),parseInt(qty.value)||mn());upd()});
-$('#obx').addEventListener('click',function(){pick(cur)});
-var bn=$('#bn'),bb=$('#bb');
-function bud(){var n=Math.max(1,parseInt(bn.value)||1),b=parseInt(bb.value)||0,tot=n*b;
- $('#bt').textContent=rp(tot);
- var ok=Object.keys(P).filter(function(k){return P[k].lo<=b&&n>=P[k].min}).sort(function(a,c){return P[a].lo-P[c].lo}).map(function(k){return P[k].name});
- $('#bok').textContent=n<25?'Minimum pemesanan 25 paket (paket berisi goodie bag minimal 50).':(ok.length?('Paket dalam budget: '+ok.join(', ')+'.'):'Budget di bawah harga paket termurah (mulai '+rp(15800)+'/paket).');
- var msg=PROMO+' Halo HERVENT, saya ingin rekomendasi Paket Seminar Kit sesuai budget.\nJumlah peserta: '+n+'\nBudget per peserta: '+rp(b)+'\nEstimasi total anggaran produk: '+rp(tot)+'\nTanggal acara: \nMohon dibantu rekomendasi paket yang tersedia. Terima kasih.';
- $('#bw').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg)}
-[bn,bb].forEach(function(e){e.addEventListener('input',bud)});bud();
-var jd=$('#jd'),jq=$('#jq'),jh=$('#jh'),jw=$('#jw');
-var t0=new Date();jd.min=t0.getFullYear()+'-'+('0'+(t0.getMonth()+1)).slice(-2)+'-'+('0'+t0.getDate()).slice(-2);
-var BL=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
-function jad(){var d=jd.value,q=parseInt(jq.value)||'',txt='-',hint='';
- if(d){var p=d.split('-'),dt=new Date(+p[0],+p[1]-1,+p[2]);txt=p[2]+' '+BL[+p[1]-1]+' '+p[0];var days=Math.round((dt-new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()))/864e5);hint=days>=0?('Acara '+days+' hari lagi. Tim kami cek kelayakan jadwal produksi dan pengirimannya.'):''}
- jh.textContent=hint;
- var nm=cur?P[cur].name:'(belum dipilih)';
- var msg=PROMO+' Halo HERVENT, saya ingin cek jadwal produksi Seminar Kit.\nTanggal acara: '+(d?txt:'')+'\nJumlah paket: '+q+'\nPaket yang diminati: '+nm+'\nLokasi pengiriman: \nMohon dibantu cek kelayakan jadwal dan pilihan paket yang memungkinkan. Terima kasih.';
- jw.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg)}
-[jd,jq].forEach(function(e){e.addEventListener('input',jad)});jad();
-var _u=upd;upd=function(){_u();jad()};
-
-// Horizontal sliders (1 row, 3 cards on desktop)
-document.querySelectorAll('.sl-wrap').forEach(function(wrap){
-  var track=wrap.querySelector('.sl-track'),prev=wrap.querySelector('[data-sl-prev]'),next=wrap.querySelector('[data-sl-next]');
-  if(!track)return;
-  function step(){var el=track.firstElementChild;return el?el.getBoundingClientRect().width+18:340;}
-  if(prev)prev.addEventListener('click',function(){track.scrollBy({left:-step(),behavior:'smooth'});});
-  if(next)next.addEventListener('click',function(){track.scrollBy({left:step(),behavior:'smooth'});});
-});
-})();
+window.LP_CONFIG = {
+  P: {"kit-insight": {"name": "Insight", "lo": 15800, "hi": 18200, "min": 50, "items": "Goodie bag spunbond, Notes A6, Pulpen"}, "kit-summit": {"name": "Summit", "lo": 20800, "hi": 24000, "min": 50, "items": "Goodie bag spunbond, Notes A5, Pulpen, Pin button"}, "kit-suite-pen": {"name": "Suite Pen", "lo": 30000, "hi": 37500, "min": 25, "items": "Pulpen flashdisk, Hardbox, Pita satin, Kartu ucapan"}, "kit-empower": {"name": "Empower", "lo": 50000, "hi": 57500, "min": 50, "items": "Goodie bag spunbond, Notes A5, Pulpen, Name tag, Mug keramik, Pin button"}, "kit-suite-script": {"name": "Suite Script", "lo": 55000, "hi": 63300, "min": 50, "items": "Pulpen metal, Buku agenda, Goodie bag spunbond"}, "kit-optimum-tumvel": {"name": "Optimum Tumvel", "lo": 60000, "hi": 69000, "min": 50, "items": "Tumbler Japan, Goodie bag spunbond"}, "kit-nexus": {"name": "Nexus", "lo": 60500, "hi": 69600, "min": 25, "items": "Tote bag blacu, Notes A5, Pulpen, Name tag, Mug keramik, Gantungan kunci"}, "kit-optimum-exec": {"name": "Optimum Exec", "lo": 80000, "hi": 92000, "min": 50, "items": "Goodie bag, Tumbler, Notebook, Pulpen"}, "kit-optimum-tumflask": {"name": "Optimum Tumflask", "lo": 95000, "hi": 109300, "min": 25, "items": "Tumbler + 2 mug"}, "kit-optimum-prime": {"name": "Optimum Prime", "lo": 100000, "hi": 115000, "min": 50, "items": "Tumbler, Goodie bag kanvas, Mug"}, "kit-optimum-canvas": {"name": "Optimum Canvas", "lo": 104000, "hi": 119600, "min": 25, "items": "Notebook kulit, Tote bag, Pouch custom"}, "kit-optimum-desk": {"name": "Optimum Desk", "lo": 135000, "hi": 155300, "min": 50, "items": "Tumbler, Goodie bag kanvas, Kalender meja"}},
+  promoCode: @json($promoCode),
+  waProduct: 'Seminar Kit',
+  unitDefault: 'paket',
+  catalogId: 'katalog',
+  headlineKey: 'kit-insight',
+  headlinePrefix: 'Mulai ',
+  headlineSuffix: '/paket',
+  minBudgetQty: 25,
+  minBudgetQtyMsg: 'Minimum pemesanan 25 paket (paket berisi goodie bag minimal 50).',
+  budgetFoundLabel: 'Paket dalam budget: ',
+  budgetBelowMsg: function(P, rp) { return 'Budget di bawah harga paket termurah (mulai ' + rp(P['kit-insight'].lo) + '/paket).'; },
+  orderTitle: function(p) { return 'Seminar Kit ' + p.name; },
+  buildOrderContext: function(p, q, rp) {
+    return 'Paket dipilih: Seminar Kit ' + p.name + '\nIsi paket: ' + p.items + '\nJumlah: ' + q + ' paket (estimasi total ' + rp(p.lo * q) + ' – ' + rp(p.hi * q) + ')';
+  },
+  buildOrderLabel: function(p, q, rp) {
+    return 'Pilihan: Seminar Kit ' + p.name + ' · ' + q + ' paket (' + rp(p.lo * q) + ' – ' + rp(p.hi * q) + ')';
+  },
+  buildBudgetContext: function(n, b, r, tot, rp) {
+    return 'Rekomendasi budget Seminar Kit: ' + n + ' peserta, budget/peserta ' + rp(b) + ', estimasi total ' + rp(tot);
+  },
+  onSelectChange: function(p) {
+    var jn = document.getElementById('jn');
+    if (jn) jn.textContent = p ? (' · ' + p.name) : '';
+  }
+};
 </script>
-@include('landing.partials.floating-wa-pc', ['waTopic' => 'Paket Seminar Kit Custom'])
+<script src="{{ asset('js/lp-2026-promo.js') }}?v={{ filemtime(public_path('js/lp-2026-promo.js')) }}"></script>
+@include('landing.partials.floating-wa-pc', ['waTopic' => 'Paket Seminar Kit Custom', 'waProduct' => 'Seminar Kit'])
 </body>
 </html>
