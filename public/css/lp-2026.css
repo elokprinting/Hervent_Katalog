@@ -291,9 +291,13 @@ footer .w.cp { display: block; }
 .mb .btn { height: 48px; padding: 0 14px; }
 .mb .btn.gr { flex: 1.4; }
 .mb .btn.ol2 { flex: 1; border: 1.5px solid #b91a1f; color: #b91a1f; background: #fff; }
-.pc-float-wa { position: fixed; right: 24px; bottom: 24px; z-index: 58; display: inline-flex; align-items: center; gap: 12px; height: 58px; padding: 0 26px 0 20px; border-radius: 999px; border: 2px solid rgba(255, 255, 255, .85); background: #25d366; color: #fff; font: 700 16.5px/1 'Plus Jakarta Sans', sans-serif; letter-spacing: .01em; box-shadow: 0 12px 30px rgba(22, 163, 74, .42); transition: transform .18s, box-shadow .18s, background .18s, bottom .25s; }
-.pc-float-wa svg { width: 28px; height: 28px; flex: none; }
-.pc-float-wa:hover { background: #1ebe5d; transform: translateY(-2px); box-shadow: 0 16px 36px rgba(22, 163, 74, .52); }
+.pc-float-wa { position: fixed; right: 24px; bottom: 24px; z-index: 58; display: inline-flex; align-items: center; gap: 12px; transition: transform .18s, bottom .25s; }
+.pc-float-wa-bubble { display: inline-flex; align-items: center; gap: 5px; background: #fff; color: #1f2937; padding: 12px 18px; border-radius: 16px; border: 1px solid rgba(0, 0, 0, .07); font: 400 14.5px/1.25 'Plus Jakarta Sans', sans-serif; box-shadow: 0 10px 26px rgba(0, 0, 0, .16); white-space: nowrap; transition: transform .18s, box-shadow .18s; }
+.pc-float-wa-bubble strong { font-weight: 800; color: #111827; }
+.pc-float-wa-icon { width: 58px; height: 58px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .92); background: #25d366; color: #fff; display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 10px 26px rgba(22, 163, 74, .42); flex: none; transition: transform .18s, background .18s, box-shadow .18s; }
+.pc-float-wa-icon svg { width: 30px; height: 30px; flex: none; }
+.pc-float-wa:hover .pc-float-wa-bubble { transform: translateX(-2px); box-shadow: 0 14px 32px rgba(0, 0, 0, .2); }
+.pc-float-wa:hover .pc-float-wa-icon { background: #1ebe5d; transform: scale(1.06) rotate(-4deg); box-shadow: 0 14px 32px rgba(22, 163, 74, .52); }
 body.has-ob .pc-float-wa { bottom: 96px; }
 body.has-ob { padding-bottom: 84px; }
 
@@ -399,4 +403,93 @@ body.has-ob { padding-bottom: 84px; }
   body.has-ob .mb { display: none; }
   body { padding-bottom: 70px; }
   body.has-ob { padding-bottom: 190px; }
+}
+
+/* Anchor targets with sticky-header offset */
+.lp-anchor { display: block; position: relative; top: -76px; visibility: hidden; pointer-events: none; height: 0; }
+#garansi7hari, #konsultasiwhatsapp, #keunggulanhervent, #portofolio, #paketseminarkit, #pilihantumbler, #susunsendiriisipaketnya, #varianpaketsouvenirkantor, #pilihbukuagenda { scroll-margin-top: 80px; }
+
+/* Promo harga coret & countdown 24 jam */
+s.so { color: #999; font-weight: 500; text-decoration: line-through; }
+.pr s.so { display: block; font-size: 13px; line-height: 1.3; }
+.pr em.dsc { display: inline-block; margin-top: 7px; font: 700 11px 'Plus Jakarta Sans', sans-serif; font-style: normal; background: #fbeceb; color: #b91a1f; border-radius: 20px; padding: 4px 10px; font-variant-numeric: tabular-nums; }
+.pr em.dsc b { display: inline; font-size: inherit; color: #b91a1f; }
+.hp s.so { font: 600 18px 'Plus Jakarta Sans', sans-serif; color: rgba(255, 255, 255, .7); margin-right: 8px; }
+.hv .fl s.so { display: block; font-size: 13px; color: #888; }
+.es s.so { display: block; font-size: 12px; color: #888; }
+.pt-note { margin-top: 10px; font-size: 12px; color: #777; text-align: center; }
+.pt-note[hidden] { display: none; }
+.ob-countdown { display: block !important; margin-top: 6px; color: #b91a1f; font: 800 10.5px 'Plus Jakarta Sans', sans-serif; letter-spacing: .06em; }
+.ob-countdown b { display: inline-block; margin-left: 4px; background: #b91a1f; color: #fff; border-radius: 5px; padding: 3px 7px; font: 800 12px 'Plus Jakarta Sans', sans-serif; font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+.ob-countdown[hidden] { display: none !important; }
+@media (max-width: 700px) {
+  .pr s.so { font-size: 11px; }
+  .pr em.dsc { font-size: 9.5px; padding: 3px 7px; margin-top: 5px; }
+  .hp s.so { font-size: 15px; }
+  .ob-countdown { font-size: 9.5px; }
+}
+
+/* Keunggulan: foto operasional di samping copy tiap kartu */
+#adv .adv,
+#adv .adv6 { background: none !important; background-image: none !important; padding: 0 !important; overflow: visible !important; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+#adv .wy { display: flex; align-items: center; gap: 14px; min-width: 0; padding: 16px; border: 1px solid #e8e3dc; border-radius: 16px; background: #fff; box-shadow: 0 5px 18px rgba(25, 30, 40, .045); }
+#adv .adv-photo { display: block; flex: 0 0 104px; width: 104px; height: 112px; object-fit: cover; border-radius: 11px; }
+#adv .adv-copy { min-width: 0; }
+#adv .wy .no { font: 800 12px 'Plus Jakarta Sans', sans-serif; color: #b91a1f; letter-spacing: .1em; }
+#adv .wy h3 { margin-top: 5px; font-size: 15px; line-height: 1.3; font-weight: 800; letter-spacing: -.02em; }
+#adv .wy p { margin-top: 6px; font-size: 12.5px; line-height: 1.55; color: #666; }
+@media (max-width: 900px) {
+  #adv .adv,
+  #adv .adv6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  #adv .adv,
+  #adv .adv6 { grid-template-columns: 1fr; gap: 11px; }
+  #adv .wy { padding: 12px; gap: 12px; }
+  #adv .adv-photo { flex-basis: 96px; width: 96px; height: 104px; }
+  #adv .wy h3 { font-size: 14px; }
+  #adv .wy p { font-size: 12px; }
+}
+
+/* WhatsApp Banner Modal (Shelly CS) */
+.wa-modal-backdrop { position: fixed; inset: 0; z-index: 99999; background: rgba(0, 0, 0, .45); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); display: flex; align-items: flex-end; justify-content: flex-end; padding: 1.5rem; opacity: 0; pointer-events: none; transition: opacity .25s ease; }
+.wa-modal-backdrop.is-open { opacity: 1; pointer-events: auto; }
+.wa-modal-card { position: relative; width: 100%; max-width: 400px; background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 45px rgba(0, 0, 0, .25), 0 4px 12px rgba(37, 211, 102, .15); transform: translateY(20px) scale(.97); transition: transform .28s cubic-bezier(.175, .885, .32, 1.15); margin-bottom: max(.5rem, env(safe-area-inset-bottom)); }
+.wa-modal-backdrop.is-open .wa-modal-card { transform: translateY(0) scale(1); }
+.wa-modal-header { background: linear-gradient(135deg, #25d366 0%, #128c7e 100%); color: #fff; padding: 1.25rem 1.4rem; position: relative; display: flex; align-items: flex-start; justify-content: space-between; }
+.wa-modal-cs { display: flex; align-items: center; gap: .9rem; }
+.wa-modal-avatar-box { position: relative; width: 58px; height: 58px; border-radius: 50%; border: 2.5px solid #fff; box-shadow: 0 3px 8px rgba(0, 0, 0, .18); overflow: hidden; flex-shrink: 0; background: #fff; }
+.wa-modal-avatar { width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; display: block; }
+.wa-modal-online-dot { position: absolute; bottom: 2px; right: 2px; width: 12px; height: 12px; background: #4cd964; border: 2px solid #fff; border-radius: 50%; }
+.wa-modal-cs-info { flex: 1; text-align: left; }
+.wa-modal-cs-badge { display: flex; align-items: center; gap: .4rem; margin-bottom: .2rem; }
+.wa-modal-cs-name { font-weight: 700; font-size: .92rem; background: rgba(255, 255, 255, .25); padding: .1rem .5rem; border-radius: 999px; letter-spacing: .02em; }
+.wa-modal-cs-role { font-size: .72rem; opacity: .9; }
+.wa-modal-title { font-size: 1.05rem; font-weight: 700; line-height: 1.25; margin: 0 0 .15rem; color: #fff; }
+.wa-modal-sub { font-size: .78rem; line-height: 1.3; margin: 0; opacity: .95; display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
+.wa-modal-speed { background: rgba(0, 0, 0, .18); padding: .1rem .4rem; border-radius: 4px; font-size: .7rem; font-weight: 600; }
+.wa-modal-close { background: none; border: none; color: #fff; font-size: 1.6rem; line-height: 1; cursor: pointer; padding: 0 .25rem; opacity: .8; transition: opacity .2s ease, transform .2s ease; }
+.wa-modal-close:hover { opacity: 1; transform: scale(1.15); }
+.wa-modal-body { padding: 1.4rem; background: #fff; text-align: left; }
+.wa-context-box { margin-bottom: .9rem; padding: .55rem .8rem; border-radius: 10px; background: #f0fdf4; border: 1px solid #bbf7d0; color: #166534; font-size: .78rem; font-weight: 600; line-height: 1.4; }
+.wa-context-box[hidden] { display: none; }
+.wa-form-group { margin-bottom: 1.1rem; }
+.wa-form-label { display: block; font-size: .82rem; font-weight: 600; color: #2c3e50; margin-bottom: .4rem; }
+.wa-req { color: #e74c3c; }
+.wa-form-control { width: 100%; border: 1.5px solid #dce4ec; border-radius: 10px; padding: .72rem .9rem; font-size: .88rem; color: #2c3e50; background: #fdfdfd; box-sizing: border-box; transition: border-color .2s ease, box-shadow .2s ease; font-family: inherit; }
+.wa-form-control:focus { outline: none; border-color: #25d366; box-shadow: 0 0 0 3px rgba(37, 211, 102, .18); background: #fff; }
+.wa-select-wrap { position: relative; }
+.wa-select-wrap::after { content: ""; position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 5px solid #7f8c8d; pointer-events: none; }
+.wa-select-wrap select.wa-form-control { appearance: none; -webkit-appearance: none; padding-right: 2.2rem; cursor: pointer; }
+.wa-modal-submit-btn { text-decoration: none; width: 100%; display: flex; align-items: center; justify-content: center; gap: .6rem; background: #25d366; color: #fff; border: none; border-radius: 12px; padding: .85rem 1.25rem; font-size: .98rem; font-weight: 700; cursor: pointer; box-shadow: 0 6px 18px rgba(37, 211, 102, .35); transition: background .2s ease, transform .15s ease, box-shadow .2s ease; margin-top: .5rem; }
+.wa-modal-submit-btn:hover { background: #1ebd5b; transform: translateY(-1px); box-shadow: 0 8px 22px rgba(37, 211, 102, .45); }
+.wa-modal-submit-btn:active { transform: translateY(1px); }
+.wa-btn-svg { width: 1.35rem; height: 1.35rem; flex-shrink: 0; }
+@media (max-width: 620px) {
+  .wa-modal-backdrop { padding: 0; align-items: flex-end; }
+  .wa-modal-card { max-width: 100%; border-bottom-left-radius: 0; border-bottom-right-radius: 0; margin-bottom: 0; }
+  .wa-modal-header { padding: 1.1rem 1.2rem; }
+  .wa-modal-avatar-box { width: 48px; height: 48px; }
+  .wa-modal-title { font-size: .98rem; }
+  .wa-modal-body { padding: 1.2rem; }
 }
