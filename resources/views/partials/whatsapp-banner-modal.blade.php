@@ -24,7 +24,7 @@
   }
 @endphp
 
-<!-- WA BANNER MODAL COMPONENT (SHELLY CS USAHA SOLUSI BANGSA INDONESIA) -->
+<!-- WA BANNER MODAL COMPONENT (HERVENT AZQIA CS USAHA SOLUSI BANGSA INDONESIA) -->
 <div id="waBannerModal"
      class="wa-modal-backdrop"
      aria-hidden="true"
@@ -37,12 +37,12 @@
     <div class="wa-modal-header">
       <div class="wa-modal-cs">
         <div class="wa-modal-avatar-box">
-          <img src="{{ asset('images/Teman Diskusi.png') }}" alt="Shelly CS Usaha Solusi Bangsa Indonesia" class="wa-modal-avatar">
+          <img src="{{ asset('images/Teman Diskusi.png') }}" alt="Hervent Azqia CS Usaha Solusi Bangsa Indonesia" class="wa-modal-avatar">
           <span class="wa-modal-online-dot" title="Online"></span>
         </div>
         <div class="wa-modal-cs-info">
           <div class="wa-modal-cs-badge">
-            <span class="wa-modal-cs-name">Shelly</span>
+            <span class="wa-modal-cs-name">Hervent Azqia</span>
             <span class="wa-modal-cs-role">Customer Support</span>
           </div>
           <h3 id="waModalTitle" class="wa-modal-title">Konsultasi Gratis Via Whatsapp</h3>
