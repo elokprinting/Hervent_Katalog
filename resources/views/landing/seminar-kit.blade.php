@@ -54,62 +54,62 @@
 <div class="grid"><article class="pk sl" data-g="basic" data-no="kit-insight" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/sk-insight.png') }}" alt="Seminar kit custom Insight"><span class="tg">Harga termurah</span><span class="sz">3 item</span></div>
 <div class="pbd"><h3>Insight</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp15.800 – Rp18.200</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp15.800 – Rp18.200</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Goodie bag spunbond</li><li>Notes A6</li><li>Pulpen</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="kit-summit" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/sk-summit.png') }}" alt="Seminar kit custom Summit"><span class="sz">4 item</span></div>
 <div class="pbd"><h3>Summit</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp20.800 – Rp24.000</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp20.800 – Rp24.000</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Goodie bag spunbond</li><li>Notes A5</li><li>Pulpen</li><li>Pin button</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="kit-suite-pen" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/sk-suite-pen.png') }}" alt="Seminar kit custom Suite Pen"><span class="sz">4 item</span></div>
 <div class="pbd"><h3>Suite Pen</h3><div class="pi">Min. 25 paket · custom logo</div>
-<div class="pr"><b>Rp30.000 – Rp37.500</b><span>/paket · qty 25 – 50</span></div>
+<div class="pr"><b>Rp30.000 – Rp37.500</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Pulpen flashdisk</li><li>Hardbox</li><li>Pita satin</li><li>Kartu ucapan</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="kit-empower" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/sk-empower.png') }}" alt="Seminar kit custom Empower"><span class="tg">6 item lengkap</span><span class="sz">6 item</span></div>
 <div class="pbd"><h3>Empower</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp50.000 – Rp57.500</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp50.000 – Rp57.500</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Goodie bag spunbond</li><li>Notes A5</li><li>Pulpen</li><li>Name tag</li><li>Mug keramik</li><li>Pin button</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="kit-suite-script" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/sk-suite-script.png') }}" alt="Seminar kit custom Suite Script"><span class="sz">3 item</span></div>
 <div class="pbd"><h3>Suite Script</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp55.000 – Rp63.300</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp55.000 – Rp63.300</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Pulpen metal</li><li>Buku agenda</li><li>Goodie bag spunbond</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="kit-optimum-tumvel" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/sk-optimum-tumvel.png') }}" alt="Seminar kit custom Optimum Tumvel"><span class="sz">2 item</span></div>
 <div class="pbd"><h3>Optimum Tumvel</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp60.000 – Rp69.000</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp60.000 – Rp69.000</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Tumbler Japan</li><li>Goodie bag spunbond</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="kit-nexus" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/sk-nexus.png') }}" alt="Seminar kit custom Nexus"><span class="tg">6 item lengkap</span><span class="sz">6 item</span></div>
 <div class="pbd"><h3>Nexus</h3><div class="pi">Min. 25 paket · custom logo</div>
-<div class="pr"><b>Rp60.500 – Rp69.600</b><span>/paket · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp60.500 – Rp69.600</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Tote bag blacu</li><li>Notes A5</li><li>Pulpen</li><li>Name tag</li><li>Mug keramik</li><li>Gantungan kunci</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="kit-optimum-exec" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/sk-optimum-exec.png') }}" alt="Seminar kit custom Optimum Exec"><span class="sz">4 item</span></div>
 <div class="pbd"><h3>Optimum Exec</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp80.000 – Rp92.000</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp80.000 – Rp92.000</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Goodie bag</li><li>Tumbler</li><li>Notebook</li><li>Pulpen</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="kit-optimum-tumflask" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/sk-optimum-tumflask.png') }}" alt="Seminar kit custom Optimum Tumflask"><span class="sz">1 item</span></div>
 <div class="pbd"><h3>Optimum Tumflask</h3><div class="pi">Min. 25 paket · custom logo</div>
-<div class="pr"><b>Rp95.000 – Rp109.300</b><span>/paket · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp95.000 – Rp109.300</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Tumbler + 2 mug</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="kit-optimum-prime" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/sk-optimum-prime.png') }}" alt="Seminar kit custom Optimum Prime"><span class="sz">3 item</span></div>
 <div class="pbd"><h3>Optimum Prime</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp100.000 – Rp115.000</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp100.000 – Rp115.000</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Tumbler</li><li>Goodie bag kanvas</li><li>Mug</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="kit-optimum-canvas" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/sk-optimum-canvas.png') }}" alt="Seminar kit custom Optimum Canvas"><span class="sz">3 item</span></div>
 <div class="pbd"><h3>Optimum Canvas</h3><div class="pi">Min. 25 paket · custom logo</div>
-<div class="pr"><b>Rp104.000 – Rp119.600</b><span>/paket · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp104.000 – Rp119.600</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Notebook kulit</li><li>Tote bag</li><li>Pouch custom</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="kit-optimum-desk" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/sk-optimum-desk.png') }}" alt="Seminar kit custom Optimum Desk"><span class="tg">Paling premium</span><span class="sz">3 item</span></div>
 <div class="pbd"><h3>Optimum Desk</h3><div class="pi">Min. 50 paket · custom logo</div>
-<div class="pr"><b>Rp135.000 – Rp155.300</b><span>/paket · qty 50 – 100+</span></div>
+<div class="pr"><b>Rp135.000 – Rp155.300</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Tumbler</li><li>Goodie bag kanvas</li><li>Kalender meja</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih paket ini</span></button></div></article></div>
 <p class="note">Harga estimasi per paket (1 paket per peserta), custom logo sesuai spesifikasi item. Batas bawah berlaku untuk pemesanan 100+ paket; qty di bawah 100 mendekati batas atas. Paket berisi goodie bag minimal 50 paket, paket lain mulai 25 paket (Suite Pen berlaku untuk qty 25 – 50). Harga final, ketersediaan item, dan jadwal dikonfirmasi di quotation.</p>

@@ -63,17 +63,17 @@
 <div class="grid"><article class="pk" data-g="basic" data-no="2" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-d511210cc183.webp') }}" alt="Essence Desk"><span class="tg">Harga termurah</span><span class="sz">Small Hardbox</span></div>
 <div class="pbd"><h3>Essence Desk</h3><div class="pi">4 item termasuk hardbox · Kode HB-02</div>
-<div class="pr"><b>Rp118.800 – Rp136.600</b><span>/set · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp118.800 – Rp136.600</b><span>/set · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Card Holder</li><li>Pen Prive</li><li>Key Ring</li><li class="bx">Hardbox custom linen</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk" data-g="basic" data-no="6" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-5b2a94a9d29c.webp') }}" alt="Essence Note"><span class="sz">Medium Hardbox</span></div>
 <div class="pbd"><h3>Essence Note</h3><div class="pi">3 item termasuk hardbox · Kode HB-06</div>
-<div class="pr"><b>Rp119.300 – Rp137.200</b><span>/set · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp119.300 – Rp137.200</b><span>/set · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Notebook Hardcover A5</li><li>Pen Prive</li><li class="bx">Hardbox flip-top + foam</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk" data-g="basic" data-no="3" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-419a98ffbde2.webp') }}" alt="Essence Sip"><span class="sz">Small Hardbox</span></div>
 <div class="pbd"><h3>Essence Sip</h3><div class="pi">3 item termasuk hardbox · Kode HB-03</div>
-<div class="pr"><b>Rp124.200 – Rp142.800</b><span>/set · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp124.200 – Rp142.800</b><span>/set · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Tumbler Minora</li><li>Pen Purvey</li><li class="bx">Hardbox custom</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk cu" data-g="basic"><div class="pim"><img src="{{ asset('images/lp-2026/img-3431d04b6008.jpg') }}" alt="Custom request Basic"><span class="tg dk">Custom Request</span><span class="sz">Sesuai kebutuhan</span></div>
 <div class="pbd"><h3>Custom Basic Set</h3><div class="pi">Susun isi paket sendiri dari katalog</div>
@@ -82,17 +82,17 @@
 <a class="sel" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20custom%20gift%20set%20untuk%20kisaran%20budget%20Basic%20%28%3C%20Rp150%20rb%20per%20set%29.%0AJumlah%20penerima%3A%20%0AIsi%20paket%20yang%20diinginkan%3A%20%0AMohon%20dibantu%20rekomendasi%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener" data-open-wa-modal data-wa-context="Pilihan: Custom Basic Set (kisaran < Rp150 rb/set)" data-wa-label="Custom Basic Set (< Rp150 rb/set)"><span>Konsultasi Custom</span></a></div></article><article class="pk" data-g="bisnis" data-no="5" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-e5ed40f4a6cd.webp') }}" alt="Momentum Brew"><span class="sz">Medium Hardbox</span></div>
 <div class="pbd"><h3>Momentum Brew</h3><div class="pi">3 item termasuk hardbox · Kode HB-05</div>
-<div class="pr"><b>Rp174.600 – Rp200.700</b><span>/set · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp174.600 – Rp200.700</b><span>/set · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Agenda AG 30</li><li>Mug Cyup</li><li class="bx">Hardbox sliding lid</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk" data-g="bisnis" data-no="1" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-8abd8e3a1dc7.webp') }}" alt="Momentum Tech"><span class="sz">Small Hardbox</span></div>
 <div class="pbd"><h3>Momentum Tech</h3><div class="pi">5 item termasuk hardbox · Kode HB-01</div>
-<div class="pr"><b>Rp263.100 – Rp328.800</b><span>/set · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp263.100 – Rp328.800</b><span>/set · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Powerbank Prism 10.000 mAh</li><li>TWS Hype</li><li>Card Holder</li><li>Goodie Bag Spunbond</li><li class="bx">Hardbox flip-top</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk" data-g="bisnis" data-no="4" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-65518a3b5100.webp') }}" alt="Momentum Executive"><span class="sz">Medium Hardbox</span></div>
 <div class="pbd"><h3>Momentum Executive</h3><div class="pi">3 item termasuk hardbox · Kode HB-04</div>
-<div class="pr"><b>Rp273.600 – Rp314.600</b><span>/set · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp273.600 – Rp314.600</b><span>/set · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Agenda Petaluxe</li><li>Tumbler Celestial</li><li class="bx">Hardbox custom</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk cu" data-g="bisnis"><div class="pim"><img src="{{ asset('images/lp-2026/img-a5a71e7c3ce2.jpg') }}" alt="Custom request Bisnis"><span class="tg dk">Custom Request</span><span class="sz">Sesuai kebutuhan</span></div>
 <div class="pbd"><h3>Custom Bisnis Set</h3><div class="pi">Susun isi paket sendiri dari katalog</div>
@@ -101,17 +101,17 @@
 <a class="sel" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' ') }}Halo%20HERVENT%2C%20saya%20ingin%20custom%20gift%20set%20untuk%20kisaran%20budget%20Bisnis%20%28Rp150%20%E2%80%93%20300%20rb%20per%20set%29.%0AJumlah%20penerima%3A%20%0AIsi%20paket%20yang%20diinginkan%3A%20%0AMohon%20dibantu%20rekomendasi%20dan%20quotation.%20Terima%20kasih." target="_blank" rel="noopener" data-open-wa-modal data-wa-context="Pilihan: Custom Bisnis Set (kisaran Rp150 – 300 rb/set)" data-wa-label="Custom Bisnis Set (Rp150 – 300 rb/set)"><span>Konsultasi Custom</span></a></div></article><article class="pk" data-g="prem" data-no="8" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-15a6a5978260.webp') }}" alt="Zenith Pro"><span class="sz">Large Hardbox</span></div>
 <div class="pbd"><h3>Zenith Pro</h3><div class="pi">5 item termasuk hardbox · Kode HB-08</div>
-<div class="pr"><b>Rp388.200 – Rp485.300</b><span>/set · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp388.200 – Rp485.300</b><span>/set · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Agenda Chapter</li><li>Pen Purvey</li><li>Flashdisk Metasync 16GB</li><li>Tumbler Cuparo</li><li class="bx">Hardbox flip-top + foam</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk" data-g="prem" data-no="9" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-471b9619a15e.webp') }}" alt="Zenith Daily"><span class="sz">Large Hardbox</span></div>
 <div class="pbd"><h3>Zenith Daily</h3><div class="pi">5 item termasuk hardbox · Kode HB-09</div>
-<div class="pr"><b>Rp422.200 – Rp527.800</b><span>/set · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp422.200 – Rp527.800</b><span>/set · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Folding Umbrella 3-Fold</li><li>Tumbler Vista</li><li>Powerbank Pathway</li><li>Digital Clock Cyclock</li><li class="bx">Hardbox flip-top + foam</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk" data-g="prem" data-no="7" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-40b0e0efc2d1.webp') }}" alt="Zenith Ultimate"><span class="tg dk">Paling lengkap · 7 item</span><span class="sz">Large Hardbox</span></div>
 <div class="pbd"><h3>Zenith Ultimate</h3><div class="pi">7 item termasuk hardbox · Kode HB-07</div>
-<div class="pr"><b>Rp516.800 – Rp646.000</b><span>/set · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp516.800 – Rp646.000</b><span>/set · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Tumbler Vista</li><li>Agenda Verb</li><li>Pen Purvey</li><li>Flashdisk Onyx 16GB</li><li>Bluetooth Speaker Bounce</li><li>Powerbank Prism</li><li class="bx">Hardbox flip-top + foam</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk cu" data-g="prem"><div class="pim"><img src="{{ asset('images/lp-2026/img-2d221295f7ca.jpg') }}" alt="Custom request Premium"><span class="tg dk">Custom Request</span><span class="sz">Sesuai kebutuhan</span></div>
 <div class="pbd"><h3>Custom Premium Set</h3><div class="pi">Susun isi paket sendiri dari katalog</div>
@@ -130,17 +130,17 @@
 <div class="grid"><article class="pk sl alw" data-g="tumbler" data-no="tumbler-vista" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-e43f72a92322.jpg') }}" alt="Vista"><span class="sz">Tumbler</span></div>
 <div class="pbd"><h3>Vista</h3><div class="pi">Pesanan satuan · tanpa hardbox</div>
-<div class="pr"><b>Rp56.500 – Rp68.800</b><span>/pcs · qty 25 – 100</span></div>
+<div class="pr"><b>Rp56.500 – Rp68.800</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Sudah termasuk cetak digital 1 sisi</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl alw" data-g="agenda" data-no="agenda-verb" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-069180dce2c6.jpg') }}" alt="Verb New Cover"><span class="sz">Buku Agenda</span></div>
 <div class="pbd"><h3>Verb New Cover</h3><div class="pi">Pesanan satuan · tanpa hardbox</div>
-<div class="pr"><b>Rp45.300 – Rp49.400</b><span>/pcs · qty 25 – 250</span></div>
+<div class="pr"><b>Rp45.300 – Rp49.400</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>PU Leather</li><li>100 sheets</li><li>Sudah termasuk UV print 1 sisi</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk sl alw" data-g="kit" data-no="kit-empower" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/sk-empower.png') }}" alt="Empower"><span class="sz">Seminar Kit</span></div>
 <div class="pbd"><h3>Empower</h3><div class="pi">Paket seminar · isi sesuai spesifikasi</div>
-<div class="pr"><b>Rp50.000 – Rp57.500</b><span>/paket · qty 25 – 100+</span></div>
+<div class="pr"><b>Rp50.000 – Rp57.500</b><span>/paket · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Spunbond Goodie Bag</li><li>Notes A5</li><li>Insert Paper Pen</li><li>Name Tag</li><li>Ceramic Mug</li><li>Pin Button 44 cm</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih ini</span></button></div></article><article class="pk cu oth alw"><div class="pim"><img src="{{ asset('images/lp-2026/img-19bdca8bba8b.jpg') }}" alt="Produk lain sesuai request"><span class="tg dk">Other</span><span class="sz">Sesuai kebutuhan</span></div>
 <div class="pbd"><h3>Produk Lain</h3><div class="pi">Merchandise di luar tumbler, agenda &amp; seminar kit</div>

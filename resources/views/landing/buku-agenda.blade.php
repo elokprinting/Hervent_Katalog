@@ -53,62 +53,62 @@
 <div class="grid"><article class="pk sl" data-g="basic" data-no="pastella" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-25d55150ef89.jpg') }}" alt="Buku agenda custom logo Pastella"><span class="tg">Harga termurah</span><span class="sz">min. 25 pcs</span></div>
 <div class="pbd"><h3>Pastella</h3><div class="pi">Cetak: Screen · Laser · Digital</div>
-<div class="pr"><b>Rp29.000 – Rp32.500</b><span>/pcs · qty 25 – 250+</span></div>
+<div class="pr"><b>Rp29.000 – Rp32.500</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>210 × 140 mm</li><li>PU Leather</li><li>100 lembar</li><li>7 warna</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="verb" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-069180dce2c6.jpg') }}" alt="Buku agenda custom logo Verb New Cover"><span class="tg">Planner lengkap</span><span class="sz">min. 25 pcs</span></div>
 <div class="pbd"><h3>Verb New Cover</h3><div class="pi">Cetak: Screen · Laser · Digital</div>
-<div class="pr"><b>Rp45.300 – Rp49.400</b><span>/pcs · qty 25 – 250+</span></div>
+<div class="pr"><b>Rp45.300 – Rp49.400</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>211 × 145 mm</li><li>PU Leather</li><li>100 lembar</li><li>2 warna</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="quill" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-d672e6772510.jpg') }}" alt="Buku agenda custom logo Quill"><span class="sz">min. 25 pcs</span></div>
 <div class="pbd"><h3>Quill</h3><div class="pi">Cetak: Screen · Laser · Digital</div>
-<div class="pr"><b>Rp47.600 – Rp51.700</b><span>/pcs · qty 25 – 250+</span></div>
+<div class="pr"><b>Rp47.600 – Rp51.700</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>212 × 145 mm</li><li>PU Leather</li><li>100 lembar</li><li>3 warna</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="basic" data-no="timberly" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-1906a4a718c2.jpg') }}" alt="Buku agenda custom logo Timberly"><span class="tg">Aksen kayu</span><span class="sz">min. 25 pcs</span></div>
 <div class="pbd"><h3>Timberly</h3><div class="pi">Cetak: Laser · Digital · Screen</div>
-<div class="pr"><b>Rp49.100 – Rp50.400</b><span>/pcs · qty 25 – 250+</span></div>
+<div class="pr"><b>Rp49.100 – Rp50.400</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>211 × 140 mm</li><li>PU Leather</li><li>80 lembar</li><li>2 warna</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="eklipse" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-ab8b5080cc3f.jpg') }}" alt="Buku agenda custom logo Eklipse"><span class="tg">Aksen kayu + pen holder</span><span class="sz">min. 25 pcs</span></div>
 <div class="pbd"><h3>Eklipse</h3><div class="pi">Cetak: Screen · Laser · Digital</div>
-<div class="pr"><b>Rp79.500 – Rp81.800</b><span>/pcs · qty 25 – 250+</span></div>
+<div class="pr"><b>Rp79.500 – Rp81.800</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>211 × 140 mm</li><li>PU Leather</li><li>100 lembar</li><li>2 warna</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="chapter" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-2ce601fe7490.jpg') }}" alt="Buku agenda custom logo Chapter"><span class="sz">min. 25 pcs</span></div>
 <div class="pbd"><h3>Chapter</h3><div class="pi">Cetak: Screen · Laser · Digital</div>
-<div class="pr"><b>Rp86.100 – Rp91.700</b><span>/pcs · qty 25 – 250+</span></div>
+<div class="pr"><b>Rp86.100 – Rp91.700</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>232 × 170 mm</li><li>Faux leather</li><li>100 lembar</li><li>2 warna</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="script" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-585f0b1a7d2b.jpg') }}" alt="Buku agenda custom logo Script"><span class="tg">Ring-binder</span><span class="sz">min. 50 pcs</span></div>
 <div class="pbd"><h3>Script</h3><div class="pi">Cetak UV 1 sisi</div>
-<div class="pr"><b>Rp86.000 – Rp94.700</b><span>/pcs · qty 50 – 250+</span></div>
+<div class="pr"><b>Rp86.000 – Rp94.700</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Seri ring-binder</li><li>Detail spek via WhatsApp</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="bisnis" data-no="invent" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-449cdadd2ce6.jpg') }}" alt="Buku agenda custom logo Invent"><span class="tg">Ring-binder</span><span class="sz">min. 50 pcs</span></div>
 <div class="pbd"><h3>Invent</h3><div class="pi">Cetak UV 1 sisi</div>
-<div class="pr"><b>Rp93.400 – Rp102.400</b><span>/pcs · qty 50 – 250+</span></div>
+<div class="pr"><b>Rp93.400 – Rp102.400</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>Seri ring-binder</li><li>Detail spek via WhatsApp</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="lexicon" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-84c26f9fd4ae.jpg') }}" alt="Buku agenda custom logo Lexicon"><span class="sz">min. 25 pcs</span></div>
 <div class="pbd"><h3>Lexicon</h3><div class="pi">Cetak: Screen · Laser · Digital</div>
-<div class="pr"><b>Rp97.200 – Rp103.200</b><span>/pcs · qty 25 – 250+</span></div>
+<div class="pr"><b>Rp97.200 – Rp103.200</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>233 × 176 mm</li><li>PU Leather</li><li>100 lembar</li><li>3 warna</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="petaluxe" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-00df95081c46.jpg') }}" alt="Buku agenda custom logo Petaluxe"><span class="tg">Termasuk pulpen metal</span><span class="sz">min. 25 pcs</span></div>
 <div class="pbd"><h3>Petaluxe</h3><div class="pi">Cetak: Digital · Laser</div>
-<div class="pr"><b>Rp103.100 – Rp109.400</b><span>/pcs · qty 25 – 250+</span></div>
+<div class="pr"><b>Rp103.100 – Rp109.400</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>230 × 180 mm</li><li>PU Leather</li><li>100 lembar</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="woodra" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-50304f3b7345.jpg') }}" alt="Buku agenda custom logo Woodra"><span class="tg">Cover kayu natural</span><span class="sz">min. 25 pcs</span></div>
 <div class="pbd"><h3>Woodra</h3><div class="pi">Cetak: Screen · Digital · Laser</div>
-<div class="pr"><b>Rp121.000 – Rp124.900</b><span>/pcs · qty 25 – 250+</span></div>
+<div class="pr"><b>Rp121.000 – Rp124.900</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>221 × 150 mm</li><li>Kayu natural</li><li>100 lembar</li><li>2 warna</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article><article class="pk sl" data-g="prem" data-no="chargette" tabindex="0">
 <div class="pim"><img src="{{ asset('images/lp-2026/img-cda96b59025c.jpg') }}" alt="Buku agenda custom logo Chargette"><span class="tg">Smart agenda + powerbank</span><span class="sz">min. 25 pcs</span></div>
 <div class="pbd"><h3>Chargette</h3><div class="pi">Cetak: Laser · Digital · Screen</div>
-<div class="pr"><b>Rp482.600 – Rp499.800</b><span>/pcs · qty 25 – 250+</span></div>
+<div class="pr"><b>Rp482.600 – Rp499.800</b><span>/pcs · sudah termasuk cetak logo</span></div>
 <ul class="pl"><li>240 × 185 mm</li><li>Powerbank 8.000 mAh</li><li>Wireless charging</li><li>LED logo</li></ul>
 <button class="sel" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>Pilih model ini</span></button></div></article></div>
 <p class="note">Harga estimasi per pcs, sudah termasuk cetak UV 1 sisi (maks. 3 × 5 cm). Batas bawah berlaku untuk pemesanan 250+ pcs; jumlah di bawahnya mendekati batas atas. Logo dan finishing sesuai spesifikasi tiap model. Harga final, ketersediaan, dan jadwal dikonfirmasi di quotation.</p>
