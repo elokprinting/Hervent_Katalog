@@ -147,6 +147,107 @@
   </div>
 </header>
 
+<style>
+  a.whatsapp-promo {
+    position: fixed;
+    right: max(24px, env(safe-area-inset-right));
+    bottom: max(24px, env(safe-area-inset-bottom));
+    z-index: 110;
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    color: #ffffff;
+    text-decoration: none;
+    filter: none;
+  }
+  a.whatsapp-promo .whatsapp-promo-copy {
+    display: grid;
+    gap: 2px;
+    padding: 12px 20px;
+    border-radius: 16px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, .06);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, .15);
+    color: #374151;
+    font: 400 14.5px/1.25 var(--f-body, 'Plus Jakarta Sans', sans-serif);
+    text-align: left;
+    white-space: nowrap;
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  a.whatsapp-promo .whatsapp-promo-copy strong {
+    color: #1f2937;
+    font: 800 16px/1.2 var(--f-head, 'Plus Jakarta Sans', sans-serif);
+  }
+  a.whatsapp-promo .whatsapp-promo-mobile-text {
+    display: none;
+  }
+  a.whatsapp-promo .whatsapp-promo-icon {
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    flex: 0 0 60px;
+    border: 0;
+    border-radius: 50%;
+    background: #25d366;
+    color: #ffffff;
+    box-shadow: 0 10px 26px rgba(37, 211, 102, .4);
+    transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+  }
+  a.whatsapp-promo .whatsapp-promo-icon svg {
+    width: 32px;
+    height: 32px;
+    fill: currentColor;
+  }
+  a.whatsapp-promo:hover .whatsapp-promo-copy {
+    transform: translateX(-2px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, .18);
+  }
+  a.whatsapp-promo:hover .whatsapp-promo-icon,
+  a.whatsapp-promo:focus-visible .whatsapp-promo-icon {
+    background: #1ebd5b;
+    transform: scale(1.05);
+  }
+  @media (max-width: 640px) {
+    a.whatsapp-promo {
+      right: max(12px, env(safe-area-inset-right));
+      bottom: max(12px, env(safe-area-inset-bottom));
+      gap: 8px;
+      flex-direction: row-reverse;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: #25d366;
+      border: 2px solid rgba(255, 255, 255, .9);
+      box-shadow: 0 10px 24px rgba(22, 163, 74, .4);
+    }
+    a.whatsapp-promo .whatsapp-promo-copy {
+      display: none;
+    }
+    a.whatsapp-promo .whatsapp-promo-mobile-text {
+      display: inline;
+      color: #ffffff;
+      font: 700 13.5px/1 var(--f-head, 'Plus Jakarta Sans', sans-serif);
+      white-space: nowrap;
+    }
+    a.whatsapp-promo .whatsapp-promo-icon {
+      width: 22px;
+      height: 22px;
+      flex: 0 0 22px;
+      background: transparent;
+      box-shadow: none;
+    }
+    a.whatsapp-promo .whatsapp-promo-icon svg {
+      width: 22px;
+      height: 22px;
+    }
+    a.whatsapp-promo:hover .whatsapp-promo-icon,
+    a.whatsapp-promo:focus-visible .whatsapp-promo-icon {
+      background: transparent;
+      transform: none;
+    }
+  }
+</style>
+
 <a class="whatsapp-promo" href="https://wa.me/62811367905" target="_blank" rel="noopener noreferrer" aria-label="Ingin Penawaran Terbaik? Chat Whatsapp" title="Chat Whatsapp" data-open-wa-modal>
   <span class="whatsapp-promo-copy">
     <span>Ingin Penawaran Terbaik?</span>
