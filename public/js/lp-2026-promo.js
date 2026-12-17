@@ -16,7 +16,7 @@
 
   /* ===== Promo pelanggan baru: masa berlaku personal 1 x 24 jam ===== */
   var PROMO = { duration: 24 * 60 * 60 * 1000, up: 1.25 };
-  var VISIT_KEY = 'hervent_new_customer_offer_first_view_v1';
+  var VISIT_KEY = 'hervent_new_customer_offer_first_view_v2';
   var START = (function () {
     try {
       var v = localStorage.getItem(VISIT_KEY);
@@ -338,6 +338,17 @@
       if (!item) return;
       if (e.dataset.pkMode === 'range') {
         e.textContent = rp(item.lo) + ' – ' + rp(item.hi);
+        var fl = e.closest('.fl');
+        if (fl) {
+          var fls = fl.querySelector('s.so');
+          if (!fls) {
+            fls = document.createElement('s');
+            fls.className = 'so';
+            fl.insertBefore(fls, e);
+          }
+          fls.style.display = ACT ? '' : 'none';
+          fls.textContent = rp(item.nlo) + ' – ' + rp(item.nhi);
+        }
       } else {
         e.textContent = rp(item.lo);
       }
