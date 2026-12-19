@@ -3,6 +3,7 @@
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\CatalogDownloadController;
 use App\Http\Controllers\CloseLeadController;
+use App\Http\Controllers\LocalSeoController;
 use App\Http\Controllers\ProductsController;
 use App\Http\Controllers\LanguageController;
 use App\Http\Controllers\RecordQuotationAcceptanceController;
@@ -12,6 +13,22 @@ Route::get('/lang/{locale}', [LanguageController::class, 'switchLang'])->name('l
 
 Route::get('/', HomeController::class)->name('home');
 Route::view('/landing-page-paket-seminar-kit-paling-kekinian', 'landing.seminar-kit')->name('landing.seminar-kit');
+Route::get('/layanan', [LocalSeoController::class, 'servicesHub'])->name('local.services.hub');
+Route::get('/layanan/{service}', [LocalSeoController::class, 'serviceIndex'])
+    ->where('service', '[a-z0-9-]+')
+    ->name('local.service.index');
+Route::get('/layanan/{service}/{region}', [LocalSeoController::class, 'show'])
+    ->where(['service' => '[a-z0-9-]+', 'region' => '[a-z0-9-]+'])
+    ->name('local.service.region');
+Route::get('/sitemap.xml', [LocalSeoController::class, 'sitemap'])->name('sitemap');
+Route::get('/lp-media/{file}', function (string $file) {
+    $path = public_path('images/lp-2026/' . $file);
+    abort_unless(is_file($path), 404);
+
+    return response()->file($path, [
+        'Cache-Control' => 'public, max-age=31536000, immutable',
+    ]);
+})->where('file', '[A-Za-z0-9._-]+')->name('lp.media');
 Route::view('/lp-paket-souvenir-paket-merchandise-corporate-gift-set-kantor-custom', 'landing.corporate-gift')->name('landing.corporate-gift');
 Route::view('/souvenir-kantor-perusahaan-corporate-gift-premium-eksklusif-acara-kekinian', 'landing.corporate-gift')->name('landing.corporate-gift.souvenir-alias');
 Route::view('/landing-page-google-ads-tumbler', 'landing.thumbler')->name('landing.thumbler');

@@ -121,5 +121,7 @@
 
   </div>
 </div>
-<script src="{{ asset('js/wa-banner-modal.js') }}?v={{ filemtime(public_path('js/wa-banner-modal.js')) }}" defer></script>
+<script>
+{!! file_get_contents(public_path('js/wa-banner-modal.js')) !!}
+</script>
 
