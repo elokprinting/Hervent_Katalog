@@ -14,31 +14,33 @@
     return 'Rp' + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
   }
 
-  /* ===== Promo pelanggan baru: masa berlaku personal 1 x 24 jam ===== */
+  /* ===== Promo pelanggan baru: evergreen 1 x 24 jam (auto-reset saat habis) ===== */
   var PROMO = { duration: 24 * 60 * 60 * 1000, up: 1.25 };
   var VISIT_KEY = 'hervent_new_customer_offer_first_view_v2';
-  var START = (function () {
+  function saveStart(ts) {
     try {
-      var v = localStorage.getItem(VISIT_KEY);
-      if (v && isFinite(+v)) return +v;
-      var n = Date.now();
-      localStorage.setItem(VISIT_KEY, String(n));
-      return n;
+      localStorage.setItem(VISIT_KEY, String(ts));
     } catch (e) {
-      try {
-        var v2 = sessionStorage.getItem(VISIT_KEY);
-        if (v2 && isFinite(+v2)) return +v2;
-        var n2 = Date.now();
-        sessionStorage.setItem(VISIT_KEY, String(n2));
-        return n2;
-      } catch (e2) {
-        return Date.now();
-      }
+      try { sessionStorage.setItem(VISIT_KEY, String(ts)); } catch (e2) {}
     }
+  }
+  var START = (function () {
+    var now = Date.now();
+    var saved = null;
+    try {
+      saved = localStorage.getItem(VISIT_KEY);
+    } catch (e) {
+      try { saved = sessionStorage.getItem(VISIT_KEY); } catch (e2) {}
+    }
+    if (saved && isFinite(+saved) && now < (+saved + PROMO.duration)) {
+      return +saved;
+    }
+    saveStart(now);
+    return now;
   })();
 
   var END = new Date(START + PROMO.duration);
-  var ACT = Date.now() < END.getTime();
+  var ACT = true;
   window.HERVENT_PROMO = { active: ACT, start: START, end: END.getTime() };
 
   function sr(n) {
@@ -49,10 +51,6 @@
     var p = P[k];
     p.nlo = sr(p.lo);
     p.nhi = sr(p.hi);
-    if (!ACT) {
-      p.lo = p.nlo;
-      p.hi = p.nhi;
-    }
   });
 
   /* ===== Tabs & Scroll ===== */
@@ -110,11 +108,25 @@
     if (cd) cd.hidden = !ACT;
   }
 
+  function syncFloatWa() {
+    var fw = $('.pc-float-wa');
+    if (!fw) return;
+    if (cur && ob && ob.classList.contains('on')) {
+      var h = ob.offsetHeight || 116;
+      fw.style.bottom = Math.max(138, h + 18) + 'px';
+      fw.style.zIndex = '65';
+    } else {
+      fw.style.bottom = '';
+      fw.style.zIndex = '';
+    }
+  }
+
   function upd() {
     if (!ob) return;
     if (!cur) {
       ob.classList.remove('on');
       document.body.classList.remove('has-ob');
+      syncFloatWa();
       if (typeof cfg.onSelectChange === 'function') cfg.onSelectChange(null, P);
       return;
     }
@@ -134,25 +146,22 @@
     if (obw) {
       var ctx = typeof cfg.buildOrderContext === 'function'
         ? cfg.buildOrderContext(p, q, rp)
-        : ('Detail pilihan: ' + p.name + ' (' + q + ' ' + unit + ', estimasi ' + rp(p.lo * q) + ' – ' + rp(p.hi * q) + ')');
-      var lbl = typeof cfg.buildOrderLabel === 'function'
-        ? cfg.buildOrderLabel(p, q, rp)
-        : ('Pilihan: ' + p.name + ' · ' + q + ' ' + unit + ' (' + rp(p.lo * q) + ' – ' + rp(p.hi * q) + ')');
+        : ('Produk dipilih: ' + p.name + '\nJumlah: ' + q + ' ' + unit + '\nEstimasi total: ' + rp(p.lo * q) + ' – ' + rp(p.hi * q));
+      var directMsg = PROMO_RAW + ' Halo HERVENT, saya ingin meminta penawaran untuk ' + (cfg.waProduct || 'produk custom') + ' berikut:\n' +
+        ctx +
+        '\nMohon bantu konfirmasi ketersediaan, mockup gratis, dan penawaran resminya. Terima kasih.';
 
-      obw.setAttribute('data-open-wa-modal', '1');
-      obw.setAttribute('data-product', cfg.waProduct || '');
-      obw.setAttribute('data-promo-code', CODE_CLEAN);
-      obw.setAttribute('data-wa-context', ctx);
-      obw.setAttribute('data-wa-label', lbl);
-      obw.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(PROMO_RAW + ' ' + ctx);
+      obw.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(directMsg);
     }
 
     ob.classList.add('on');
     document.body.classList.add('has-ob');
     promoOb();
+    requestAnimationFrame(syncFloatWa);
 
     if (typeof cfg.onSelectChange === 'function') cfg.onSelectChange(p, P);
   }
+  window.addEventListener('resize', syncFloatWa);
 
   function pick(k) {
     cur = (cur === k) ? null : k;
@@ -236,14 +245,12 @@
       var ctx = typeof cfg.buildBudgetContext === 'function'
         ? cfg.buildBudgetContext(n, b, r, tot, rp, ok)
         : ('Perencanaan budget: ' + n + ' ' + (cfg.unitDefault || 'pcs') + ', budget ' + rp(b) + ', estimasi total ' + rp(tot));
-      var lbl = 'Rekomendasi Budget: ' + n + ' ' + (cfg.unitDefault || 'pcs') + ' × ' + rp(b) + ' (Total ' + rp(tot) + ')';
+      var directBud = PROMO_RAW + ' Halo HERVENT, saya ingin konsultasi rekomendasi ' + (cfg.waProduct || 'produk custom') + ' sesuai budget berikut:\n' +
+        ctx +
+        (ok.length ? ('\nPilihan yang masuk budget: ' + ok.join(', ')) : '') +
+        '\nMohon bantu rekomendasinya. Terima kasih.';
 
-      bw.setAttribute('data-open-wa-modal', '1');
-      bw.setAttribute('data-product', cfg.waProduct || '');
-      bw.setAttribute('data-promo-code', CODE_CLEAN);
-      bw.setAttribute('data-wa-context', ctx);
-      bw.setAttribute('data-wa-label', lbl);
-      bw.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(PROMO_RAW + ' ' + ctx);
+      bw.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(directBud);
     }
   }
 
@@ -277,14 +284,9 @@
       if (jh) jh.textContent = hint;
       var nm = cur ? P[cur].name : '(belum dipilih)';
       var ctx = 'Cek jadwal produksi — Tanggal acara: ' + (d ? txt : 'Belum ditentukan') + ', Jumlah paket: ' + (q || '-') + ', Paket diminati: ' + nm;
-      var lbl = 'Cek Jadwal: ' + (d ? txt : 'Tanggal fleksibel') + ' · ' + (q || '-') + ' paket';
+      var directJad = PROMO_RAW + ' Halo HERVENT, saya ingin cek jadwal produksi Seminar Kit:\n' + ctx + '\nMohon bantu konfirmasi estimasi pengerjaan dan penawarannya. Terima kasih.';
 
-      jw.setAttribute('data-open-wa-modal', '1');
-      jw.setAttribute('data-product', cfg.waProduct || '');
-      jw.setAttribute('data-promo-code', CODE_CLEAN);
-      jw.setAttribute('data-wa-context', ctx);
-      jw.setAttribute('data-wa-label', lbl);
-      jw.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(PROMO_RAW + ' ' + ctx);
+      jw.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(directJad);
     }
 
     [jd, jq].forEach(function (e) { e.addEventListener('input', jad); });
@@ -300,8 +302,12 @@
   function tick() {
     var ms = END.getTime() - Date.now();
     if (ms <= 0) {
-      location.reload();
-      return;
+      START = Date.now();
+      saveStart(START);
+      END = new Date(START + PROMO.duration);
+      window.HERVENT_PROMO.start = START;
+      window.HERVENT_PROMO.end = END.getTime();
+      ms = PROMO.duration;
     }
     var h = Math.floor(ms / 36e5);
     var m = Math.floor((ms % 36e5) / 6e4);
@@ -363,16 +369,6 @@
         e.textContent = 'Mulai Rp' + Math.floor(lo / 1000) + ' rb';
       } else {
         e.textContent = 'Rp' + Math.floor(lo / 1000) + ' – ' + Math.ceil(hi / 1000) + ' rb';
-      }
-    });
-
-    var promoText = 'Penawaran spesial pelanggan baru berlaku selama 1 x 24 jam sejak pertama kali halaman ini dibuka pada perangkat ini. Besaran diskon mengikuti harga coret dan harga promo yang ditampilkan pada masing-masing produk. Setelah waktu berakhir, harga kembali normal. Minimum order dan ketersediaan mengikuti quotation.';
-    $$('.pt-note').forEach(function (pt) {
-      if (ACT) {
-        pt.textContent = promoText;
-        pt.hidden = false;
-      } else {
-        pt.hidden = true;
       }
     });
 

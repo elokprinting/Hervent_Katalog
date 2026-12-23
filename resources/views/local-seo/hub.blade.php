@@ -38,7 +38,7 @@
           <a href="{{ route($service['pillar_route']) }}">LP Utama {{ $service['short_name'] }}</a>
         @endif
       </nav>
-      <a class="btn rd sm" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' Halo HERVENT, saya ingin konsultasi pesanan souvenir custom untuk pengiriman ke daerah kami.') }}" target="_blank" rel="noopener" data-open-wa-modal data-product="{{ $isSingleService ? $service['short_name'] : 'Souvenir Custom' }}" data-promo-code="{{ $promoCodeClean }}">Hubungi Kami</a>
+      <a class="btn rd sm" href="https://wa.me/62811367905?text={{ urlencode($promoCode . ' Halo HERVENT, saya ingin konsultasi pesanan souvenir custom untuk pengiriman ke daerah kami.') }}" target="_blank" rel="noopener">Hubungi Kami</a>
     </div>
   </header>
 

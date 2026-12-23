@@ -9,6 +9,8 @@
   .ob-countdown { display: block !important; margin-top: 6px; color: #b91a1f; font: 800 10.5px 'Plus Jakarta Sans', sans-serif; letter-spacing: .06em; }
   .ob-countdown b { display: inline-block; margin-left: 4px; background: #b91a1f; color: #fff; border-radius: 5px; padding: 3px 7px; font: 800 12px 'Plus Jakarta Sans', sans-serif; font-variant-numeric: tabular-nums; letter-spacing: .04em; }
   .ob-countdown[hidden] { display: none !important; }
+  body.has-ob .pc-float-wa { bottom: 138px !important; z-index: 65 !important; }
+  body.has-ob { padding-bottom: 124px; }
   @media (max-width: 700px) {
     .pr s.so { font-size: 11px; }
     .pr em.dsc { font-size: 9.5px; padding: 3px 8px; margin-top: 5px; }
