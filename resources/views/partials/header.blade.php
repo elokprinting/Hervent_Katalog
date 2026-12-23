@@ -83,7 +83,7 @@
                     ['label' => 'Events & Exhibition', 'category' => 'event-pameran', 'icon' => 'layout-grid'],
                     ['label' => 'Holiday & Hampers', 'category' => 'holidays-hampers', 'icon' => 'gift'],
                   ] as $moment)
-                    <a href="{{ route('products.index', ['catalog' => $moment['category']]) }}" class="mega-moment-item">
+                    <a href="{{ route('products.category', $moment['category']) }}" class="mega-moment-item">
                       <i data-lucide="{{ $moment['icon'] }}" class="m-ic"></i>
                       <span>{{ $moment['label'] }}</span>
                     </a>
@@ -99,7 +99,7 @@
                     <div class="mega-cat-head">{{ $menuCategory['label'] }} <svg viewBox="0 0 12 8" class="cat-arrow"><path d="M1 1l5 5 5-5"/></svg></div>
                     <div class="mega-cat-dropdown">
                       @foreach($menuCategory['items'] as $item)
-                        <a href="{{ route('products.index', ['category' => $item['category']]) }}" class="m-link"><i data-lucide="{{ $item['icon'] }}" class="m-ic"></i><span>{{ $item['label'] }}</span></a>
+                        <a href="{{ route('products.category', $item['category']) }}" class="m-link"><i data-lucide="{{ $item['icon'] }}" class="m-ic"></i><span>{{ $item['label'] }}</span></a>
                       @endforeach
                     </div>
                   </div>
@@ -271,7 +271,7 @@
       message = '[HS] Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi seminar kit untuk acara saya.';
     } else if (host === 'gift.hervent.co.id') {
       message = '[HG] Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi corporate gift untuk perusahaan saya.';
-    } else if (path.indexOf('/product/') === 0) {
+    } else if (path.indexOf('/product/') === 0 || path.indexOf('/produk/') === 0) {
       message = 'Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi produk custom untuk kebutuhan perusahaan saya.';
     } else if (path === '/gift-sets-packages') {
       message = 'Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi paket gift set untuk kebutuhan perusahaan saya.';

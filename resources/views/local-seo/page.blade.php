@@ -38,7 +38,7 @@
       '@type' => 'BreadcrumbList',
       'itemListElement' => [
         ['@type' => 'ListItem', 'position' => 1, 'name' => 'Beranda', 'item' => route('home')],
-        ['@type' => 'ListItem', 'position' => 2, 'name' => 'Layanan', 'item' => route('local.services.hub')],
+        ['@type' => 'ListItem', 'position' => 2, 'name' => 'Layanan', 'item' => route('services')],
         ['@type' => 'ListItem', 'position' => 3, 'name' => $service['short_name'], 'item' => $serviceHubUrl],
         ['@type' => 'ListItem', 'position' => 4, 'name' => $region['name'], 'item' => $canonicalUrl],
       ],
@@ -104,7 +104,7 @@
       <nav class="tr-crumb" aria-label="Breadcrumb">
         <a href="{{ route('home') }}">Beranda</a>
         <span aria-hidden="true">›</span>
-        <a href="{{ route('local.services.hub') }}">Layanan</a>
+        <a href="{{ route('services') }}">Layanan</a>
         <span aria-hidden="true">›</span>
         <a href="{{ $serviceHubUrl }}">{{ $service['short_name'] }}</a>
         <span aria-hidden="true">›</span>

@@ -8,17 +8,17 @@ use Illuminate\View\View;
 class LocalSeoController extends Controller
 {
     /**
-     * Direktori utama seluruh 5 layanan Local SEO: /layanan
+     * Induk Layanan HERVENT (/layanan): Entry Point 5 Layanan + Area + 10 Alasan.
      */
     public function servicesHub(): View
     {
         $services = collect(config('local_seo.services', []))->values();
         $regions = $this->activeRegions();
 
-        return view('local-seo.hub', [
-            'service' => null,
+        return view('services', [
             'services' => $services,
             'groupedRegions' => $regions->groupBy('region_group'),
+            'regions' => $regions,
             'totalRegions' => $regions->count(),
             'seoIndexable' => (bool) config('local_seo.indexable', false),
         ]);
@@ -96,7 +96,6 @@ class LocalSeoController extends Controller
         ];
 
         if ((bool) config('local_seo.indexable', false)) {
-            $urls[] = ['loc' => route('local.services.hub'), 'changefreq' => 'weekly', 'priority' => '0.8'];
             $services = config('local_seo.services', []);
             $regions = $this->activeRegions();
 

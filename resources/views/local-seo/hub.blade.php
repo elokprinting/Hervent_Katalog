@@ -3,7 +3,7 @@
   $activeService = $isSingleService ? $service : $services->first();
   $promoCode = $isSingleService ? $service['promo_code'] : '[HS]';
   $promoCodeClean = $isSingleService ? $service['promo_code_clean'] : 'HS';
-  $canonicalUrl = $isSingleService ? route('local.service.index', $service['slug']) : route('local.services.hub');
+  $canonicalUrl = $isSingleService ? route('local.service.index', $service['slug']) : route('services');
   $pageTitle = $isSingleService
     ? ('Area Layanan ' . $service['name'] . ' Seluruh Indonesia | HERVENT')
     : 'Direktori Layanan Souvenir & Seminar Kit Seluruh Indonesia | HERVENT';
@@ -32,7 +32,7 @@
     <div class="w">
       <a class="tr-logo" href="{{ route('home') }}"><img src="{{ asset('images/lp-2026/img-2b2441ce806f.png') }}" alt="HERVENT"></a>
       <nav class="tr-nav">
-        <a href="{{ route('local.services.hub') }}">Semua Layanan</a>
+        <a href="{{ route('services') }}">Semua Layanan</a>
         <a href="#daftar-daerah">Daftar Daerah</a>
         @if($isSingleService)
           <a href="{{ route($service['pillar_route']) }}">LP Utama {{ $service['short_name'] }}</a>
@@ -48,7 +48,7 @@
         <a href="{{ route('home') }}">Beranda</a>
         <span aria-hidden="true">›</span>
         @if($isSingleService)
-          <a href="{{ route('local.services.hub') }}">Layanan</a>
+          <a href="{{ route('services') }}">Layanan</a>
           <span aria-hidden="true">›</span>
           <span class="cur">{{ $service['name'] }}</span>
         @else
