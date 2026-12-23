@@ -238,6 +238,7 @@
             .pd-specification { grid-template-columns: 1fr; gap: 0.15rem; }
         }
     </style>
+    <link rel="canonical" href="{{ $canonicalUrl ?? route('products.show', [$product->canonical_category_slug, $product->slug]) }}">
     <link rel="icon" type="image/png" href="{{ asset('images/Icon Logo.png') }}">
 </head><body class="pd-page">
     @include('partials.header')
@@ -247,7 +248,7 @@
         <span>/</span>
         <a href="{{ route('products.index') }}">Produk</a>
         <span>/</span>
-        <a href="{{ route('products.index', ['category' => $product->category]) }}">{{ $product->category_label }}</a>
+        <a href="{{ route('products.category', $breadcrumbCategorySlug ?? $product->canonical_category_slug) }}">{{ $breadcrumbCategoryLabel ?? $product->category_label }}</a>
         <span>/</span>
         <strong>{{ $product->name }}</strong>
     </nav>
@@ -362,7 +363,7 @@
                 <h3 class="pd-rec-heading">Produk Rekomendasi</h3>
                 <div class="pd-rec-grid">
                     @foreach($recommendedProducts as $recProduct)
-                        <a href="{{ route('products.show', $recProduct->slug) }}" class="pd-rec-card">
+                        <a href="{{ route('products.show', [$recProduct->canonical_category_slug, $recProduct->slug]) }}" class="pd-rec-card">
                             <div class="pd-rec-img">
                                 <img src="{{ $recProduct->image_url }}" alt="{{ $recProduct->name }}">
                             </div>

@@ -13,13 +13,14 @@ Route::get('/lang/{locale}', [LanguageController::class, 'switchLang'])->name('l
 
 Route::get('/', HomeController::class)->name('home');
 Route::view('/landing-page-paket-seminar-kit-paling-kekinian', 'landing.seminar-kit')->name('landing.seminar-kit');
-Route::get('/layanan', [LocalSeoController::class, 'servicesHub'])->name('local.services.hub');
+Route::get('/layanan', [LocalSeoController::class, 'servicesHub'])->name('services');
 Route::get('/layanan/{service}', [LocalSeoController::class, 'serviceIndex'])
     ->where('service', '[a-z0-9-]+')
     ->name('local.service.index');
 Route::get('/layanan/{service}/{region}', [LocalSeoController::class, 'show'])
     ->where(['service' => '[a-z0-9-]+', 'region' => '[a-z0-9-]+'])
     ->name('local.service.region');
+Route::redirect('/services', '/layanan', 301);
 Route::get('/sitemap.xml', [LocalSeoController::class, 'sitemap'])->name('sitemap');
 Route::get('/lp-media/{file}', function (string $file) {
     $path = public_path('images/lp-2026/' . $file);
@@ -41,11 +42,22 @@ Route::redirect('/flashdisk', '/lp-souvenir-flashdisk-custom-cetak-merchandise-u
 Route::redirect('/thumbler', '/landing-page-google-ads-tumbler', 301);
 Route::redirect('/buku-agenda', '/lp-cetak-buat-souvenir-buku-agenda-custom-model-kulit-print-notebook-note-book-blocknote', 301);
 Route::view('/about', 'about')->name('about');
-Route::view('/services', 'services')->name('services');
 Route::view('/portfolio', 'portfolio')->name('portfolio');
 Route::view('/gift-sets-packages', 'gift-sets-packages')->name('giftsets.index');
-Route::get('/products', [ProductsController::class, 'index'])->name('products.index');
-Route::get('/product/{product:slug}', [ProductsController::class, 'show'])->name('products.show');
+
+// Struktur URL Produk Hierarkis (/produk -> /produk/{kategori} -> /produk/{kategori}/{slug})
+Route::get('/produk', [ProductsController::class, 'index'])->name('products.index');
+Route::get('/produk/{category}', [ProductsController::class, 'index'])
+    ->where('category', '[a-z0-9-]+')
+    ->name('products.category');
+Route::get('/produk/{category}/{product:slug}', [ProductsController::class, 'show'])
+    ->where('category', '[a-z0-9-]+')
+    ->name('products.show');
+
+// Redirect 301 permanen dari URL produk lama agar tidak pernah 404
+Route::get('/products', [ProductsController::class, 'legacyIndexRedirect'])->name('products.legacy.index');
+Route::redirect('/product', '/produk', 301)->name('products.legacy.root');
+Route::get('/product/{product:slug}', [ProductsController::class, 'legacyShowRedirect'])->name('products.legacy.show');
 Route::get('/katalog', [CatalogDownloadController::class, 'direct'])->name('catalog.direct');
 Route::post('/catalog/download', CatalogDownloadController::class)->name('catalog.download');
 use App\Http\Controllers\BlogController;

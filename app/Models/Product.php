@@ -147,4 +147,29 @@ class Product extends Model
     {
         return self::PRODUCT_TYPES[$this->product_type] ?? Str::headline((string) $this->product_type);
     }
+
+    /**
+     * Slug kategori kanonis untuk hirarki URL /produk/{kategori}/{slug}.
+     */
+    public function getCanonicalCategorySlugAttribute(): string
+    {
+        if (
+            $this->category === 'gift-set'
+            && $this->catalog_category
+            && $this->catalog_category !== 'produk-biasa'
+            && array_key_exists($this->catalog_category, self::OCCASION_CATEGORIES)
+        ) {
+            return $this->catalog_category;
+        }
+
+        if (! empty($this->category)) {
+            return $this->category;
+        }
+
+        if (! empty($this->catalog_category)) {
+            return $this->catalog_category;
+        }
+
+        return 'katalog';
+    }
 }

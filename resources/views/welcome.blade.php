@@ -154,7 +154,7 @@
     @endphp
     <div class="prods" id="prods">
       @foreach($featuredCatalogs as $catalog)
-        <a class="prod rv" href="{{ route('products.index', ['catalog' => $catalog['key']]) }}" style="text-decoration: none; color: inherit; display: block;">
+        <a class="prod rv" href="{{ route('products.category', $catalog['key']) }}" style="text-decoration: none; color: inherit; display: block;">
           <div class="ph">
             <img src="{{ asset($catalog['image']) }}" alt="{{ $catalog['label'] }}" loading="lazy">
           </div>
@@ -189,7 +189,7 @@
           ];
         @endphp
         @foreach($productCategories as $category)
-            <a class="cat-t rv category-icon-card" href="{{ route('products.index', ['group' => $category['key']]) }}">
+            <a class="cat-t rv category-icon-card" href="{{ route('products.category', $category['key']) }}">
                 <img src="{{ asset($category['image']) }}" alt="{{ $category['label'] }}" loading="lazy">
                 <span class="cat-t-overlay"></span>
                 <b>{{ $category['label'] }}</b>

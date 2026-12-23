@@ -83,7 +83,7 @@
                     ['label' => 'Events & Exhibition', 'category' => 'event-pameran', 'icon' => 'layout-grid'],
                     ['label' => 'Holiday & Hampers', 'category' => 'holidays-hampers', 'icon' => 'gift'],
                   ] as $moment)
-                    <a href="{{ route('products.index', ['catalog' => $moment['category']]) }}" class="mega-moment-item">
+                    <a href="{{ route('products.category', $moment['category']) }}" class="mega-moment-item">
                       <i data-lucide="{{ $moment['icon'] }}" class="m-ic"></i>
                       <span>{{ $moment['label'] }}</span>
                     </a>
@@ -99,7 +99,7 @@
                     <div class="mega-cat-head">{{ $menuCategory['label'] }} <svg viewBox="0 0 12 8" class="cat-arrow"><path d="M1 1l5 5 5-5"/></svg></div>
                     <div class="mega-cat-dropdown">
                       @foreach($menuCategory['items'] as $item)
-                        <a href="{{ route('products.index', ['category' => $item['category']]) }}" class="m-link"><i data-lucide="{{ $item['icon'] }}" class="m-ic"></i><span>{{ $item['label'] }}</span></a>
+                        <a href="{{ route('products.category', $item['category']) }}" class="m-link"><i data-lucide="{{ $item['icon'] }}" class="m-ic"></i><span>{{ $item['label'] }}</span></a>
                       @endforeach
                     </div>
                   </div>
@@ -263,18 +263,15 @@
 
 <script>
   document.addEventListener('DOMContentLoaded', function () {
-    var host = window.location.hostname;
     var path = window.location.pathname;
-    var message = 'Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi mengenai kebutuhan souvenir/custom merchandise.';
+    var message = 'Halo HERVENT, saya ingin konsultasi mengenai kebutuhan souvenir/custom merchandise.';
 
-    if (host === 'seminar.hervent.co.id') {
-      message = '[HS] Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi seminar kit untuk acara saya.';
-    } else if (host === 'gift.hervent.co.id') {
-      message = '[HG] Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi corporate gift untuk perusahaan saya.';
-    } else if (path.indexOf('/product/') === 0) {
-      message = 'Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi produk custom untuk kebutuhan perusahaan saya.';
+    if (path.indexOf('/produk/') === 0 || path.indexOf('/product/') === 0) {
+      message = 'Halo HERVENT, saya ingin konsultasi produk custom untuk kebutuhan perusahaan saya.';
     } else if (path === '/gift-sets-packages') {
-      message = 'Halo USAHA SOLUSI BANGSA INDONESIA, saya ingin konsultasi paket gift set untuk kebutuhan perusahaan saya.';
+      message = 'Halo HERVENT, saya ingin konsultasi paket gift set untuk kebutuhan perusahaan saya.';
+    } else if (path.indexOf('/layanan') === 0) {
+      message = 'Halo HERVENT, saya ingin konsultasi layanan souvenir dan corporate gift untuk perusahaan saya.';
     }
 
     document.querySelectorAll('a[href="https://wa.me/62811367905"]').forEach(function (link) {

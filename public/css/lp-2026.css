@@ -298,8 +298,8 @@ footer .w.cp { display: block; }
 .pc-float-wa-icon svg { width: 32px; height: 32px; flex: none; }
 .pc-float-wa:hover .pc-float-wa-bubble { transform: translateX(-2px); box-shadow: 0 14px 32px rgba(0, 0, 0, .2); }
 .pc-float-wa:hover .pc-float-wa-icon { background: #1ebe5d; transform: scale(1.06) rotate(-4deg); box-shadow: 0 14px 32px rgba(22, 163, 74, .52); }
-body.has-ob .pc-float-wa { bottom: 96px; }
-body.has-ob { padding-bottom: 84px; }
+body.has-ob .pc-float-wa { bottom: 138px; z-index: 65; }
+body.has-ob { padding-bottom: 124px; }
 
 /* Tablet Breakpoint */
 @media (max-width: 980px) {

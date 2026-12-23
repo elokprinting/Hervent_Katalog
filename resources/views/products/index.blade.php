@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ __('messages.catalog.seo_title') }}</title>
     <meta name="description" content="{{ __('messages.catalog.seo_desc') }}">
+    <link rel="canonical" href="{{ $canonicalUrl ?? route('products.index') }}">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <link rel="icon" type="image/png" href="{{ asset('images/Icon Logo.png') }}">
 </head>
@@ -20,12 +21,12 @@
                     <span aria-hidden="true">›</span>
                     <a href="{{ route('products.index') }}">{{ __('messages.catalog.shop') }}</a>
                     <span aria-hidden="true">›</span>
-                    <strong>{{ $activeCatalogCategory ? $catalogCategories[$activeCatalogCategory] : ($activeCategory ? $activeCategoryLabel : __('messages.catalog.all_products')) }}</strong>
+                    <strong>{{ $activeCatalogCategory ? $catalogCategories[$activeCatalogCategory] : (($activeCategory || $activeGroup) ? $activeCategoryLabel : __('messages.catalog.all_products')) }}</strong>
                 </nav>
 
                 <header class="catalog-heading">
                     <p class="catalog-kicker">{{ __('messages.catalog.kicker') }}</p>
-                    <h1>{{ $activeCatalogCategory ? $catalogCategories[$activeCatalogCategory] : ($activeCategory ? $activeCategoryLabel : __('messages.catalog.title')) }}</h1>
+                    <h1>{{ $activeCatalogCategory ? $catalogCategories[$activeCatalogCategory] : (($activeCategory || $activeGroup) ? $activeCategoryLabel : __('messages.catalog.title')) }}</h1>
                     <p>{{ $search ? __('messages.catalog.available_search', ['total' => $products->total(), 'search' => $search]) : __('messages.catalog.available', ['total' => $products->total()]) }}</p>
                 </header>
 
@@ -37,33 +38,31 @@
                         </a>
                         <div class="sidebar-heading"><strong>Katalog Momen</strong></div>
                         @foreach($catalogCategories as $catalogKey => $catalogLabel)
-                            <a class="sidebar-category {{ $activeCatalogCategory === $catalogKey && !$activeGroup ? 'active' : '' }}" href="{{ route('products.index', array_filter(['catalog' => $catalogKey, 'q' => $search, 'sort' => $sort, 'type' => $activeType])) }}">
+                            <a class="sidebar-category {{ $activeCatalogCategory === $catalogKey && !$activeGroup ? 'active' : '' }}" href="{{ route('products.category', array_merge(['category' => $catalogKey], array_filter(['q' => $search, 'sort' => $sort, 'type' => $activeType]))) }}">
                                 <i class="category-icon" data-lucide="package" aria-hidden="true"></i><span>{{ $catalogLabel }}</span>
                             </a>
                         @endforeach
                         <div class="sidebar-heading"><strong>Jenis Produk</strong></div>
                         @foreach($productGroups as $groupKey => $group)
                             @php($groupCount = \App\Models\Product::where(function ($query) use ($groupKey, $group) { $query->whereIn('category', $group['categories'])->orWhere('category', $groupKey); })->count())
-                            <a class="sidebar-category {{ $activeGroup === $groupKey && !$activeCatalogCategory ? 'active' : '' }}" href="{{ route('products.index', array_filter(['group' => $groupKey, 'q' => $search, 'sort' => $sort, 'type' => $activeType])) }}">
+                            <a class="sidebar-category {{ $activeGroup === $groupKey && !$activeCatalogCategory ? 'active' : '' }}" href="{{ route('products.category', array_merge(['category' => $groupKey], array_filter(['q' => $search, 'sort' => $sort, 'type' => $activeType]))) }}">
                                 <i class="category-icon" data-lucide="{{ ['apparel-lifestyle' => 'shirt', 'bags-pouch' => 'shopping-bag', 'drinkware-dining' => 'cup-soda', 'gift-sets' => 'gift', 'office-stationery' => 'notebook', 'tech-gadgets' => 'speaker'][$groupKey] }}" aria-hidden="true"></i><span>{{ $group['label'] }}</span><small>{{ $groupCount }}</small>
                             </a>
                         @endforeach
                     </aside>
 
                     <div class="shop-results">
+                        @php($currentListUrl = !empty($activePathSlug) ? route('products.category', $activePathSlug) : route('products.index'))
                         <div class="results-toolbar">
-                            <form class="catalog-search" method="GET" action="{{ route('products.index') }}">
+                            <form class="catalog-search" method="GET" action="{{ $currentListUrl }}">
                                 <input type="search" name="q" value="{{ $search }}" placeholder="{{ __('messages.catalog.search_placeholder') }}" aria-label="Cari produk">
-                                @if($activeCategory)<input type="hidden" name="category" value="{{ $activeCategory }}">@endif
-                                @if($activeGroup)<input type="hidden" name="group" value="{{ $activeGroup }}">@endif
-                                @if($activeCatalogCategory)<input type="hidden" name="catalog" value="{{ $activeCatalogCategory }}">@endif
                                 @if($activeType)<input type="hidden" name="type" value="{{ $activeType }}">@endif
                                 @if($sort)<input type="hidden" name="sort" value="{{ $sort }}">@endif
                                 <button type="submit" aria-label="Cari">⌕</button>
                             </form>
                             <span class="result-count">{{ __('messages.catalog.items_found', ['total' => $products->total()]) }}</span>
-                            <form class="catalog-sort" method="GET" action="{{ route('products.index') }}">
-                                <input type="hidden" name="q" value="{{ $search }}"><input type="hidden" name="category" value="{{ $activeCategory }}"><input type="hidden" name="group" value="{{ $activeGroup }}"><input type="hidden" name="catalog" value="{{ $activeCatalogCategory }}">
+                            <form class="catalog-sort" method="GET" action="{{ $currentListUrl }}">
+                                @if($search)<input type="hidden" name="q" value="{{ $search }}">@endif
                                 <div class="catalog-control">
                                     <label for="catalogType">Tampilkan</label>
                                     <div class="catalog-custom-select" data-custom-select>
@@ -106,7 +105,7 @@
                         <div class="catalog-grid marketplace-grid">
                             @forelse($products as $product)
                                 <article id="product-{{ $product->id }}" class="market-product">
-                                    <a href="{{ route('products.show', $product->slug) }}" style="text-decoration: none; color: inherit; display: block;">
+                                    <a href="{{ route('products.show', ['category' => (!empty($activePathSlug) ? $activePathSlug : $product->canonical_category_slug), 'product' => $product->slug]) }}" style="text-decoration: none; color: inherit; display: block;">
                                         <div class="market-image">
                                             @if($product->is_featured)<span class="market-badge">{{ __('messages.catalog.featured_badge') }}</span>@endif
                                             <img src="{{ $product->image_url }}" alt="{{ $product->name }}" loading="lazy">
